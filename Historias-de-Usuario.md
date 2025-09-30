@@ -37,12 +37,12 @@ Rocío tiene 24 años, es graduada en Ingenería de Telecomunicaciones y fue la 
 
 Tasio Roza Domínguez es un joven de 19 años estudiante de Business Analytics en ICADE. Tiene padres adinerados y de estatus respetable y reconocible. De niño, iba a ver distintos eventos con su abuelo desde festivales locales de su ciudad hasta eventos más destacables. Gracias a este entorno de crecimiento casi nunca se le negó ningún capricho suyo. Su abuelo tuvo una clara influencia en él pues tomó casi todos los valores que le había enseñado entre los que destacan la prudencia y el interés de tener razón. Siente gran satisfacción en la victoria y es apasionado del azar. Su lema favorito es : “La suerte también es habilidad del jugador”. Es un gran consumidor de póker online y de carreras de caballos. Su afán por el poker lo descubrió con un grupo de amigos que empezó todo siendo una broma que prometía ser breve pero resultó de lo más contrario. El segundo, en cambio, lo hace en honor a su abuelo que falleció hace medio año.
 
-###### Historia de usuario:
--	**Descripción** *“Como Tasio quiero participar activamente en ligas internas de póker online para poder mejorar mi nivel y llegar a jugar contra mis ídolos. ”*
--	**Estimación de tamaño** Depende bastante de la cantidad de personas interesadas en la participación de personas en torneos. Si hay mucha demanda se podría incluir la creación de torneos “locales” por los mismos usuarios en vez de los dueños del casino. Se estima una camiseta de tamaño L o hasta algo más.
--	**Prioridad** Tiene una prioridad *alta respecto determinados aspectos* como creación de usuarios , visualización de estadísticas pero media respecto a los torneos pues no siempre están incluidos en funcionalidad básica de casinos o casas de apuestas.
--	**Condiciones de aceptación**
-1.  Debe haber una manera de registrar un usuario y luego iniciar sesión con los datos registrados.
-2.  Se debe de poder ver las estadísticas de los juegos realizados, es decir, visualizar las partidas jugadas o apuestas realizadas totales, la cantidad de ganadas con su porcentaje, los mismo con perdidas y la ganancia o deuda resultante.
-3.  Poder conectarse a los distintos torneos que se realizan.
-4.  Visualizar los torneos en los que participan determinados usuarios(ídolos).
+`Historia de usuario`
+-	**Descripción.** *“Como Tasio quiero participar activamente en ligas internas de póker online para poder mejorar mi nivel y llegar a jugar contra mis ídolos. ”*
+-	**Estimación de tamaño.** Depende bastante de la cantidad de personas interesadas en la participación de personas en torneos. Si hay mucha demanda se podría incluir la creación de torneos “locales” por los mismos usuarios en vez de los dueños del casino. Se estima una camiseta de tamaño L o hasta algo más.
+-	**Prioridad.** Tiene una prioridad *alta respecto determinados aspectos* como creación de usuarios , visualización de estadísticas pero media respecto a los torneos pues no siempre están incluidos en funcionalidad básica de casinos o casas de apuestas.
+-	**Condiciones de aceptación.**
+    1.  Debe haber una manera de registrar un usuario y luego iniciar sesión con los datos registrados.
+    2.  Se debe de poder ver las estadísticas de los juegos realizados, es decir, visualizar las partidas jugadas o apuestas realizadas totales, la cantidad de ganadas con su porcentaje, los mismo con perdidas y la ganancia o deuda resultante.
+    3.  Poder conectarse a los distintos torneos que se realizan.
+    4.  Visualizar los torneos en los que participan determinados usuarios(ídolos).
