@@ -6,4 +6,10 @@ Paco Gómez, de 51 años, es soltero y trabaja como funcionario público con un 
 
 **Descripción:** Como Paco quiero una aplicación interactiva con un chat en vivo que me permita conversar con personas con las mismas aficiones (como el blackjack o apuestas deportivas) para hacer amigos, resolver dudas rápidas y compartir experiencias sin salir de la casa de apuestas.
 
-**Tamaño: **
+**Estimación de tamaño:** Como es solamente un módulo de chat en línea, que además no es imprescindible para que funcione la aplicación, estimo un tamaño M.
+
+**Prioridad:** Tiene una prioridad media e incluso baja, pues un chat no es imprescindible en una casa de apuestas.
+
+**Condiciones de aceptación:** * Creación y edición de intereses, así el usuario podría chatear con otros usuarios con las mismas aficiones
+* Descubrir salas por recomendación de otros usuarios.
+* Posible instrucción de bloqueo en chat si otro usuario es molesto.
