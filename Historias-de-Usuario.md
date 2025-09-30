@@ -10,6 +10,7 @@ Paco Gómez, de 51 años, es soltero y trabaja como funcionario público con un 
 
 **Prioridad:** Tiene una prioridad media e incluso baja, pues un chat no es imprescindible en una casa de apuestas.
 
-**Condiciones de aceptación:** * Creación y edición de intereses, así el usuario podría chatear con otros usuarios con las mismas aficiones
+**Condiciones de aceptación:** 
+* Creación y edición de intereses, así el usuario podría chatear con otros usuarios con las mismas aficiones
 * Descubrir salas por recomendación de otros usuarios.
 * Posible instrucción de bloqueo en chat si otro usuario es molesto.
