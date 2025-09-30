@@ -14,3 +14,4 @@ Paco Gómez, de 51 años, es soltero y trabaja como funcionario público con un 
 * Creación y edición de intereses, así el usuario podría chatear con otros usuarios con las mismas aficiones
 * Descubrir salas por recomendación de otros usuarios.
 * Posible instrucción de bloqueo en chat si otro usuario es molesto.
+* Pasar links a través de chats para unirte a la misma sala que otro usuario.
