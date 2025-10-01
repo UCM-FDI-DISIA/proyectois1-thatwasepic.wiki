@@ -82,8 +82,8 @@ Es un hombre de 72 años cuya vida gira en torno a su familia y sus pasatiempos.
 * **Prioridad:** Estimo que esta sección del programa debe tener una prioridad elevada, ya que una interfaz gráfica deficiente comprometería gravemente la usabilidad del sistema en su conjunto. Por muy robustos y bien estructurados que estén los módulos internos o subprogramas, su funcionalidad quedaría deslucida o incluso inutilizada si la capa de interacción con el usuario —es decir, la interfaz— no cumple con los estándares de usabilidad, rendimiento y accesibilidad requeridos. La estabilidad y efectividad global de la aplicación dependen en gran medida de esta capa base.
 
 * **Condiciones de aceptación:**
-* Que la faceta grafica sea fluida y facil de usar para usuarios de todas las edades a partir de 18 años.
-* Un menu principal en el que puedas elegir el juego al que quieres jugar.
-* Distintos apartados para saber el saldo que tienes, iniciar y cerrar sesion y poder ingresar y extraer el dinero.
-* Dentro del blackjack, una mesa con un número limitado de personas y un dealer que vaya repartiendo las cartas.
-* Que tenga las opciones básicas del blackjack, es decir poder doblar, dividir, pedir carta o plantarse.
+  * Que la faceta grafica sea fluida y facil de usar para usuarios de todas las edades a partir de 18 años.
+  * Un menu principal en el que puedas elegir el juego al que quieres jugar.
+  * Distintos apartados para saber el saldo que tienes, iniciar y cerrar sesion y poder ingresar y extraer el dinero.
+  * Dentro del blackjack, una mesa con un número limitado de personas y un dealer que vaya repartiendo las cartas.
+  * Que tenga las opciones básicas del blackjack, es decir poder doblar, dividir, pedir carta o plantarse.
