@@ -87,3 +87,22 @@ Es un hombre de 72 años cuya vida gira en torno a su familia y sus pasatiempos.
   * Distintos apartados para saber el saldo que tienes, iniciar y cerrar sesion y poder ingresar y extraer el dinero.
   * Dentro del blackjack, una mesa con un número limitado de personas y un dealer que vaya repartiendo las cartas.
   * Que tenga las opciones básicas del blackjack, es decir poder doblar, dividir, pedir carta o plantarse.
+
+### Alisha Lehmann
+
+Alisha Lehmann, de 29 años, jugadora de póker profesional, se gana la vida viajando y compitiendo en los torneos más importantes del mundo. Está soltera, disfruta de la fiesta y tiene muchos pretendientes, pero su verdadera pasión es el póker. Para ella, el juego no es solo un entretenimiento, sino una profesión y un estilo de vida. Busca siempre partidas con reglas competitivas, sin limitaciones artificiales, que le permitan enfrentarse a jugadores de su nivel y mantener la emoción de los torneos internacionales. 
+
+`Historia de usuario`                                                                
+
+* **Descripción:** “Como Alisha, quiero un modo de juego de póker sin limitaciones de apuestas, en el que las ciegas aumenten progresivamente y las posiciones de juego roten en torno al dealer en cada ronda, para experimentar una partida realista, competitiva y similar a la de los torneos profesionales.”                                  
+
+* **Estimación de tamaño:** La funcionalidad requiere modificar varias mecánicas clave del sistema de póker dentro de la plataforma: apuestas sin límite (lo que implica revisar la lógica de validación de apuestas), incremento dinámico de ciegas y gestión automática de posiciones en relación al dealer. Son reglas fundamentales para el motor de juego, por lo que no es un simple añadido. Estimo un tamaño L, debido a la complejidad técnica que implica en la implementación.                                                                            
+
+* **Prioridad:** Esta funcionalidad tiene prioridad alta para un perfil de usuario profesional y experimentado, ya que es clave para atraer a jugadores de alto nivel. Sin embargo, para la aplicación general de apuestas puede considerarse de prioridad media, ya que no todos los usuarios la demandarán.                                                    
+
+* **Condiciones de aceptación:**                                                                     
+  * El sistema debe permitir partidas de póker sin límite de apuesta (“No Limit”), sin restricciones máximas al subir o igualar   apuestas.    
+  * Las ciegas deben aumentar automáticamente cada cierto número de rondas o tiempo, configurado en las reglas de la partida.               
+  * Las posiciones de los jugadores deben rotar en cada ronda, moviéndose en relación al dealer de manera automática.                     
+  * El cambio de posiciones debe visualizarse claramente en la interfaz para que todos los jugadores sepan su rol en cada ronda   (dealer, ciega pequeña, ciega grande, etc.).                                               
+  * Las reglas deben replicar las condiciones estándar de los torneos profesionales, garantizando competitividad y realismo.
