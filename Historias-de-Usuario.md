@@ -46,3 +46,5 @@ Tasio Roza Domínguez es un joven de 19 años estudiante de Business Analytics e
     2.  Se debe de poder ver las estadísticas de los juegos realizados, es decir, visualizar las partidas jugadas o apuestas realizadas totales, la cantidad de ganadas con su porcentaje, los mismo con perdidas y la ganancia o deuda resultante.
     3.  Poder conectarse a los distintos torneos que se realizan.
     4.  Visualizar los torneos en los que participan determinados usuarios(ídolos).
+
+
