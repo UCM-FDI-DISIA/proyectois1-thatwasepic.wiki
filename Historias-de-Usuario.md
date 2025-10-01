@@ -67,3 +67,23 @@ Tiene una prioridad media-alta, pues las notificaciones a los usuarios no es nad
    * Adecuar las apuestas a la dificultad de cada acción, pues no es el mismo riesgo apostar a la victoria de un equipo de fútbol, que por así decirlo es “50/50”, que apostar a un resultado concreto. En este caso, se harían unas cuotas variables de forma exponencial según el tipo de apuesta, por ejemplo, si apostar a que un equipo hace más de x córners tiene cuota 1.2x, si en lugar de ser x fuesen 2x, pues sería cuota 1.22x, pues cuanto mayor sean los números a los que se apuestan, mayor es su dificultad. Y lo mismo podría ocurrir con el número de saques directos anotados en tenis, número de faltas en baloncesto…
    * Diseñar una casilla al crear una cuenta en la que informas si quieres recibir notificaciones de las nuevas apuestas a realizar. 
    * Saber en todo momento cual es el dinero que tienes dentro del saldo en el momento, sabiendo que el que esté siendo apostado, no es tuyo hasta que no se cumpla la apuesta. Es decir, restar el dinero del saldo en cuanto se confirme y devolverlo multiplicado por la cuota en cuanto el partido finalice, en caso de cumplirse, evidentemente.
+
+### Duponcio García
+
+Es un hombre de 72 años cuya vida gira en torno a su familia y sus pasatiempos. Aunque sus amigos se han mudado a residencias y la soledad ha tocado su puerta, disfruta de las frecuentes visitas de sus nietos, con quienes comparte historias de su juventud, especialmente su amor por el blackjack, que practicaba con sus amigos en los casinos locales. A pesar de la distancia, se siente cercano a su familia, especialmente después de aprender a usar la tablet que su hija le regaló por Navidad. Al principio, la tecnología le resultó ajena, pero pronto descubrió cómo jugar al blackjack en línea, lo que le permitió mantener viva su pasión y comunicarse más fácilmente con sus seres queridos.
+
+`Historia de usuario`
+
+* **Descripción:** "Como Duponcio, quiero una interfaz gráfica muy intuitiva con la que jugar cómodamente y que sea clara."
+
+* **Estimación de tamaño:** Dado que la interfaz constituye el componente fundamental de toda la aplicación, y no únicamente del juego preferido por Duponcio, considero imprescindible otorgarle una atención prioritaria. Una interfaz gráfica bien diseñada, que garantice una experiencia de usuario fluida, accesible e intuitiva, es esencial para asegurar el éxito de esta plataforma de apuestas. En este sentido, veo apropiado optar por un tamaño  L.
+
+
+* **Prioridad:** Estimo que esta sección del programa debe tener una prioridad elevada, ya que una interfaz gráfica deficiente comprometería gravemente la usabilidad del sistema en su conjunto. Por muy robustos y bien estructurados que estén los módulos internos o subprogramas, su funcionalidad quedaría deslucida o incluso inutilizada si la capa de interacción con el usuario —es decir, la interfaz— no cumple con los estándares de usabilidad, rendimiento y accesibilidad requeridos. La estabilidad y efectividad global de la aplicación dependen en gran medida de esta capa base.
+
+* **Condiciones de aceptación:**
+  *1. Que la faceta grafica sea fluida y facil de usar para usuarios de todas las edades a partir de 18 años.
+  *2. Un menu principal en el que puedas elegir el juego al que quieres jugar.
+  *3. Distintos apartados para saber el saldo que tienes, iniciar y cerrar sesion y poder ingresar y extraer el dinero.
+  *4. Dentro del blackjack, una mesa con un número limitado de personas y un dealer que vaya repartiendo las cartas.
+  *5. Que tenga las opciones básicas del blackjack, es decir poder doblar, dividir, pedir carta o plantarse.
