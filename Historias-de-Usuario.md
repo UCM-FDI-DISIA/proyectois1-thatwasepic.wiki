@@ -48,3 +48,22 @@ Tasio Roza Domínguez es un joven de 19 años estudiante de Business Analytics e
     4.  Visualizar los torneos en los que participan determinados usuarios(ídolos).
 
 
+### Manuel Antonio Pérez
+
+Graduado en Psicología. Desde pequeño le han apasionado los deportes, sobre todo el fútbol, el cual practicaba casi a diario, y,  además, siempre ha encontrado una gran fuente de entretenimiento en ver a la gente competir. Actualmente, está divorciado debido principalmente a su problema con el alcohol. Por ello, a sus 35 años volvió a casa de sus padres. Manuel perdió su trabajo en el ámbito de Recursos Humanos de una empresa por ir en repetidas ocasiones ebrio a la oficina. Mientras su madre manda currículums para intentar que alguien le contrate, él lo único que hace es ir al bar a ver el fútbol y cuidar de sus dos gatos. En resumen, es una persona sedentaria que ha generado problemas de sobrepeso con el tiempo y pasa horas sentado en el sofá con el portátil, el cual tiene abierto siempre el calendario de la Liga para ver a qué hora es el siguiente partido, y, por si fuera poco, un canal de Telegram en el que se comentan cuáles son las mejores cuotas para apostar en los partidos del día.
+
+`Historia de usuario`
+
+* **Descripción:** “Como Manuel quiero estar completamente informado de cualquier novedad sobre eventos deportivos para poder hacer apuestas en base a eso.”
+
+*  **Estimación de tamaño:** 
+Para poder llevar esto a cabo es necesario ir actualizando en tiempo real todos los eventos deportivos que se van a jugar y aplicarle una cuota fija previa al inicio del partido, y además, estar adecuada a la dificultad de que eso se produzca. Debido a que sería necesario que los partidos en los que se puede apostar se vayan cambiando constantemente y enviar una notificación a aquellos usuarios que lo deseen, considero un tamaño XL.
+**Prioridad:** 
+Tiene una prioridad media-alta, pues las notificaciones a los usuarios no es nada importante para el funcionamiento de la aplicación; sin embargo, gran parte de la base de las apuestas deportivas está en ir actualizando los partidos y crear una cuota adecuada, por lo que al implementar su funcionalidad serían totalmente necesarias. 
+*  **Condiciones de aceptación:**
+
+   * Actualizar en tiempo real los partidos que se van a jugar, los que se están jugando y los que han terminado ya. Para, respectivamente, puedan apostar al partido que está por empezar, sepan cómo va su apuesta, y para que tengan constancia de si han ganado o perdido dinero. 
+   * Introducir una opción de créditos de apuesta, en la que los nuevos usuarios apuesten con dinero “virtual”, y que, en caso de apuesta ganadora, la casa de apuesta descuente dichos créditos del beneficio total.
+   * Adecuar las apuestas a la dificultad de cada acción, pues no es el mismo riesgo apostar a la victoria de un equipo de fútbol, que por así decirlo es “50/50”, que apostar a un resultado concreto. En este caso, se harían unas cuotas variables de forma exponencial según el tipo de apuesta, por ejemplo, si apostar a que un equipo hace más de x córners tiene cuota 1.2x, si en lugar de ser x fuesen 2x, pues sería cuota 1.22x, pues cuanto mayor sean los números a los que se apuestan, mayor es su dificultad. Y lo mismo podría ocurrir con el número de saques directos anotados en tenis, número de faltas en baloncesto…
+   * Diseñar una casilla al crear una cuenta en la que informas si quieres recibir notificaciones de las nuevas apuestas a realizar. 
+   * Saber en todo momento cual es el dinero que tienes dentro del saldo en el momento, sabiendo que el que esté siendo apostado, no es tuyo hasta que no se cumpla la apuesta. Es decir, restar el dinero del saldo en cuanto se confirme y devolverlo multiplicado por la cuota en cuanto el partido finalice, en caso de cumplirse, evidentemente.
