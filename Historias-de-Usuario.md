@@ -27,7 +27,7 @@ Rocío tiene 24 años, es graduada en Ingenería de Telecomunicaciones y fue la 
 -   **Estimación de tamaño.** El perfil joven, aficionado a las apuestas de forma no asidua pero constante, y con preocupaciones laborales y financieras que motiven una gestión responsable de los gastos es bastante común. Además, el juego mencionado (la ruleta) es muy popular, y las funcionalidades solicitadas (acceso permanente al saldo y límites de depósito) son fundamentales debido a las políticas de juego responsable y regulaciones legales existentes. Por ello, considero que esta historia de usuario tiene tamaño XL.
 -   **Prioridad.** La prioridad de esta historia de usuario es *alta*, pues la funcionalidad que describe es fundamental para la puesta en marcha del servicio desde un punto de vista legal (véase el punto anterior).
 -   **Condiciones de aceptación.**
-    1.  El saldo debe guardarse en la cuenta del usuario, y se debe de poder visualizar de forma sencilla, en cualquier comento y desde cualquier dispositivo en el que se haya iniciado sesión.
+    1.  El saldo debe guardarse en la cuenta del usuario, y se debe poder visualizar de forma sencilla, en cualquier momento y desde cualquier dispositivo en el que se haya iniciado sesión.
     2.  Cualquier cambio en el saldo del usuario debe procesarse y hacerse visible en una cantidad de tiempo mínima.
     3.  Debe implementarse una función de establecimiento de límites que impida depositar una cantidad monetaria mayor a la indicada por el propio usuario en un mismo periodo temporal (diariamente, semanalmente, mensualmente, etc.).
         -   Esa cantidad depositada será acumulativa: no se permitirá depositar más de lo indicado sin importar si se ha intentado realizar en un solo movimiento monetario o en varios.
