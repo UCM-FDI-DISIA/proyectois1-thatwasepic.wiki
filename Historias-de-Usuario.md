@@ -122,3 +122,4 @@ Isabel tiene 45 años y es profesora de pilates en el polideportivo municipal de
 * **Condiciones de aceptación:** 
   * Desarrollar al menos 3 promociones distintas al mes para clientes ocasionales. o A todas estas promociones se puede acceder siendo nuevo cliente. 
   * Las promociones sean avisadas por correo electrónico o mediante notificación de la aplicación.
+
