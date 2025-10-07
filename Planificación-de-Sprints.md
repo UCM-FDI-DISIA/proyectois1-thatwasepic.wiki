@@ -1,4 +1,5 @@
 # Sprint I
--Planificar
+-Panificar.
+Tareas de prioridad muy alta primero.
 # Sprint II
 ...
