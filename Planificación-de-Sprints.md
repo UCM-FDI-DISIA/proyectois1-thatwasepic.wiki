@@ -1,7 +1,13 @@
 # Sprint I
-##
-### Objetivo: 
+
+### Objetivo
+
 En este primer sprint vamos a centrarnos en implementar las historias de usuario con prioridad muy alta pues son las básicas para poder empezar a desarrollar la casa de apuestas. Además, también intentaremos implementar las historias de usuario con prioridad alta con menor tamaño.
 
+1.  Desarrollar contenedor principal de la interfaz:
+    -    Incluir cuerpo de la interfaz donde se muestre el contenido específico de cada página.
+    -    Incluir encabezado común para todas las páginas de la aplicación.
+    
+    En la siguiente figura se muestra la distribución general de los elementos de la interfaz.
+
 # Sprint II
-...
