@@ -9,7 +9,7 @@ En este primer sprint vamos a centrarnos en implementar las historias de usuario
     -    Incluir encabezado común para todas las páginas de la aplicación.
     
     En la siguiente figura se muestra la distribución general de los elementos de la interfaz.
-    
+   ![Menu_principal](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/blob/main/Bocetos/Men%C3%BA_principal.png)
 2.  Al presionar el botón de iniciar sesión/registrarse, se redirigirá a la página de inicio de sesión, cuya interfaz se corresponderá con el siguiente boceto:
 
 # Sprint II
