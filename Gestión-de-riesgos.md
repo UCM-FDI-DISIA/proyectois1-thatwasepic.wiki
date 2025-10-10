@@ -4,6 +4,14 @@
 ## II Riesgos
 ### Riesgos Técnicos
 
-### Riesgos Técnicos
+### Riesgos de Mercado
 
-### Riesgos Técnicos
+### Riesgos de Estrategia
+
+### Riesgos de Ventas
+
+### Riesgos Administrativos
+
+### Riesgos Presupuestarios.
+
+## III Posibles soluciones.
