@@ -2,6 +2,18 @@
 
 En este apartado trataremos los distintos riesgos que pueden surgir a lo largo del desarrollo del proyecto, y abordaremos las posibles soluciones frente a ellos o mecanismos de minimización de los daños de los mismos.
 
+## Clasificación de riesgos
+
+Los posibles riesgos que conlleva este proyecto se clasifican según su naturaleza o tipo y asignándoles una prioridad. Estos tipos y prioridades son los que se detallan a continuación.
+
+### Tipos de riesgos
+
+-   **Riesgos técnicos:** aquellos cuya causa y posible solución involucra principalmente al código del software propio o externo que usa el proyecto y su integración con otras plataformas o servicios.
+-   **Riesgos de mercado:** aquellos que surgen de la competitividad con otros productos del sector que tengan características similares.
+-   **Riesgos de ventas:** aquellos que conlleven pérdida de visibilidad y/o adopción del producto por parte de los usuarios.
+-   **Riesgos administrativos:** aquellos relativos a la gestión y organización que realiza el grupo de trabajo sobre el proyecto (tanto en el desarrollo de software como tal, como en la planificación y documentación).
+-   **Riesgos presupuestarios:** aquellos que son producto de las limitaciones que los recursos disponibles pueden provocar en el proyecto, en términos de productividad en el desarrollo y posibilidades de implementar nuevas funcionalidades.
+
 ## Riesgos potenciales identificados
 
 | Gravedad | Tipo | Riesgo | Descripción | Probabilidad |
