@@ -1,1 +1,2 @@
 # Sprint 0
+En este sprint, lo que hicimos fue mas de introducción, creamos las historias de usuario en una wiki, lo que no sabíamos era que debíamos crearlo por separado y que no fuesen excesivamente largas como las hicimos por lo que el día de después de la presentación nos reunimos y pasamos las historias de usuario de la wiki a issues y ya desde ahí podemos ir marcando cuando terminamos de hacer cada una de ellas.
