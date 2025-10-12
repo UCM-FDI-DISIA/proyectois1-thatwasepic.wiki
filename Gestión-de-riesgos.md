@@ -16,7 +16,7 @@ Los posibles riesgos que conlleva este proyecto se clasifican según su naturale
 
 ### Orden de gravedad
 
-1.  **Muy grave ($1$):** riesgos de prioridad máxima que, en caso de no gestionarse debidamente, implicarían la muerte del producto en el mercado. Sus planes de mitigación deben estar *perfectamente elaborados* (y, a ser posible, constar de una solución alternativa o plan B en caso de que la solución deseable no sea aplicable) y listos para aplicarse de inmediato.
+1.  **Crítico ($1$):** riesgos de gravedad máxima que, en caso de no gestionarse debidamente, implicarían la muerte del producto en el mercado. Sus planes de mitigación deben estar *perfectamente elaborados* (y, a ser posible, constar de una solución alternativa o plan B en caso de que la solución deseable no sea aplicable) y listos para aplicarse de inmediato.
 2.  **Grave ($0.75$):** riesgos que podrían dañar seriamente la reputación del producto y provocar una pérdida significativa de usuarios (~40 %), pero que no implican su muerte inmediata.
 3.  **Considerable ($0.5$):** riesgos que pueden conllevar una pérdida notable de usuarios (~10 %), aunque no necesariamente por daños en la reputación, sino por no adaptarse a las necesidades de los usuarios.
 4.  **Leve ($0.25$):** riesgos cuyo impacto es perceptible, pero de los cuales la recuperación es relativamente sencilla.
