@@ -24,10 +24,13 @@ Los posibles riesgos que conlleva este proyecto se clasifican según su naturale
 ### Orden de prioridad
 
 En base al orden de gravedad ($g \in [0,1]$) y a la probabilidad ($p \in [0,1]$) que tiene cada riesgo, se calcula su prioridad ($P$) de acuerdo con la siguiente ecuación:
+
 $$
     P := g \cdot p
 $$
+
 para así asignarles una representación textual más simplificada en base a este criterio:
+
 $$
     \text{Prioridad} := \begin{cases}
         \text{Muy alta} & \text{si } P \geq 0.75 \\
