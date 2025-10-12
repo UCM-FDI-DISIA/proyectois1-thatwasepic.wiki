@@ -4,7 +4,7 @@ En este apartado trataremos los distintos riesgos que pueden surgir a lo largo d
 
 ## Clasificación de riesgos
 
-Los posibles riesgos que conlleva este proyecto se clasifican según su naturaleza o tipo y asignándoles una prioridad. Estos tipos y prioridades son los que se detallan a continuación.
+Los posibles riesgos que conlleva este proyecto se clasifican según su naturaleza o tipo y la gravedad de los mismos. También se predice la probabilidad de que estos ocurran, para después asignarles una prioridad en base a este criterio y a su gravedad. Estos tipos y gravedades son los que se detallan a continuación.
 
 ### Tipos de riesgos
 
@@ -13,6 +13,29 @@ Los posibles riesgos que conlleva este proyecto se clasifican según su naturale
 -   **Riesgos de ventas:** aquellos que conlleven pérdida de visibilidad y/o adopción del producto por parte de los usuarios.
 -   **Riesgos administrativos:** aquellos relativos a la gestión y organización que realiza el grupo de trabajo sobre el proyecto (tanto en el desarrollo de software como tal, como en la planificación y documentación).
 -   **Riesgos presupuestarios:** aquellos que son producto de las limitaciones que los recursos disponibles pueden provocar en el proyecto, en términos de productividad en el desarrollo y posibilidades de implementar nuevas funcionalidades.
+
+### Orden de gravedad
+
+1.  **Muy grave ($1$):** riesgos de prioridad máxima que, en caso de no gestionarse debidamente, implicarían la muerte del producto en el mercado. Sus planes de mitigación deben estar *perfectamente elaborados* (y, a ser posible, constar de una solución alternativa o plan B en caso de que la solución deseable no sea aplicable) y listos para aplicarse de inmediato.
+2.  **Grave ($0.75$):** riesgos que podrían dañar seriamente la reputación del producto y provocar una pérdida significativa de usuarios (~40 %), pero que no implican su muerte inmediata.
+3.  **Considerable ($0.5$):** riesgos que pueden conllevar una pérdida notable de usuarios (~10 %), aunque no necesariamente por daños en la reputación, sino por no adaptarse a las necesidades de los usuarios.
+4.  **Leve ($0.25$):** riesgos cuyo impacto es perceptible, pero de los cuales la recuperación es relativamente sencilla.
+
+### Orden de prioridad
+
+En base al orden de gravedad ($g \in [0,1]$) y a la probabilidad ($p \in [0,1]$) que tiene cada riesgo, se calcula su prioridad ($P$) de acuerdo con la siguiente ecuación:
+$$
+    P := g \cdot p
+$$
+para así asignarles una representación textual más simplificada en base a este criterio:
+$$
+    \text{Prioridad} := \begin{cases}
+        \text{Muy alta} & \text{si } P \geq 0.75 \\
+        \text{Alta} & \text{si } 0.5 \leq P < 0.75 \\
+        \text{Media} & \text{si } 0.25 \leq P < 0.5 \\
+        \text{Baja} & \text{si } P < 0.25
+    \end{cases}
+$$
 
 ## Riesgos potenciales identificados
 
