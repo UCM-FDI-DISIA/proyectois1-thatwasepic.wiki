@@ -10,8 +10,8 @@ Vamos a diferenciar dentro de todos los sistemas operativos existentes, dos de l
 _cd *la ruta hasta la carpeta donde se encuentran los archivos*_
 
 **2. Crear y activar el entorno virtual:**
-_python 3 -m venv venv
-source venv/bin/activate_
+_python 3 -m venv venv_
+_source venv/bin/activate_
 
 **3. Instalar dependencias necesarias para su funcionamiento:**
 _pip install -r requirements.txt_
@@ -25,10 +25,10 @@ Ahora veamos las pequeñas diferencias en el código al hacerlo en Windows, aunq
 **1. Abrir CMD y entrar a la carpeta del proyecto, poniendo lo siguiente:**
 _cd *C:la ruta hasta la carpeta donde se encuentran los archivos*_
 
-**2. Crear y activar el entorno virtual: **
-_python -m venv venv
+**2. Crear y activar el entorno virtual:**
+_python -m venv venv_
 
-.\venv\Scripts\activate_
+_.\venv\Scripts\activate_
 
 **3. Instalar dependencias necesarias para su funcionamiento:**
 
