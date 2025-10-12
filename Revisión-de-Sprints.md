@@ -1,2 +1,8 @@
 # Sprint 0
 En este sprint, lo que hicimos fue mas de introducción, creamos las historias de usuario en una wiki, lo que no sabíamos era que debíamos crearlo por separado y que no fuesen excesivamente largas como las hicimos por lo que el día de después de la presentación nos reunimos y pasamos las historias de usuario de la wiki a issues y ya desde ahí podemos ir marcando cuando terminamos de hacer cada una de ellas.
+
+# Sprint 1
+
+Ya en este nuevo sprint, hemos avanzado con el proyecto. 
+En cuanto a la parte del código, ya tenemos programado el menú principal y la pagina de iniciar sesión, el menú principal hemos puesto 5 apartados en los que vamos a poner cada juego que vamos a desarrollar con sus respectivas imágenes y una breve descripción de en que consiste cada juego. Respecto a la página de iniciar sesión están las dos opciones de registrarse para cuando te metes por primera vez en la cual tienes que meter tu email y luego crear tu nombre de usuario y contraseña para las próximas veces que te quieras meter iniciar sesión con ambas. 
+En cuanto a la parte de gestión en github, hemos pensado el nombre y diseñado el logo, también hemos realizado la lista de gestión de riesgos en la cual los clasificamos según el tipo que son(pueden ser administrativos, técnicos, de ventas, presupuestario y de mercado), hemos puesto la probabilidad de que ocurra cada riesgo y la gravedad del mismo, aparte hemos hecho el MVP y hemos creado un apartado en la wiki que explica que comandos tenemos que poner en python a la hora de que se genere el enlace para iniciar la casa de apuestas.
