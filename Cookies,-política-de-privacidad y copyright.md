@@ -1,6 +1,6 @@
 # 🧾 Política de Privacidad – ApuestasEducativas
 ## Última actualización: octubre de 2025
-     En ApuestasEducativas valoramos tu privacidad y nos comprometemos a proteger la información personal que nos proporciones. Esta política describe cómo recopilamos, utilizamos y protegemos tus datos dentro de la plataforma.
+En ApuestasEducativas valoramos tu privacidad y nos comprometemos a proteger la información personal que nos proporciones. Esta política describe cómo recopilamos, utilizamos y protegemos tus datos dentro de la plataforma.
 
 ### Datos que recopilamos
 Recogemos únicamente los datos necesarios para ofrecer el servicio: nombre de usuario, correo electrónico y contraseña cifrada. También se almacena información relacionada con el saldo virtual y la actividad dentro de la aplicación.
@@ -26,7 +26,7 @@ ApuestasEducativas es una plataforma de demostración sin dinero real. Su finali
 **Al registrarte o usar la plataforma, aceptas esta política de privacidad y el tratamiento de tus datos conforme a los fines aquí descritos.**
 
 # 🍪 Política de Cookies – ApuestasEducativas
-   En ApuestasEducativas utilizamos cookies propias para garantizar el correcto funcionamiento del sitio y ofrecer una experiencia de usuario óptima.
+En ApuestasEducativas utilizamos cookies propias para garantizar el correcto funcionamiento del sitio y ofrecer una experiencia de usuario óptima.
 **¿Aceptas las cookies de esta plataforma?     SI       NO**
 
 ## Leer más:
