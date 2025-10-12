@@ -7,25 +7,33 @@ Vamos a diferenciar dentro de todos los sistemas operativos existentes, dos de l
 ## MacOS
 
 **1. Abrir Terminal y entrar a la carpeta del proyecto, poniendo lo siguiente:**
+
 _cd *la ruta hasta la carpeta donde se encuentran los archivos*_
 
 **2. Crear y activar el entorno virtual:**
+
 _python 3 -m venv venv_
+
 _source venv/bin/activate_
 
 **3. Instalar dependencias necesarias para su funcionamiento:**
+
 _pip install -r requirements.txt_
 
 **4. Inicializar la base de datos:**_
+
 _python3 app.py_
+
 Ahora veamos las pequeñas diferencias en el código al hacerlo en Windows, aunque la estructura de pasos es la misma.
 
 ## Windows
 
 **1. Abrir CMD y entrar a la carpeta del proyecto, poniendo lo siguiente:**
+
 _cd *C:la ruta hasta la carpeta donde se encuentran los archivos*_
 
 **2. Crear y activar el entorno virtual:**
+
 _python -m venv venv_
 
 _.\venv\Scripts\activate_
