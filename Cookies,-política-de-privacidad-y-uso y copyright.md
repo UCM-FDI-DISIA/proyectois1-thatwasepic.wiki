@@ -29,7 +29,7 @@ ApuestasEducativas es una plataforma de demostración sin dinero real. Su finali
    En ApuestasEducativas utilizamos cookies propias para garantizar el correcto funcionamiento del sitio y ofrecer una experiencia de usuario óptima.
 **¿Aceptas las cookies de esta plataforma?     SI       NO**
 
-## Leer mas
+## Leer más:
 Tipos de cookies utilizadas:
 - Cookies esenciales: necesarias para iniciar sesión, mantener tu sesión activa y gestionar el saldo virtual.
 - Cookies de personalización: recuerdan ajustes de idioma o visualización.
@@ -43,6 +43,6 @@ Todos los derechos reservados.
 Plataforma desarrollada con fines exclusivamente educativos
 
 ## Leer más:
-   Todos los elementos de la plataforma —textos, código, interfaz y materiales asociados— se publican con fines educativos dentro del marco académico de la asignatura Desarrollo e Integración de Sistemas de Información y Aplicaciones (DISIA).
+   Todos los elementos de la plataforma —textos, código, interfaz y materiales asociados— se publican con fines educativos.
    El uso de ApuestasEducativas está limitado a fines formativos y de demostración.
    No está permitido su uso comercial, reproducción o distribución sin autorización expresa ni la omisión del reconocimiento de la fuente original.
