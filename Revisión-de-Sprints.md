@@ -1,8 +1,33 @@
 # Sprint 0
-En este sprint, lo que hicimos fue mas de introducción, creamos las historias de usuario en una wiki, lo que no sabíamos era que debíamos crearlo por separado y que no fuesen excesivamente largas como las hicimos por lo que el día de después de la presentación nos reunimos y pasamos las historias de usuario de la wiki a issues y ya desde ahí podemos ir marcando cuando terminamos de hacer cada una de ellas.
+Durante este sprint, las tareas desarrolladas estuvieron principalmente orientadas a la fase introductoria del proyecto. En primer lugar, elaboramos las historias de usuario y las incorporamos en la wiki del repositorio.
+
+Sin embargo, tras la presentación, identificamos que las historias de usuario debían crearse de forma individual y que no debían ser tan extensas como las redactadas inicialmente. Por ello, procedimos a trasladar las historias de usuario desde la wiki hacia el apartado de issues dentro de GitHub.
+
+A partir de ese momento, contamos con un sistema más organizado que nos permite marcar el progreso de cada historia de usuario conforme se completa, facilitando así el seguimiento y la gestión del desarrollo del proyecto.
 
 # Sprint 1
 
-Ya en este nuevo sprint, hemos avanzado con el proyecto. 
-En cuanto a la parte del código, ya tenemos programado el menú principal y la pagina de iniciar sesión, el menú principal hemos puesto 5 apartados en los que vamos a poner cada juego que vamos a desarrollar con sus respectivas imágenes y una breve descripción de en que consiste cada juego. Respecto a la página de iniciar sesión están las dos opciones de registrarse para cuando te metes por primera vez en la cual tienes que meter tu email y luego crear tu nombre de usuario y contraseña para las próximas veces que te quieras meter iniciar sesión con ambas. 
-En cuanto a la parte de gestión en github, hemos pensado el nombre y diseñado el logo, también hemos realizado la lista de gestión de riesgos en la cual los clasificamos según el tipo que son(pueden ser administrativos, técnicos, de ventas, presupuestario y de mercado), hemos puesto la probabilidad de que ocurra cada riesgo y la gravedad del mismo, aparte hemos hecho el MVP(producto mínimo viable) en donde redactamos que es lo mínimo que debemos tener si no podemos realizar todo lo demás y por ultimo hemos creado un apartado en la wiki llamado que explica que comandos tenemos que poner en python a la hora de que se genere el enlace para iniciar la casa de apuestas.
+Durante este nuevo sprint, hemos logrado avances significativos en el desarrollo del proyecto, tanto en la parte técnica como en la gestión del mismo.
+
+Desarrollo del Código
+
+En el ámbito del desarrollo, ya se encuentra programado el menú principal y la página de inicio de sesión.
+El menú principal cuenta con cinco apartados, en los cuales se incluirán los distintos juegos que desarrollaremos. Cada uno de estos apartados contendrá su imagen representativa y una breve descripción sobre la dinámica y el objetivo del juego.
+
+Respecto a la página de inicio de sesión, se han implementado dos opciones:
+
+Registro de nuevos usuarios, destinado a quienes ingresan por primera vez, solicitando su correo electrónico, nombre de usuario y contraseña.
+
+Inicio de sesión, para usuarios ya registrados, quienes podrán acceder utilizando su nombre de usuario y contraseña creados previamente.
+
+Gestión del Proyecto en GitHub
+
+En cuanto a la gestión del proyecto, hemos avanzado en varios aspectos relevantes:
+
+Se ha definido el nombre del proyecto y diseñado su logotipo, consolidando la identidad visual del mismo.
+
+Se ha elaborado una lista de gestión de riesgos, en la cual los riesgos se clasifican según su naturaleza: administrativos, técnicos, de ventas, presupuestarios o de mercado. Para cada riesgo, se ha determinado su probabilidad de ocurrencia y su nivel de gravedad.
+
+Se ha desarrollado el MVP (Producto Mínimo Viable), documento que detalla los elementos esenciales que debe incluir el proyecto en caso de no poder completarse en su totalidad.
+
+Finalmente, se ha creado un apartado en la wiki del repositorio, titulado Funcionamiento del servidor local, donde se explican los comandos necesarios en Python para generar el enlace que permite iniciar la casa de apuestas en entorno local.
