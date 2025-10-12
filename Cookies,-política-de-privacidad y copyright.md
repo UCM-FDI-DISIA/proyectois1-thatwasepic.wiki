@@ -38,8 +38,11 @@ Tipos de cookies utilizadas:
 
 # ©️ Aviso Legal y Copyright – ApuestasEducativas
 (a pie de página)
+
 © 2025 ApuestasEducativas — Proyecto académico UCM.
+
 Todos los derechos reservados.
+
 Plataforma desarrollada con fines exclusivamente educativos
 
 ## Leer más:
