@@ -27,11 +27,11 @@
 
 * Se ha definido el nombre del proyecto y diseñado su logotipo, consolidando la identidad visual del mismo.
 
-* Se ha elaborado una lista de gestión de riesgos, en la cual los riesgos se clasifican según su naturaleza: administrativos, técnicos, de ventas, presupuestarios o de mercado. Para cada riesgo, se ha determinado su probabilidad de ocurrencia y su nivel de gravedad.
+* Se ha elaborado una _lista de gestión de riesgos_, en la cual los riesgos se clasifican según su naturaleza: administrativos, técnicos, de ventas, presupuestarios o de mercado. Para cada riesgo, se ha determinado su probabilidad de ocurrencia y su nivel de gravedad.
 
-* Se ha desarrollado el MVP (Producto Mínimo Viable), documento que detalla los elementos esenciales que debe incluir el proyecto en caso de no poder completarse en su totalidad.
+* Se ha desarrollado el _MVP_ (Producto Mínimo Viable), documento que detalla los elementos esenciales que debe incluir el proyecto en caso de no poder completarse en su totalidad.
 
--Finalmente, se ha creado un apartado en la wiki del repositorio, titulado Funcionamiento del servidor local, donde se explican los comandos necesarios en Python para generar el enlace que permite iniciar la casa de apuestas en entorno local.
+-Finalmente, se ha creado un apartado en la wiki del repositorio, titulado _Funcionamiento del servidor local_, donde se explican los comandos necesarios en Python para generar el enlace que permite iniciar la casa de apuestas en entorno local.
 
 # Sprint II
 ...
