@@ -32,6 +32,7 @@
 * Se ha desarrollado el MVP (Producto Mínimo Viable), documento que detalla los elementos esenciales que debe incluir el proyecto en caso de no poder completarse en su totalidad.
 
 -Finalmente, se ha creado un apartado en la wiki del repositorio, titulado Funcionamiento del servidor local, donde se explican los comandos necesarios en Python para generar el enlace que permite iniciar la casa de apuestas en entorno local.
+
 # Sprint II
 ...
 # Sprint II
