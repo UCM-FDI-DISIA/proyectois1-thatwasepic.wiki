@@ -1,6 +1,6 @@
-## 📋 Criterios Generales
+## Criterios Generales
 
-### ✅ Funcionalidad
+### Funcionalidad
 - **Funcionamiento sin errores**
 - **Adaptable** en dispositivos móviles, tablet y desktop
 - **Una Navegación fácil e intuitiva** entre todas las páginas
@@ -8,26 +8,26 @@
 - **Carga rápida** 
 - **Multijugador**, hay un modo Versus contra otro/s jugador/es
 
-### 🔐 Seguridad
+### Seguridad
 - **Autenticación** de los datos proporcionados por usiario
 - **Encriptamiento** de coontraseñas
 - **Protección** contra ataques cibernéticos
 - **Sesiones** manejadas correctamente
 - **Datos personales** protegidos(como correo u otros que se quieran proporcionar)_
 
-### 🎨 Diseño Gráfico
+### Diseño Gráfico
 - **Diseño consistente** en las paginás navegadas.
 - **Animaciones** para todas las acciones del usuario
 - **Mensajes de error** claros y útiles con información del fallo
 - **Iconos** coherentes para representar distintos juegos
 ---
-## 🏠 Página Principal
+## Página Principal
 - **Cabecera** con logo y navegación principal
 - **Menú de deportes** accesible
 - **Torneos** visibles (si hay)
 - **Pie de página** con _enlaces legales y de contacto_
 ---
-## 🔐 Autenticación
+## Autenticación
 ### Inicio de Sesión
 - **Validación** de datos
 - **Manejo de usuarios**, solo es posible acceder a usuarios con datos correctos
@@ -37,7 +37,7 @@
 - **Aceptación** de términos y condiciones legales
 - **Confirmación** de registro exitoso(mensaje)
 ---
-## 👤 Perfil de Usuario
+## Perfil de Usuario
 
 ### Ajustes de Cuenta
 - **Edición** de datos personales (nombre,email,...)
@@ -50,14 +50,14 @@
 - **Estadísticas** de apuestas (victorias, ganancias, total apuestas,...)
 - **Saldo actualizado**
 ---
-## 🎲 Juegos de Azar
+## Juegos de Azar
 ### Proceso de Apuesta
 - **Confirmación** antes de realizar apuesta
 - **Feedback inmediato** (un mensaje de éxito/fallo)
 - **Actualización** de saldo inmediata
 - **Historial** de apuestas actualizado
 ---
-## ⚙️ Aspectos Técnicos
+## Aspectos Técnicos
 ### Backend
 
 ### Frontend
@@ -67,7 +67,7 @@
 - **Servidor** estable
 - **Monitarización** desde la base de datos.
 ---
-## 📝 Documentación
+## Documentación
 
 ### Para Usuarios
 - **FAQ** con preguntas frecuentes
@@ -79,10 +79,10 @@
 - **Bibliografía**
 - **Avances de Sprints**
 ---
-## 🛡️ Legal y Cumplimiento
+## Legal y Cumplimiento
 - **Política de privacidad** 
 - **Cookies** configuradas
 - **Verificación de edad**
 - **Juego responsable**
 ---
-## 🎯 Criterios de Aceptación
+##  Criterios de Aceptación
