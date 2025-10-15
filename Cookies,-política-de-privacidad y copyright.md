@@ -1,4 +1,4 @@
-# 🧾 Política de Privacidad – LogBait
+# 🧾 Política de Privacidad
 ## Última actualización: octubre de 2025
 En LogBait valoramos tu privacidad y nos comprometemos a proteger la información personal que nos proporciones. Esta política describe cómo recopilamos, utilizamos y protegemos tus datos dentro de la plataforma.
 
@@ -25,7 +25,7 @@ LogBait es una plataforma de demostración sin dinero real. Su finalidad es excl
 
 **Al registrarte o usar la plataforma, aceptas esta política de privacidad y el tratamiento de tus datos conforme a los fines aquí descritos.**
 
-# 🍪 Política de Cookies – ApuestasEducativas
+# 🍪 Política de Cookies
 En LogBait utilizamos cookies propias para garantizar el correcto funcionamiento del sitio y ofrecer una experiencia de usuario óptima.
 **¿Aceptas las cookies de esta plataforma?     SI       NO**
 
@@ -36,7 +36,7 @@ Tipos de cookies utilizadas:
 - Cookies de sesión: se eliminan automáticamente al cerrar el navegador.
     Puedes configurar tu navegador para bloquear o eliminar las cookies en cualquier momento, aunque algunas partes del sitio podrían dejar de funcionar correctamente.
 
-# ©️ Aviso Legal y Copyright – ApuestasEducativas
+# ©️ Aviso Legal y Copyright
 (a pie de página)
 
 © 2025 LogBait — Proyecto académico UCM.
@@ -47,5 +47,5 @@ Plataforma desarrollada con fines exclusivamente educativos
 
 ## Leer más:
    Todos los elementos de la plataforma —textos, código, interfaz y materiales asociados— se publican con fines educativos.
-   El uso de ApuestasEducativas está limitado a fines formativos y de demostración.
+   El uso de LogBait está limitado a fines formativos y de demostración.
    No está permitido su uso comercial, reproducción o distribución sin autorización expresa ni la omisión del reconocimiento de la fuente original.
