@@ -1,4 +1,4 @@
-## **Criterios Generale**
+## **Criterios Generales**
 
 ### Funcionalidad
 - **Funcionamiento sin errores**
