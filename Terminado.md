@@ -81,6 +81,7 @@
 - **[README.md](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/blob/main/README.md)** 
 - **Guías**
 - **Bibliografía**
+- **[Gestión de Riesgos](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Gesti%C3%B3n-de-riesgos)**
 - **[Planificación de Sprints](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Planificaci%C3%B3n-de-Sprints)**
 - **[Revisión de Sprints](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Revisi%C3%B3n-de-Sprints)**
 ---
