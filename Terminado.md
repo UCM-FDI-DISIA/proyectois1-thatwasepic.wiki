@@ -1,4 +1,4 @@
-## Criterios Generales
+## **Criterios Generale**
 
 ### Funcionalidad
 - **Funcionamiento sin errores**
@@ -64,12 +64,12 @@
 - **Logs** de errores y de posibles causas
 ### Frontend
 - **Código comentado**
-- **Código eficiente**, hace lo qye tiene que hacer de manera óptima
+- **Código eficiente**, hace lo que tiene que hacer de manera óptima
 
 ### Otros
 - **Dominio**, para acceder a la casa de apuestas
 - **Servidor** estable
-- **Monitarización** panel administrativo.
+- **Monitarización** _panel administrativo_.
 ---
 ## Documentación
 
@@ -78,16 +78,18 @@
 - **Tutorial** de primer uso
 - **Términos y condiciones**
 ### Para Desarrollo
-- **README.md** 
+- **[README.md](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/blob/main/README.md)** 
 - **Guías**
 - **Bibliografía**
-- **Avances de Sprints**
+- **[Planificación de Sprints](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Planificaci%C3%B3n-de-Sprints)**
+- **[Revisión de Sprints](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Revisi%C3%B3n-de-Sprints)**
 ---
 ## Legal y Cumplimiento
-- **Política de privacidad** 
-- **Cookies** configuradas
+- **[Política de privacidad](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Cookies,-pol%C3%ADtica-de-privacidad%C2%A0y%C2%A0copyright#-pol%C3%ADtica-de-privacidad--logbait)** 
+- **[Cookies](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Cookies,-pol%C3%ADtica-de-privacidad%C2%A0y%C2%A0copyright#-pol%C3%ADtica-de-cookies--apuestaseducativas)**
+- **[Copyright](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Cookies,-pol%C3%ADtica-de-privacidad%C2%A0y%C2%A0copyright#%EF%B8%8F-aviso-legal-y-copyright--apuestaseducativas)**
 - **Verificación de edad**
 - **Juego responsable**
 ---
 ##  Criterios de Aceptación
-- Ver las historias de usuario
+- Ver las [Historias de Usuarios](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Historias-de-Usuario)
