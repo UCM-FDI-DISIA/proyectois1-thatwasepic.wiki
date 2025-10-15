@@ -53,6 +53,18 @@ Evaluamos distintas alternativas para gestionar el servidor:
 - Discusión de temas clave del proyecto
 - Alineación de objetivos y próximos pasos
 
+**9. Creación de futuras páginas de Wiki**
+- Bibliografía
+- Tutorial de uso
+- Distintas guías
+- FAQ
+
+**10. Diseño de Logo y nombre**
+
+- Hemos pensado en llamar nuestra platadorma **LogBait** con el siguiente logo:
+- Está inspirado por un juego popular Clash Royal y más en concreto a un tipo determinado de mazo que tiene el mismo nombre.
+
+
 ---
 
 # Sprint II
