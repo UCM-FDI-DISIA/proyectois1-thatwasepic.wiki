@@ -59,13 +59,17 @@
 ---
 ## Aspectos Técnicos
 ### Backend
-
+- **Base de Datos** para almacenar información relevante a la plataforma
+- **Tests Automatizados** para distintas partes funcionales del código
+- **Logs** de errores y de posibles causas
 ### Frontend
+- **Código comentado**
+- **Código eficiente**, hace lo qye tiene que hacer de manera óptima
 
 ### Otros
-- **Dominio**
+- **Dominio**, para acceder a la casa de apuestas
 - **Servidor** estable
-- **Monitarización** desde la base de datos.
+- **Monitarización** panel administrativo.
 ---
 ## Documentación
 
@@ -86,3 +90,4 @@
 - **Juego responsable**
 ---
 ##  Criterios de Aceptación
+- Ver las historias de usuario
