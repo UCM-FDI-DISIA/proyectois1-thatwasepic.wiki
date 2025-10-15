@@ -86,8 +86,8 @@
 ---
 ## Legal y Cumplimiento
 - **[Política de privacidad](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Cookies,-pol%C3%ADtica-de-privacidad%C2%A0y%C2%A0copyright#-pol%C3%ADtica-de-privacidad--logbait)** 
-- **[Cookies](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Cookies,-pol%C3%ADtica-de-privacidad%C2%A0y%C2%A0copyright#-pol%C3%ADtica-de-cookies--apuestaseducativas)**
-- **[Copyright](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Cookies,-pol%C3%ADtica-de-privacidad%C2%A0y%C2%A0copyright#%EF%B8%8F-aviso-legal-y-copyright--apuestaseducativas)**
+- **[Cookies](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Cookies,-pol%C3%ADtica-de-privacidad%C2%A0y%C2%A0copyright#-pol%C3%ADtica-de-cookies)**
+- **[Copyright](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Cookies,-pol%C3%ADtica-de-privacidad%C2%A0y%C2%A0copyright#%EF%B8%8F-aviso-legal-y-copyright)**
 - **Verificación de edad**
 - **Juego responsable**
 ---
