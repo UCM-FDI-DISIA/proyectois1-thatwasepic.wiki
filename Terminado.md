@@ -1,4 +1,4 @@
-## 📋 Criterios Generales de "Terminado"
+## 📋 Criterios Generales
 
 ### ✅ Funcionalidad
 - **Funcionamiento sin errores**
@@ -26,7 +26,7 @@
 - **Menú de deportes** accesible
 - **Torneos** visibles (si hay)
 - **Pie de página** con _enlaces legales y de contacto_
-
+---
 ## 🔐 Autenticación
 ### Inicio de Sesión
 - **Validación** de datos
@@ -36,7 +36,7 @@
 - **Verificación de email**
 - **Aceptación** de términos y condiciones legales
 - **Confirmación** de registro exitoso(mensaje)
-
+---
 ## 👤 Perfil de Usuario
 
 ### Ajustes de Cuenta
@@ -49,12 +49,40 @@
 - **Historial de transacciones**
 - **Estadísticas** de apuestas (victorias, ganancias, total apuestas,...)
 - **Saldo actualizado**
-
+---
 ## 🎲 Juegos de Azar
 ### Proceso de Apuesta
 - **Confirmación** antes de realizar apuesta
 - **Feedback inmediato** (un mensaje de éxito/fallo)
 - **Actualización** de saldo inmediata
 - **Historial** de apuestas actualizado
-
+---
 ## ⚙️ Aspectos Técnicos
+### Backend
+
+### Frontend
+
+### Otros
+- **Dominio**
+- **Servidor** estable
+- **Monitarización** desde la base de datos.
+---
+## 📝 Documentación
+
+### Para Usuarios
+- **FAQ** con preguntas frecuentes
+- **Tutorial** de primer uso
+- **Términos y condiciones**
+### Para Desarrollo
+- **README.md** 
+- **Guías**
+- **Bibliografía**
+- **Avances de Sprints**
+---
+## 🛡️ Legal y Cumplimiento
+- **Política de privacidad** 
+- **Cookies** configuradas
+- **Verificación de edad**
+- **Juego responsable**
+---
+## 🎯 Criterios de Aceptación
