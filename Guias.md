@@ -1,10 +1,12 @@
+# 1. Funcionamiento del servidor local
+
 Nuestro proyecto, en principio, tiene como base la creación de un servidor local, a través de diferentes comandos en la terminal. Para ello, se realizará una serie de pasos para facilitarlo. 
 
 Es imprescindible antes de comenzar, tener descargado, al menos, **Python 3.08 o superior** y tener descargado los archivos dentro de la misma carpeta. 
 
 Vamos a diferenciar dentro de todos los sistemas operativos existentes, dos de los más utilizados actualmente, como son **MacOS** y **Windows**.
 
-## MacOS
+##  MacOS
 
 **1. Abrir Terminal y entrar a la carpeta del proyecto, poniendo lo siguiente:**
 
