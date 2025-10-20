@@ -72,6 +72,9 @@ Evaluamos distintas alternativas para gestionar el servidor:
 
 En este segundo sprint vamos a centrarnos en implementar las historias de usuario referentes a la implementación de los juegos para poder empezar a jugar.
 Además, empezaremos a implementar ficheros de pruebas unitarias.
+---
+
+### 📋 Tareas Principales
 
 # Sprint III  
 *Próximamente...*
