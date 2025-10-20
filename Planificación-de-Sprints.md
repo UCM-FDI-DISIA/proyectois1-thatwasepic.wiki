@@ -110,7 +110,7 @@ Además, empezaremos a implementar ficheros de pruebas unitarias.
 - FAQ, tutorial de uso
 - Términos de aceptación.
 - Bibliografia
-
+- Revisión del Sprint I
 # Sprint III  
 *Próximamente...*
 
