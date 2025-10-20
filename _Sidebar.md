@@ -1,0 +1,22 @@
+### 🏠 Inicio
+- [Home](Home)
+
+### 📚 Documentación
+- [Guías](Guías)
+- [Tutorial de uso](Tutorial-de-uso)
+- [FAQ](FAQ)
+
+### 🚀 Desarrollo Ágil
+- [Historias de Usuario](Historias-de-Usuario)
+- [Planificación de Sprints](Planificación-de-Sprints)
+- [Revisión de Sprints](Revisión-de-Sprints)
+- [Producto mínimo viable (MVP)](Producto-mínimo-viable-MVP)
+
+### 📋 Gestión de Proyectos
+- [Propuestas de proyecto](Propuestas-de-proyecto)
+- [Gestión de riesgos](Gestión-de-riesgos)
+- [Terminado](Terminado)
+
+### ⚖️ Legal
+- [Cookies, política de privacidad y copy...](Cookies-política-de-privacidad-y-copy)
+- [Bibliografía](Bibliografía)
