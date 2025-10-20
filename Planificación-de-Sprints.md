@@ -68,7 +68,9 @@ Evaluamos distintas alternativas para gestionar el servidor:
 ---
 
 # Sprint II
-*Próximamente...*
+🎯 Objetivos
+
+En este segundo sprint vamos a centrarnos en implementar las historias de usuario referentes a la implementación de los juegos para poder empezar a jugar.
 
 # Sprint III  
 *Próximamente...*
