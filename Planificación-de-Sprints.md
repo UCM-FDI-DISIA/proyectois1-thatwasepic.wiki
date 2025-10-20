@@ -81,4 +81,4 @@ Evaluamos distintas alternativas para gestionar el servidor:
 
 ---
 
-**✨ Estado:** En progreso | **🎯 Sprint activo:** Sprint I
+**✨ Estado:** En progreso | **🎯 Sprint activo:** Sprint II
