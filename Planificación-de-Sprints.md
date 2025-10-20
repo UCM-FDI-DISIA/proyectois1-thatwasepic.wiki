@@ -13,13 +13,13 @@ En este primer sprint vamos a centrarnos en implementar las historias de usuario
 - Crear el encabezado común para todas las páginas de la aplicación
 - Seguir la estructura mostrada en el boceto del menú principal:
 
-![Menu_principal](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/blob/main/Bocetos/Men%C3%BA_principal.png)
+![Menu_principal](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/blob/main/assets/bocetos/inicio_de_sesion.png)
 
 **2. 🔐 Página de Inicio de Sesión**
 - Al presionar "Iniciar sesión/Registrarse", redirigir a la página para identificarse
 - Implementar la interfaz según el boceto:
 
-![Inicio de sesión](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/blob/main/Bocetos/Inicio_de_sesion.png?raw=true)
+![Inicio de sesión](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/blob/main/assets/bocetos/menu_principal.png)
 
 **3. ⚠️ Gestión de Riesgos**
 - Identificar y documentar posibles riesgos del proyecto
