@@ -81,6 +81,36 @@ Además, empezaremos a implementar ficheros de pruebas unitarias.
 - Ajustar el sistema de puntos en base al criterio del casino.
 - Implementar funcionalidad completa.
 
+**2. Desarrollo e implementación completa de Tragaperras(Slots)**
+- Redactar una breve descripción del mismo.
+- Pensar en distintos coeficientes de premio en caso de victoria del jugador.
+- Implementar funcionalidad completa.
+
+**3. Desarrollo e implementación completa de Ruleta**
+- Describir
+
+**4. Desarrollo e implementación completa de Carreras de Caballos**
+- Describir
+
+**5. Desarrollo e implementación completa de CoinFlip**
+- Describir
+
+**6. Comenzar el desarollo e implementacón de la página de las _estadísticas de cada usuario_**
+- Organizar el tipo de información que le será útil a usuarios de la plataforma
+- Implementar de manera correcta las relaciones de cada juego con la base de datos
+- Implementar la página web en la que será visible toda esta parte de estadísticas
+- Pensar como será la página , cuando se va a introducir el modo versus(multijugador)
+
+**7. Hacer una página en la cual se refleja los datos de cada usuario.**
+- Implementar la posibilidad de cambiar los datos personales desde este sitio web.
+- Agregar un botón para añadir saldo a la cuenta para seguir jugando.
+
+**8. Redacción de documentación complementaria**
+- Las prubas unitarias
+- FAQ, tutorial de uso
+- Términos de aceptación.
+- Bibliografia
+
 # Sprint III  
 *Próximamente...*
 
