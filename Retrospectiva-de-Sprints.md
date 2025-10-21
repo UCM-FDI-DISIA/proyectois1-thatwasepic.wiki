@@ -9,6 +9,24 @@ Una vez completada esta etapa, el equipo volvió a reunirse para trasladar las c
 
 # Sprint I
 
+Durante este sprint, el trabajo se centró principalmente en tareas de documentación. No obstante, también se lograron avances significativos en el desarrollo del código, entre los cuales destaca la creación del menú principal, una funcionalidad esencial para el correcto funcionamiento del proyecto. Además, se implementaron las opciones de registro e inicio de sesión, fundamentales para la interacción de los usuarios con la aplicación.
+
+Para optimizar el trabajo en equipo, se realizó una reunión en la que se definió y distribuyó la carga laboral de la siguiente manera:
+
+Fernando se encargó del apartado visual, realizando una búsqueda y propuesta de diferentes nombres y logotipos para el proyecto. Finalmente, el grupo seleccionó el nombre y el logotipo más adecuados para representar nuestra casa de apuestas.
+
+Jesús se ocupó de la gestión de riesgos, elaborando un plan en el que identificó los posibles inconvenientes que podrían surgir durante el desarrollo del proyecto, estimando tanto la probabilidad de ocurrencia como la gravedad de sus consecuencias.
+
+Clara trabajó en el marco legal, redactando las políticas de cookies, privacidad y derechos de autor (copyright).
+
+Sergio elaboró una guía técnica de inicialización del sitio web, detallando los pasos y comandos necesarios en Python para ejecutar correctamente la página, tanto en sistemas macOS como Windows, hasta llegar a la generación del enlace de acceso al servidor.
+
+Román asumió la parte más técnica y práctica, desarrollando el código del menú principal, así como la funcionalidad de registro e inicio de sesión. Además, se encargó de la configuración del servidor, que permite el despliegue del enlace de la página web.
+
+Joan colaboró en los aspectos visuales y funcionales, mejorando la estructura y el formato del menú principal para lograr una interfaz más clara, ordenada y fácil de usar.
+
+Pablo se responsabilizó de la documentación general, registrando los avances realizados y elaborando los informes correspondientes a la revisión y retrospectiva de los sprints.
+
 # Sprint II
 
 # Sprint III
