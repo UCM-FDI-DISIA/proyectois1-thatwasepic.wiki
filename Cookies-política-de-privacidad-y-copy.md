@@ -36,7 +36,7 @@ Tipos de cookies utilizadas:
 - Cookies de sesión: se eliminan automáticamente al cerrar el navegador.
     Puedes configurar tu navegador para bloquear o eliminar las cookies en cualquier momento, aunque algunas partes del sitio podrían dejar de funcionar correctamente.
 
-#Términos de aceptación
+# Términos de aceptación
 
 
 # ©️ Aviso Legal y Copyright
