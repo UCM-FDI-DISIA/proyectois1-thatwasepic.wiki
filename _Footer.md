@@ -1,5 +1,3 @@
----
-
 ### 🔗 Enlaces Rápidos
 - [Home](Home)
 - [Guías](Guías)
