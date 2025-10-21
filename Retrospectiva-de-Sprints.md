@@ -19,7 +19,7 @@ Jesús se ocupó de la gestión de riesgos, elaborando un plan en el que identif
 
 Clara trabajó en el marco legal, redactando las políticas de cookies, privacidad y derechos de autor (copyright).
 
-Sergio elaboró una guía técnica de inicialización del sitio web, detallando los pasos y comandos necesarios en Python para ejecutar correctamente la página, tanto en sistemas macOS como Windows, hasta llegar a la generación del enlace de acceso al servidor.
+Sergio elaboró una guía técnica de inicialización del sitio web, detallando los pasos y comandos necesarios en Python para ejecutar correctamente la página, tanto en sistemas macOS como Windows, hasta llegar a la generación del enlace de acceso al servidor. Además, fue responsable de la creación del producto mínimo viable (MVP), estableciendo la primera versión funcional del proyecto que permite validar su estructura básica y sus funcionalidades esenciales.
 
 Román asumió la parte más técnica y práctica, desarrollando el código del menú principal, así como la funcionalidad de registro e inicio de sesión. Además, se encargó de la configuración del servidor, que permite el despliegue del enlace de la página web.
 
