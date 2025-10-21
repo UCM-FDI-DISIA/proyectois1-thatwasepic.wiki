@@ -107,7 +107,7 @@ El usuario utiliza el servicio bajo su propia responsabilidad y acepta que las a
 
 Estos Términos y Condiciones se regirán por la legislación vigente en España, y cualquier controversia será sometida a los tribunales competentes de dicha jurisdicción.
 
-✅ Aceptación
+## ✅ Aceptación
 
 Al marcar la casilla “He leído y acepto los Términos y Condiciones de Uso” y presionar el botón “Registrarse”, el usuario declara expresamente su conformidad con el contenido completo del presente documento.
 
