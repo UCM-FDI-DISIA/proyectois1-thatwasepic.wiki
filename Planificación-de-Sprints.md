@@ -78,6 +78,7 @@ Además, empezaremos a implementar ficheros de pruebas unitarias.
 ### 📋 Tareas Principales
 **1. Desarrollo e implementación completa del juego BlackJack**
 - Implementar las reglas en base a las oficiales.
+- Desarrollar un apartado de ayuda con una explicación completa del mismo.
 - Ajustar el sistema de puntos en base al criterio del casino.
 - Implementar funcionalidad completa.
 
