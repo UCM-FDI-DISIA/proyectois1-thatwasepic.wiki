@@ -14,13 +14,13 @@ _cd *la ruta hasta la carpeta donde se encuentran los archivos*_
 
 **2. Crear y activar el entorno virtual:**
 
-_python 3 -m venv venv_
+_python3 -m venv venv_
 
 _source venv/bin/activate_
 
 **3. Instalar dependencias necesarias para su funcionamiento:**
 
-_pip install -r requirements.txt_
+_pip3 install -r requirements.txt_
 
 **4. Inicializar la base de datos:**_
 
