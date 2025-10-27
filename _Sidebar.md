@@ -10,6 +10,7 @@
 - [Historias de Usuario](Historias-de-Usuario)
 - [Planificación de Sprints](Planificación-de-Sprints)
 - [Revisión de Sprints](Revisión-de-Sprints)
+- [Retrospectiva de Sprints](Retrospectiva-de-Sprints)
 - [Producto mínimo viable (MVP)](Producto-mínimo-viable-MVP)
 
 ### 📋 Gestión de Proyectos
