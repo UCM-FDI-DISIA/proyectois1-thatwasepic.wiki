@@ -88,7 +88,24 @@ Además, empezaremos a implementar ficheros de pruebas unitarias.
 - Implementar funcionalidad completa.
 
 **3. Desarrollo e implementación completa de Ruleta**
-- Describir
+
+Objetivo: Implementar ruleta europea completa con sistema de apuestas avanzado
+
+Características principales:
+
+- Tablero interactivo con detección inteligente de zonas de apuesta (pleno, split, street, corner, línea)
+- Sistema de fichas arrastrables con valores personalizables
+- Animación realista de rueda y bola con física de giro
+- Apuestas exteriores y especiales (vecinos, tiers, huérfanos)
+- Gestión completa de historial y operaciones (deshacer, duplicar, repetir)
+
+Funcionalidades clave:
+
+- Múltiples tipos de apuesta con coeficientes oficiales
+- Comunicación bidireccional con backend para gestión de balance
+- Interfaz visual profesional con modo apuesta/giro
+- Sistema de log de operaciones en tiempo real
+- Validación de fondos y apuestas mínimas
 
 **4. Desarrollo e implementación completa de Carreras de Caballos**
 
