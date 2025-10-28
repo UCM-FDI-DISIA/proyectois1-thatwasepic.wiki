@@ -127,7 +127,21 @@ Funcionalidades clave:
 - Reinicio completo del estado del juego
 
 **5. Desarrollo e implementación completa de CoinFlip**
-- Describir
+Objetivo: Implementar juego simple de lanzamiento de moneda con apuestas
+
+Características principales:
+- Animación realista de moneda giratoria en 3D
+- Sistema de apuestas rápidas con botones predefinidos
+- Selección visual entre cara y cruz
+- Historial inmediato de jugadas
+
+Funcionalidades clave:
+
+- Probabilidad 50/50 entre cara y cruz
+- Gestión automática de balance y actualización en tiempo real
+- Efectos visuales de resultado (éxito/fracaso)
+- Validación de fondos y selección previa al lanzamiento
+- Integración completa con backend para registro de apuestas
 
 **6. Comenzar el desarollo e implementacón de la página de las _estadísticas de cada usuario_**
 - Organizar el tipo de información que le será útil a usuarios de la plataforma
