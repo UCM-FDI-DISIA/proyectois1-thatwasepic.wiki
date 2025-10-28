@@ -127,6 +127,7 @@ Funcionalidades clave:
 - Reinicio completo del estado del juego
 
 **5. Desarrollo e implementación completa de CoinFlip**
+
 Objetivo: Implementar juego simple de lanzamiento de moneda con apuestas
 
 Características principales:
