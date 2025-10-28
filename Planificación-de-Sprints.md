@@ -91,15 +91,15 @@ Además, empezaremos a implementar ficheros de pruebas unitarias.
 - Describir
 
 **4. Desarrollo e implementación completa de Carreras de Caballos**
-***Objetivo: Desarrollar simulador de carreras de caballos con sistema de apuestas
-***Características principales:
+***Objetivo: Desarrollar simulador de carreras de caballos con sistema de apuestas***
+***Características principales:***
 - 4 caballos con atributos únicos (velocidad/resistencia/multiplicador)
 - Algoritmo de probabilidades basado en características de cada caballo
 - Animación visual de la carrera en tiempo real
 - Sistema completo de gestión de apuestas
 - Botón de ayuda integrado
 - Comunicación con backend para actualización de balances
-***Funcionalidades clave:
+***Funcionalidades clave:***
 - Selección de caballo y monto de apuesta
 - Simulación de carrera con resultados probabilísticos
 - Cálculo automático de ganancias según multiplicadores
