@@ -34,7 +34,25 @@
 -Finalmente, se ha creado un apartado en la wiki del repositorio, titulado _Guías_, donde se explican los comandos necesarios en Python para generar el enlace que permite iniciar la casa de apuestas en entorno local.
 
 # Sprint II
-...
+## Desarrollo del Código
+
+En este sprint se han implementado cinco nuevos juegos dentro de la plataforma: Blackjack, Carreras de Caballos, Coinflip, Ruleta y Tragaperras.
+
+* Blackjack:
+Se ha desarrollado una versión completa del clásico juego de cartas, donde el objetivo es alcanzar un valor de 21 sin pasarse. El sistema permite al jugador pedir carta, plantarse, doblar, dividir y tomar seguro, respetando las reglas oficiales. El juego cuenta con detección automática de blackjack, gestión de saldo en tiempo real, registro de estadísticas (victorias, derrotas, empates, blackjacks) y sincronización con el backend mediante peticiones a la API para registrar cada ronda.
+
+* Carreras de Caballos:
+Se ha creado un simulador interactivo de carreras con cuatro caballos (Relámpago, Trueno, Centella y Azabache), cada uno con atributos de velocidad, resistencia y multiplicador de apuesta. El jugador selecciona un caballo y realiza su apuesta antes de iniciar la carrera. El movimiento de los caballos se genera mediante una lógica de probabilidades y factores aleatorios controlados, garantizando variedad en los resultados. Al finalizar la carrera, se muestra el ganador, las ganancias o pérdidas y se actualiza el saldo del usuario en el servidor.
+
+## Gestión del Proyecto en GitHub
+
+Durante este sprint, en la parte de gestión del proyecto, se han realizado varios avances relevantes en el repositorio:
+
+* Se han añadido las condiciones de aceptación del producto dentro de la página que contenía la Política de Privacidad, integrando así en un mismo documento la parte legal y los criterios de validación funcional del sistema.
+
+* Se han incorporado las pruebas unitarias de todos los juegos implementados, con el objetivo de validar el correcto funcionamiento de las mecánicas principales, las reglas de apuestas y la actualización del saldo.
+
+Además, se ha mantenido una gestión activa de versiones, asegurando la trazabilidad de cada nueva característica desarrollada mediante ramas específicas y revisiones colaborativas.
 # Sprint II
 ...
 # Sprint IV
