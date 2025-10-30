@@ -29,6 +29,22 @@ Pablo se responsabilizó de la documentación general, registrando los avances r
 
 # Sprint II
 
+Durante este sprint, el trabajo del equipo se ha centrado principalmente en el avance del desarrollo del programa, logrando implementar cinco de los seis juegos previstos para la plataforma. Además, se ha trabajado en la parte de documentación técnica, enfocándose en la creación de pruebas unitarias para verificar el correcto funcionamiento de las distintas funcionalidades desarrolladas. Estos progresos suponen un paso decisivo hacia la consolidación de la aplicación como una casa de apuestas completamente operativa y estable.
+
+Fernando se ha encargado de crear las pruebas unitarias de dos de los juegos principales: la Ruleta Europea y el Coinflip (Cara o Cruz). Su trabajo ha permitido comprobar la estabilidad del sistema de apuestas y la correcta actualización del saldo tras cada ronda, asegurando así la fiabilidad del comportamiento de ambos juegos.
+
+Jesús ha trabajado en la estructura interna de la aplicación, reorganizando el archivo principal app.py en varios módulos para mejorar la modularidad y la mantenibilidad del código. Además, ha sido responsable del desarrollo completo del juego Coinflip, ha actualizado las guías de la wiki para detallar el proceso de ejecución del servidor y ha realizado pequeñas mejoras en la interfaz, como la inclusión de la Ruleta en la página de inicio.
+
+Clara ha implementado el juego de Carreras de Caballos, junto con sus pruebas unitarias y las de la Tragaperras. En este sprint, se ha centrado especialmente en que cada caballo tuviese distintas probabilidades de ganar, para que las apuestas dependan de la estrategia del jugador. Además, ha conseguido que el saldo se actualice correctamente tras cada carrera e incorporó un botón de “Help” que explica de forma clara las reglas y funcionamiento del juego.
+
+Sergio ha desarrollado e integrado la Ruleta Europea dentro de la plataforma LogBait, creando una ruleta completamente funcional y conectada con el sistema de usuarios y estadísticas globales. Su objetivo principal ha sido mantener la coherencia visual y económica con el resto del casino. Al no haber participado en el sprint anterior, tuvo que rediseñar parte de la interfaz y realizar ajustes en la integración, aunque todavía quedan algunos aspectos por perfeccionar, como la colocación de fichas y la actualización automática del saldo.
+
+Román se ha centrado en la implementación de la página de Tragaperras y en vincular todos los juegos con la base de datos, de modo que las estadísticas de cada usuario se muestren correctamente. Además, ha refactorizado las rutas de la aplicación para hacerlas más modulares, ha corregido diversos errores detectados durante la integración de los juegos y ha revisado el correcto funcionamiento general del sistema, garantizando la coherencia entre las distintas partes del proyecto. Finalmente, ha sido el encargado de subir el contenido actualizado al servidor externo.
+
+Joan ha desarrollado el juego de Blackjack, asegurándose de que todas las funcionalidades operen correctamente. Ha verificado que los botones respondan como corresponde, que el saldo se actualice en tiempo real y que la lógica visual del crupier funcione según las reglas del juego, mostrando solo una de sus cartas hasta que finaliza la partida.
+
+Por último, Pablo ha realizado las pruebas unitarias del Blackjack y ha trabajado en la documentación general del proyecto. Durante este sprint, se ha encargado de redactar las condiciones de aceptación dentro de las políticas de privacidad y copyright, además de documentar el trabajo realizado por el equipo durante las dos semanas, elaborando los informes correspondientes a la revisión y retrospectiva del sprint.
+
 # Sprint III
 
 # Sprint IV
