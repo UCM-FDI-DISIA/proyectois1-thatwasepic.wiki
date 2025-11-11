@@ -220,3 +220,71 @@ Se aprecia progreso en madurez técnica, aunque deben reforzarse el control de c
 ### 7. Acciones correctivas recomendadas
 1. Implementar pruebas unitarias y de control de calidad.  
 2. Consolidar reuniones diarias y de seguimiento semanal.
+
+# 🧾 RTF — Gestión de Riesgos: Proyecto *Feudalia*
+
+**Proyecto revisado:** Feudalia  
+**Equipo responsable:** LogBait  
+**Norma de referencia:** Tema 5 – Garantía de Calidad del Software  
+
+---
+
+## 1. 🎯 Propósito
+
+Evaluar la **calidad**, **exhaustividad** y **coherencia** del documento de **Reducción, Supervisión y Gestión de Riesgos** del proyecto *Feudalia*.  
+El objetivo es determinar si los riesgos han sido correctamente **identificados**, **analizados** y **gestionados** según el Plan RSGR, verificando la existencia de:
+
+- Estrategias de mitigación  
+- Mecanismos de supervisión  
+- Planes de contingencia  
+
+Estos deben estar bien definidos y ser aplicables durante todo el desarrollo del videojuego.
+
+---
+
+## 2. 🧠 Evaluación Técnica
+
+| **Criterio** | **Resultado** | **Ejemplo / Observación** |
+|---------------|---------------|-----------------------------|
+| **Identificación de riesgos** | Correcta | Se describen 7 riesgos principales con probabilidad, severidad y nivel de riesgo. |
+| **Claridad en las descripciones** | Correcta | Cada riesgo se acompaña de una explicación contextualizada y alineada con la naturaleza del proyecto. |
+| **Estrategias de reducción** | Adecuadas | Se proponen acciones preventivas específicas (*code review*, *backlog* dinámico, uso de *frameworks*, etc.). |
+| **Supervisión y control** | Parcialmente correcta | Se definen mecanismos de control y seguimiento, pero no se especifican métricas cuantitativas ni frecuencia estandarizada. |
+| **Planes de gestión o contingencia** | Correctos | Incluyen medidas prácticas y realistas para replanificar, redistribuir tareas o simplificar funcionalidades. |
+| **Cobertura de riesgos críticos** | Correcta | Todos los riesgos intolerables están documentados y tratados con prioridad alta. |
+| **Priorización y trazabilidad** | Parcialmente correcta | No se establece un índice de prioridad explícito ni un registro histórico de riesgos actualizados. |
+| **Actualización por sprint** | Incorrecta | No se detalla una revisión formal de riesgos por sprint ni se mencionan indicadores de evolución temporal. |
+
+---
+
+## 3. 🔍 Hallazgos Principales
+
+- El documento **identifica completamente los riesgos críticos**, pero **no define un procedimiento sistemático de reevaluación**.  
+- La **supervisión se describe conceptualmente**, pero faltan métricas concretas o responsables designados por riesgo.  
+- Las **medidas de reducción** son realistas, aunque algunas (como uso de IA o complejidad técnica) requieren una planificación más detallada.  
+- Los **planes de contingencia** están bien elaborados y priorizan la continuidad del desarrollo (MVP, desactivación temporal, replanificación).  
+- La **trazabilidad entre riesgos y tareas del backlog** puede reforzarse.
+
+---
+
+## 4. ✅ Conclusiones
+
+El **plan de gestión de riesgos del proyecto Feudalia** presenta una **estructura sólida y exhaustiva**, abarcando todos los aspectos clave: reducción, supervisión y gestión.  
+Los riesgos están bien definidos, las estrategias son coherentes con la naturaleza del proyecto y los mecanismos de mitigación son realistas y aplicables.
+
+> **Recomendación:**  
+> Fortalecer la trazabilidad, definir métricas de control objetivas y establecer revisiones periódicas por sprint para mejorar la supervisión continua.
+
+**Resultado de la revisión:**  
+> ✅ *Aceptado con modificaciones.*
+
+---
+
+## 5. 🛠️ Acciones Correctivas Recomendadas
+
+- Incluir una **matriz de reevaluación de riesgos por sprint**.  
+- Definir **indicadores cuantitativos de supervisión** (por ejemplo, frecuencia de incidencias técnicas, retrasos promedio, etc.).  
+- **Asignar responsables de control** por cada riesgo identificado.  
+- **Vincular los riesgos** con historias de usuario o tareas del *backlog* mediante etiquetas o referencias cruzadas.  
+- **Actualizar el plan de riesgos** al cierre de cada sprint con los resultados obtenidos.
+
