@@ -289,111 +289,91 @@ Los riesgos están bien definidos, las estrategias son coherentes con la natural
 - **Actualizar el plan de riesgos** al cierre de cada sprint con los resultados obtenidos.
 
 
-
 # 🧩 Revisión Técnica Formal (RTF) — Historias de Usuario
 
-**Proyecto:** Scrabble  
+**Proyecto revisado:** Scrabble  
 **Equipo responsable:** LogBait  
 **Autor:** Sergio López  
 **Norma de referencia:** Tema 5 – Garantía de Calidad del Software  
 
 ---
 
-<details>
-<summary><strong>📘 Propósito</strong></summary>
+## 🎯 Propósito
 
-Evaluar la **calidad y coherencia** de las historias de usuario del proyecto *Scrabble*, identificando fortalezas, deficiencias y oportunidades de mejora.  
-La revisión abarca:
+Evaluar la **calidad, coherencia y estructura técnica** de las historias de usuario del proyecto *Scrabble*, verificando su adecuación a las buenas prácticas ágiles y a los principios de Garantía de Calidad del Software.  
 
-- Tamaño y complejidad de las historias.  
-- Criterios de aceptación y verificabilidad.  
-- Estructura y formato.  
-- Trazabilidad y vinculación con código.  
-- Planificación temporal (sprints).
-
-</details>
+El análisis tiene como objetivo determinar si las historias de usuario:  
+- Están correctamente estructuradas.  
+- Poseen tamaño y alcance adecuados.  
+- Incluyen criterios de aceptación verificables.  
+- Mantienen trazabilidad con el código y las subtareas.  
+- Permiten una evaluación de productividad basada en sprints.  
 
 ---
 
-<details open>
-<summary><strong>📂 1. Productos revisados</strong></summary>
+## 📂 1. Productos revisados
 
-- Issues y subissues etiquetados como **“Historia de usuario”** en el repositorio de GitHub.  
-- Tablero de planificación y backlog general.  
-- Subtareas vinculadas con funcionalidades principales (tablero, fichas, turnos, interfaz).
+- Issues y subissues etiquetados como **“Historia de usuario”** en el repositorio [UCM-FDI-DISIA/proyectois1-chat-madres](https://github.com/UCM-FDI-DISIA/proyectois1-chat-madres/issues).  
+- Backlog general y tablero de progreso del proyecto.  
+- Subtareas asociadas a funcionalidades clave (tablero, fichas, turnos, interfaz).  
 
-> **Resumen previo:**  
-> Las historias están correctamente organizadas, pero no todas mantienen la misma calidad de redacción ni tamaño.  
-> Falta información sobre el sprint al que pertenece cada una.
-
-</details>
+🔎 **Observación:**  
+Las historias están correctamente clasificadas, pero presentan diferencias de tamaño y detalle.  
+No se indica a qué sprint pertenece cada historia, lo que dificulta medir la productividad y evolución del equipo.
 
 ---
 
-<details open>
-<summary><strong>🧮 2. Evaluación técnica</strong></summary>
+## 🧮 2. Evaluación técnica
 
 | **Criterio** | **Resultado** | **Ejemplo / Observación** |
 |---------------|---------------|-----------------------------|
-| **Formato de historia de usuario** <br>*(Como <rol>, quiero <función>, para <beneficio>).* | **Correcto** | Ejemplo adecuado: “Como jugador, quiero colocar fichas en el tablero para formar palabras.”<br>Sin embargo, “Implementar interfaz del juego” carece de rol y beneficio de usuario. |
-| **Criterios de aceptación verificables** | **Parcialmente correcto** | Varias historias indican tareas técnicas (“crear tablero”, “mostrar turno”) sin condiciones medibles.<br>No se define cómo validar el color o la posición de las casillas. |
-| **Tamaño adecuado (3–8 puntos de historia)** | **Correcto** | Historias como “Implementar interfaz del juego” o “Gestión del tablero” son demasiado amplias. Se recomienda dividirlas en subhistorias más pequeñas. |
-| **Subissues coherentes y alineados** | **Correcto** | Las subtareas están bien creadas, aunque algunas repiten objetivos o no aclaran dependencias. |
-| **Priorización y estimación visible** | **Parcialmente correcto** | Algunas historias muestran prioridad, pero otras no incluyen tamaño estimado ni referencia al sprint. |
-| **Distribución por sprint** | **Incorrecto** | No se han etiquetado los issues por sprint, impidiendo evaluar la velocidad y productividad del equipo. |
-| **Trazabilidad entre historias y código** | **Incorrecto** | Pocas historias están vinculadas a commits o pull requests.<br>Debería usarse “Closes #ID” en los mensajes de commit. |
-| **Validación y cierre formal de historias** | **Parcialmente correcto** | Se cierran historias al finalizar el código, pero sin revisión o comentarios de aceptación. |
-
-</details>
-
----
-
-<details open>
-<summary><strong>🔍 3. Hallazgos principales</strong></summary>
-
-1. **Variabilidad en la redacción:** algunas historias son funcionales, otras puramente técnicas.  
-2. **Criterios de aceptación insuficientes:** varias no son verificables mediante pruebas.  
-3. **Tamaño desigual:** algunas historias son demasiado amplias o funcionan como épicas.  
-4. **Subissues útiles pero redundantes:** algunas repiten objetivos o carecen de dependencias explícitas.  
-5. **Ausencia de planificación por sprint:** sin etiquetado temporal, no puede medirse la productividad del equipo.  
-6. **Falta de trazabilidad con commits:** no siempre se sabe qué cambios de código cierran una historia.  
-
-</details>
+| **Formato de historia de usuario** (Como `<rol>`, quiero `<funcionalidad>`, para `<beneficio>`) | Correcto | Ejemplo adecuado: “Como jugador, quiero colocar fichas en el tablero para formar palabras.” Sin embargo, “Implementar interfaz del juego” carece de rol y beneficio del usuario. |
+| **Criterios de aceptación verificables** | Parcialmente correcto | Varias historias se redactan como tareas técnicas (“crear tablero”, “mostrar turno”) sin condiciones de éxito ni validación medible. No se define cómo verificar el color o la posición de las casillas. |
+| **Tamaño adecuado (3–8 puntos de historia)** | Incorrecto | Historias como “Implementar interfaz del juego” o “Gestión del tablero” son demasiado amplias. Se recomienda dividirlas en subhistorias (“Renderizar tablero”, “Mostrar atriles”). |
+| **Subissues coherentes y alineados** | Correcto | Las subtareas están correctamente creadas, aunque algunas repiten objetivos o no definen dependencias explícitas. |
+| **Priorización y estimación visible** | Parcialmente correcto | Algunas historias incluyen prioridad, pero no todas muestran estimación o referencia temporal. |
+| **Distribución por sprint** | Incorrecto | No se han etiquetado las historias por sprint, lo que impide evaluar la velocidad y productividad. |
+| **Documentación complementaria (wiki o especificaciones)** | Parcialmente correcto | Existen referencias generales, pero faltan documentos específicos sobre reglas del juego y criterios de puntuación. |
+| **Trazabilidad entre historias y código** | Incorrecto | Pocas historias están vinculadas a *commits* o *pull requests*. Se recomienda utilizar `Closes #ID` en los mensajes de confirmación. |
+| **Validación y cierre formal de historias** | Parcialmente correcto | Las historias se cierran al finalizar el desarrollo, pero sin revisión formal ni evidencia de aceptación. |
 
 ---
 
-<details open>
-<summary><strong>🧾 4. Conclusiones</strong></summary>
+## 🔍 3. Hallazgos principales
 
-Las historias de usuario del proyecto **Scrabble** reflejan una **estructura sólida** y un **uso correcto de GitHub**,  
-pero presentan **inconsistencias en tamaño, validación y documentación**.  
-
-Se requiere reforzar:
-
-- La definición de criterios de aceptación.  
-- La distribución por sprints.  
-- La trazabilidad entre historias y código.
-
-**Resultado de la revisión:** ✅ *Aceptado con modificaciones.*
-
-</details>
+1. **Variabilidad en la redacción:** algunas historias siguen el formato de usuario, otras son puramente técnicas.  
+2. **Criterios de aceptación incompletos:** falta definición clara de las condiciones de éxito.  
+3. **Tamaño desigual:** algunas historias son demasiado amplias y deberían dividirse.  
+4. **Subissues redundantes:** repiten tareas sin reflejar dependencias.  
+5. **Falta de planificación por sprint:** no permite evaluar productividad por iteración.  
+6. **Documentación dispersa:** las reglas del juego y criterios de validación no están centralizados en la wiki.  
+7. **Trazabilidad insuficiente:** no se relacionan las historias con sus *commits* ni pruebas asociadas.
 
 ---
 
-<details open>
-<summary><strong>⚙️ 5. Acciones correctivas recomendadas</strong></summary>
+## 🧾 4. Conclusiones
 
-1. **Dividir historias grandes** en subhistorias funcionales más pequeñas.  
-2. **Añadir criterios de aceptación medibles** para cada historia (usando formato *Dado–Cuando–Entonces*).  
-3. **Etiquetar cada historia por sprint** y registrar métricas de velocidad y capacidad.  
-4. **Vincular commits y PRs** a las historias mediante `Closes #ID`.  
-5. **Cerrar historias solo cuando** se verifique el cumplimiento de los criterios de aceptación.  
+Las historias de usuario del proyecto *Scrabble* presentan una **estructura sólida y coherente**, pero carecen de **uniformidad y trazabilidad completa**.  
+Aunque el uso de GitHub es correcto, la gestión ágil puede mejorarse mediante una planificación más formal y medible.  
 
-</details>
+**Resultado de la revisión:** ✅ *Aceptado con modificaciones.*  
 
 ---
 
-**Conclusión final:**  
-El backlog del proyecto Scrabble es funcional y ordenado, pero necesita mayor control documental y trazabilidad para alcanzar un nivel de madurez óptimo en la gestión ágil.
+## 🛠️ 5. Acciones correctivas recomendadas
+
+1. **Dividir historias grandes** en subhistorias más específicas y manejables.  
+2. **Definir criterios de aceptación medibles**. 
+3. **Etiquetar historias con el sprint correspondiente** para medir velocidad y productividad.  
+4. **Centralizar la documentación** del backlog, las reglas del juego y los criterios de calidad en la wiki.  
+5. **Vincular *commits* y *pull requests*** con las historias mediante `Closes #ID`.  
+6. **Cerrar historias solo tras verificación formal** de criterios de aceptación y revisión interna.
 
 ---
+
+## ✅ Conclusión final
+
+El backlog de historias de usuario del proyecto *Scrabble* demuestra una organización funcional y coherente,  
+pero aún necesita **una estandarización completa** en la redacción, planificación y seguimiento  
+para alcanzar la madurez esperada en proyectos gestionados con metodologías ágiles.  
+
