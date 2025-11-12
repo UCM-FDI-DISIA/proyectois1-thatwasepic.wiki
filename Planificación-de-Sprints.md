@@ -155,7 +155,7 @@ Funcionalidades clave:
 - Agregar un botón para añadir saldo a la cuenta para seguir jugando.
 
 **8. Redacción de documentación complementaria**
-- Las prubas unitarias
+- Las pruebas unitarias
 - FAQ, tutorial de uso
 - Términos de aceptación.
 - Bibliografia
@@ -171,4 +171,4 @@ Funcionalidades clave:
 
 ---
 
-**✨ Estado:** En progreso | **🎯 Sprint activo:** Sprint II
+**✨ Estado:** En progreso | **🎯 Sprint activo:** Sprint III
