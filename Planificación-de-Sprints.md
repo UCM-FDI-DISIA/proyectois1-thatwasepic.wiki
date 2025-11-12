@@ -161,7 +161,6 @@ Funcionalidades clave:
 - Bibliografia
 - Revisión del Sprint I
 # Sprint III  
-*Próximamente...*
 
 # Sprint IV
 *Próximamente...*
