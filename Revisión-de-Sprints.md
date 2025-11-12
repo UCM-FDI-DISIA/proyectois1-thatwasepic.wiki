@@ -62,7 +62,7 @@ Durante este sprint, en la parte de gestión del proyecto, se han realizado vari
 * Se han incorporado las pruebas unitarias de todos los juegos implementados, con el objetivo de validar el correcto funcionamiento de las mecánicas principales, las reglas de apuestas y la actualización del saldo.
 
 Además, se ha mantenido una gestión activa de versiones, asegurando la trazabilidad de cada nueva característica desarrollada mediante ramas específicas y revisiones colaborativas.
-# Sprint II
+# Sprint III
 ...
 # Sprint IV
 ...
