@@ -160,7 +160,90 @@ Funcionalidades clave:
 - Términos de aceptación.
 - Bibliografia
 - Revisión del Sprint I
+
+---
+
 # Sprint III  
+### 🎯 Objetivos
+
+En este tercer sprint nos centraremos en **implementar los juegos en modo multijugador**, de forma que los usuarios puedan jugar entre ellos en tiempo real, comunicarse por chat y visualizar los resultados de las partidas de todos los jugadores, exceptuando la **tragaperras (Slots)**, que se mantendrá en modo individual por su naturaleza.
+Además, nos centraremos en **desarrollar la cuenta de administrador** y a **optimizar la estructura del sistema y su interfaz** para mejorar el rendimiento.  
+Por último, se trabajará en la **subida de estas mejoras del proyecto a la web**, permitiendo jugar desde cualquier lugar y dispositivo.
+
+---
+
+### 📋 Tareas Principales
+
+**1. Diseño de un sistema de salas**
+- Conseguir que los usuarios puedan crear o unirse a partidas con sus amigos.
+- A través de estas salas se podrá acceder al juego previamente seleccionado.
+- Se iniciará partida en cuanto haya un mínimo de 2 personas.
+- El creador de la sala será el único con posibilidad de iniciar partida.
+
+**2. Implementación del modo multijugador en BlackJack**
+- Sincronizar el estado del juego en tiempo real entre todos los jugadores.  
+- Añadir un chat integrado en la sala para comunicación directa.  
+- Mostrar automáticamente en el chat los resultados (jugador ganador o perdedor).  
+- Ajustar el backend para la gestión de apuestas, turnos y balances compartidos.  
+
+---
+
+**3. Desarrollo e implementación del modo multijugador en Ruleta**
+- Diseñar un sistema de salas con capacidad para varios jugadores simultáneamente.  
+- Implementar un tablero interactivo en el que se vean las apuestas de todos los jugadores, fácilmente diferenciables.  
+- Añadir fichas arrastrables y configurables por valor.  
+- Sincronizar las apuestas y resultados entre todos los jugadores conectados.  
+- Integrar chat en tiempo real y mostrar los resultados de cada jugador al finalizar la ronda.  
+- Asegurar la comunicación bidireccional con el backend para control de fondos y apuestas válidas.  
+
+---
+
+**4. Implementación del modo multijugador en Carreras de Caballos**
+- Permitir que varios jugadores puedan apostar en la misma carrera simultáneamente.  
+- Diseñar un sistema de salas y selección de caballos compartida.  
+- Añadir chat en tiempo real dentro de cada sala.  
+- Simular carreras con animaciones y resultados sincronizados para todos los participantes.  
+
+---
+
+**5. Implementación del modo multijugador en CoinFlip**
+- Desarrollar un sistema de salas para que varios jugadores apuesten en la misma tirada.  
+- Animación compartida entre todos los jugadores.  
+- Incluir chat integrado para comunicación y visualización del resultado global.  
+- Sincronizar el balance de cada usuario con el backend en tiempo real.  
+
+---
+
+**6. Desarrollo de la página de administración**
+- Implementar un panel de control completo para los administradores del sistema.  
+- Incluir estadísticas de uso, número de partidas jugadas, inicios de sesión y cuentas creadas, entre otros.  
+- Permitir la monitorización en tiempo real de la actividad de los usuarios.  
+
+---
+
+**7. Reestructuración y optimización del código**
+- Organizar el proyecto en módulos y paquetes según su funcionalidad.  
+- Implementar estándares de buenas prácticas en el código fuente.  
+
+---
+
+**8. Optimización de la interfaz**
+- Resolver los fallos de carga y lentitud que afectaban al normal uso.  
+- Optimizar los recursos gráficos y las animaciones de los juegos.  
+- Mejorar la experiencia de usuario en todos los dispositivos.  
+
+---
+
+**9. Despliegue y pruebas**
+- Subir las actualizaciones del sistema a la página web para acceso desde cualquier dispositivo.  
+- Probar las funcionalidades multijugador y la comunicación en tiempo real.  
+
+---
+
+**10. Realizar tests unitarios a nivel de código**
+- Crear tests con pytest para comprobar que las funciones principales del juego funcionan correctamente.
+- Se añadirán nuevos tests según vayamos creando los nuevos archivos y funcionalidades.
+- Crear un documento básico que indica como llevar a prueba dichos tests.
 
 # Sprint IV
 *Próximamente...*
