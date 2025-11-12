@@ -167,7 +167,9 @@ Funcionalidades clave:
 ### 🎯 Objetivos
 
 En este tercer sprint nos centraremos en **implementar los juegos en modo multijugador**, de forma que los usuarios puedan jugar entre ellos en tiempo real, comunicarse por chat y visualizar los resultados de las partidas de todos los jugadores, exceptuando la **tragaperras (Slots)**, que se mantendrá en modo individual por su naturaleza.
+
 Además, nos centraremos en **desarrollar la cuenta de administrador** y a **optimizar la estructura del sistema y su interfaz** para mejorar el rendimiento.  
+
 Por último, se trabajará en la **subida de estas mejoras del proyecto a la web**, permitiendo jugar desde cualquier lugar y dispositivo.
 
 ---
@@ -234,7 +236,7 @@ Por último, se trabajará en la **subida de estas mejoras del proyecto a la web
 
 ---
 
-**9. Despliegue y pruebas**
+**9. Subida del proyecto a la página web**
 - Subir las actualizaciones del sistema a la página web para acceso desde cualquier dispositivo.  
 - Probar las funcionalidades multijugador y la comunicación en tiempo real.  
 
