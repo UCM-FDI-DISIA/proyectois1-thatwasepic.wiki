@@ -86,7 +86,7 @@ Junto con el código fuente de LogBait, se incluye un script PowerShell `run_ser
 Para utilizarlo, en la terminal abierta, basta con navegar a la carpeta del servidor:
 
 ``` bash
-cd src/server
+cd src\server
 ```
 
 para después ejecutar el script:
