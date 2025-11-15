@@ -4,7 +4,7 @@ El uso del código fuente de LogBait tiene como base la creación de un servidor
 
 ## 1. Prerrequisitos
 
-Es imprescindible antes de comenzar, tener instalado [**Python**](https://www.python.org/downloads/) (versión **3.08 o superior**).
+Es imprescindible, antes de comenzar, tener instalado [**Python**](https://www.python.org/downloads/) (versión **3.08 o superior**).
 
 También es necesario disponer de una copia local del repositorio de LogBait. Para ello, basta con clonar el repositorio en la carpete que se prefiera usando `git`, ejecutando en una terminal:
 
@@ -16,7 +16,7 @@ o, alternativamente, descargar una copia comprimida del repositorio desde [GitHu
 
 ## 2. Ejecución del servidor
 
-Vamos a diferenciar dentro de todos los sistemas operativos existentes, tres de los más utilizados actualmente, como son **Linux**, **macOS** y **Windows**.
+Vamos a diferenciar, dentro de todos los sistemas operativos existentes, tres de los más utilizados actualmente, como son **Linux**, **macOS** y **Windows**.
 
 ### Linux y macOS
 
@@ -81,7 +81,7 @@ Comenzaremos abriendo una **terminal** en la carpeta raíz del repositorio local
 
 #### Método 1: usar script de ejecución
 
-Junto con el código fuente de LogBait, se incluye un script Bash `run_server.ps1` que automatiza la creación del entorno virtual de Python, la instalación de las dependencias en el mismo y la ejecución del servidor local.
+Junto con el código fuente de LogBait, se incluye un script PowerShell `run_server.ps1` que automatiza la creación del entorno virtual de Python, la instalación de las dependencias en el mismo y la ejecución del servidor local.
 
 Para utilizarlo, en la terminal abierta, basta con navegar a la carpeta del servidor:
 
