@@ -142,6 +142,7 @@ proyecto.
 --- 
  
 **Trabajo en el despliegue del proyecto**  
+
 Finalmente, se ha trabajado en la actualización del proyecto en PythonAnywhere:   
 - Se han subido los cambios del sprint al entorno de producción. 
 - La instalación ha sido más costosa de lo habitual debido a inconsistencias en 
