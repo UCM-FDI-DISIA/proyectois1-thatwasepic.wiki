@@ -248,7 +248,22 @@ Por último, se trabajará en la **subida de estas mejoras del proyecto a la web
 - Crear un documento básico que indica como llevar a prueba dichos tests.
 
 # Sprint IV
-*Próximamente...*
+### 🎯 Objetivos
+
+En este sprint nos vamos a centrar en **corregir los errores cometidos en sprint anterior**, terminar ciertas partes de distintos juegos multijugador.
+Implementar póker, carreras de caballos e intentar revisar otras funcionalidades para adaptarlas en servidor externo.
+
+Se va a intentar a encontrar/solucionar la parte de multijugador, pues en local funciona perfectamente pero cuando se sube al hosting gratuito por ser algo más pesado no carga a la misma velocidad. En otras palabras, se va a intentar que funcione de manera similar(en cuanto a velocidad) en servidor externo.
+
+---
+
+### 📋 Tareas Principales
+**1. Revisar las Historias de Usuarios**
+- Volver a mirar si están bien escritas.
+- Verificar que tengan criterios de aceptación mínimos 
+
+
+**2. Terminar de redactar... 
 
 # Sprint V - Final
 *Próximamente...*
