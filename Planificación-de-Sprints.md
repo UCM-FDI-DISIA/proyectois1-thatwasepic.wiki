@@ -276,18 +276,21 @@ Se va a intentar a encontrar/solucionar la parte de multijugador, pues en local 
 - Relacionar la base de datos.
 
 **5.Implementación de Quiniela.**
--Proceder al desarrollo de quiniela.
--Relacionar lo correspondiente a base de datos y estadísticas.
+- Proceder al desarrollo de quiniela.
+- Relacionar lo correspondiente a base de datos y estadísticas.
 
-**6. Consolidar el diseño de las páginas.**
+**6.Arreglar los fallos encontrados.**
+- Corregir fallos encontrados a última hora del Sprint.
+
+**7. Consolidar el diseño de las páginas.**
 - Implementación homogénea de los estilos en casi todas las páginas
 - Modularización de juegos en multijugador(salas)
 
-**7.Migración a Render en vez de PythonAnywhere.**
+**8.Migración a Render en vez de PythonAnywhere.**
 - Debido a uso limitado de CPU en PythonAnywhere pasar a Render
 - Implementar una base de datos en Render para almacenar información.
 
-**8.Revisar los documentos del proyecto.**
+**9.Revisar los documentos del proyecto.**
 - Revisar los documentos legales del proyecto.
 - Revisar y corregir la gestión de riesgos.
 - Adecuar planificación,retrospectiva y revisión del Sprint.
