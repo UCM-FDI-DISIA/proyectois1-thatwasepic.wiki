@@ -253,17 +253,44 @@ Por último, se trabajará en la **subida de estas mejoras del proyecto a la web
 En este sprint nos vamos a centrar en **corregir los errores cometidos en sprint anterior**, terminar ciertas partes de distintos juegos multijugador.
 Implementar póker, carreras de caballos e intentar revisar otras funcionalidades para adaptarlas en servidor externo.
 
-Se va a intentar a encontrar/solucionar la parte de multijugador, pues en local funciona perfectamente pero cuando se sube al hosting gratuito por ser algo más pesado no carga a la misma velocidad. En otras palabras, se va a intentar que funcione de manera similar(en cuanto a velocidad) en servidor externo.
+Se va a intentar a encontrar/solucionar la parte de multijugador, pues en local funciona perfectamente pero cuando se sube al hosting gratuito por ser algo más pesado no carga a la misma velocidad. En otras palabras, se va a intentar que funcione de manera similar(en cuanto a velocidad va a ser mejor) en servidor externo.
 
 ---
 
 ### 📋 Tareas Principales
 **1. Revisar las Historias de Usuarios**
-- Volver a mirar si están bien escritas.
+- Volver a mirar que estén bien escritas.
 - Verificar que tengan criterios de aceptación mínimos 
 
 
-**2. Terminar de redactar... 
+**2. Hacer Pruebas Unitarias.**
+- Realizar las pruebas unitarias de juegos faltantes
+- Revisar en las que se han hecho cambios.
+
+**3.Implementación de Póker.**
+- Se va a realizar póker para ambos modos
+- Se van a actualizar las estadísticas correspondientemente.
+
+**4.Implementación de Carreras de Caballos Multijugador .**
+- Proceder a implementar la versión multijugador del mismo.
+- Relacionar la base de datos.
+
+**5.Implementación de Quiniela.**
+-Proceder al desarrollo de quiniela.
+-Relacionar lo correspondiente a base de datos y estadísticas.
+
+**6. Consolidar el diseño de las páginas.**
+- Implementación homogénea de los estilos en casi todas las páginas
+- Modularización de juegos en multijugador(salas)
+
+**7.Migración a Render en vez de PythonAnywhere.**
+- Debido a uso limitado de CPU en PythonAnywhere pasar a Render
+- Implementar una base de datos en Render para almacenar información.
+
+**8.Revisar los documentos del proyecto.**
+- Revisar los documentos legales del proyecto.
+- Revisar y corregir la gestión de riesgos.
+- Adecuar planificación,retrospectiva y revisión del Sprint.
 
 # Sprint V - Final
 *Próximamente...*
