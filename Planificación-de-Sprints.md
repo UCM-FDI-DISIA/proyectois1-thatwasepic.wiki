@@ -290,7 +290,11 @@ Se va a intentar a encontrar/solucionar la parte de multijugador, pues en local 
 - Debido a uso limitado de CPU en PythonAnywhere pasar a Render
 - Implementar una base de datos en Render para almacenar información.
 
-**9.Revisar los documentos del proyecto.**
+**9.Implementación de mensajes motivacionales
+- Aparición de diferentes mensajes tras varias derrotas consecutivas
+- Inclusión en todos los juegos
+
+**10.Revisar los documentos del proyecto.**
 - Revisar los documentos legales del proyecto.
 - Revisar y corregir la gestión de riesgos.
 - Adecuar planificación,retrospectiva y revisión del Sprint.
