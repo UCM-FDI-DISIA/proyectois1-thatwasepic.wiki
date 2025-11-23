@@ -1,183 +1,177 @@
-# Sprint Retrospective – Sprints 0, I, II y III (Método Estrella de Mar)
+# 📘 RETROSPECTIVA SPRINT 0  
+### *(Método Estrella de Mar)*
 
-Esta retrospectiva analiza cómo ha funcionado el equipo de LogBait a nivel de personas, procesos, colaboración y herramientas a lo largo de los Sprints 0, I, II y III. Se utiliza la estructura de la **Estrella de Mar**: *Start doing, Keep doing, More of, Less of, Stop doing*.
+## 👥 Hechos Observables y Trabajo del Equipo
+Durante el Sprint 0, el equipo trabajó de manera conjunta en la definición de personajes y sus necesidades, sentando las bases del sistema de historias de usuario. Cada integrante creó una historia basada en un personaje asignado, incluyendo criterios de aceptación detallados. Posteriormente, el equipo se reunió para organizar estas historias en el sistema de issues de GitHub, donde quedaron ordenadas por tareas implementadas, en progreso o pendientes.
 
----
-
-## 1. Hechos observables por sprint (base de reflexión)
-
-### Sprint 0
-
-- El equipo (7 integrantes) se reunió para **diseñar los personajes** que protagonizan las historias de usuario.
-- Se definieron las **características, necesidades y expectativas** de cada personaje, y se elaboraron las historias con sus condiciones de aceptación.
-- Cada integrante tomó responsabilidad sobre un personaje y su historia.
-- Finalmente, se migraron las condiciones de aceptación al sistema de **issues** para gestionar el estado de cada historia (implementada, en progreso o pendiente).
-
-### Sprint I
-
-- El sprint se centró sobre todo en **documentación**, aunque también se avanzó en código:
-  - Creación del **menú principal**.
-  - Implementación de **registro e inicio de sesión**.
-- Se realizó una distribución explícita de tareas:
-
-  - **Fernando**: apartado visual, búsqueda y propuesta de nombres y logotipos.  
-  - **Jesús**: gestión de riesgos, identificando inconvenientes y valorando probabilidad y gravedad.  
-  - **Clara**: marco legal (políticas de cookies, privacidad, copyright).  
-  - **Sergio**: guía técnica de inicialización del sitio web y creación del MVP.  
-  - **Román**: desarrollo técnico del menú principal y autenticación; configuración del servidor.  
-  - **Joan**: mejoras visuales y estructurales del menú principal.  
-  - **Pablo**: documentación general, informes de revisión y retrospectiva.
-
-### Sprint II
-
-- El equipo se centró en el **avance del desarrollo del programa**, implementando cinco de los seis juegos.
-- Se trabajó también en **pruebas unitarias** y documentación técnica.
-
-  - **Fernando**: pruebas unitarias de Ruleta y Coinflip.  
-  - **Jesús**: reorganización de `app.py` en módulos, desarrollo completo de Coinflip, actualización de guías de wiki y mejoras de interfaz.  
-  - **Clara**: implementación de Carreras de Caballos, pruebas unitarias de Carreras y Tragaperras, botón de ayuda y correcto manejo de probabilidades y saldo.  
-  - **Sergio**: desarrollo de Ruleta Europea, integración con sistema de usuarios y estadísticas, rediseño de interfaz asociado.  
-  - **Román**: página de Tragaperras, vinculación de todos los juegos con la base de datos, refactorización de rutas, corrección de errores y despliegue en servidor externo.  
-  - **Joan**: desarrollo de Blackjack y verificación de todas sus funcionalidades.  
-  - **Pablo**: pruebas unitarias de Blackjack y documentación general (condiciones de aceptación, informes de revisión y retrospectiva).
-
-### Sprint III
-
-- Fuerte foco en el **modo multijugador** y **mejora del sistema**:
-
-  - **Román**: creación del núcleo técnico del multijugador y del sistema de salas, estudio de librerías de tiempo real, base del chat, implementación de Coinflip multijugador, panel de administrador y despliegue en PythonAnywhere.  
-  - **Jesús**: rediseño visual de login y registro, reestructuración del Dashboard, integración del panel de administrador en perfil de superusuario, logo, textos legales, modularización de plantillas y reorganización de endpoints.  
-  - **Clara**: inicio de Carreras de Caballos multijugador, adaptando la lógica a salas y sincronización.  
-  - **Sergio**: desarrollo de Ruleta multijugador, sincronización de apuestas, chat, coordinación de animación y resultados; creación de tests unitarios; RTF de historias de Scrabble.  
-  - **Joan**: implementación del Blackjack multijugador (sincronización de turnos, cartas, crupier, saldo y chat); RTF de Veneris (revisión, retrospectiva, planificación).  
-  - **Pablo**: RTF de la gestión de riesgos de Feudalia y algunas pruebas unitarias adicionales.  
-  - **Fernando**: revisión y retrospectiva del Sprint III, evaluando rendimiento, avances y puntos de mejora.
-
-- Se consiguió desplegar por fin una versión unificada con multijugador en:  
-  `https://logbait.pythonanywhere.com/`
+Este sprint permitió establecer los cimientos metodológicos, aunque se detectaron problemas como la falta de homogeneidad en la estructura de las historias y una extensión excesiva en algunas de ellas, dificultades que se corregirían más adelante.
 
 ---
 
-## 2. Estrella de Mar
+## ⭐ Start Doing — Empezar a hacer
+- Estandarizar la estructura de las historias de usuario desde el inicio.  
+- Realizar revisiones grupales breves para asegurar coherencia.  
+- Utilizar plantillas comunes para HU y criterios de aceptación.
 
-### 2.1 Start Doing (Empezar a hacer)
+## ⭐ Keep Doing — Mantener
+- Excelente colaboración inicial en la definición de personajes.  
+- Buena adaptación al trasladar las HU desde la wiki a issues.  
+- Capacidad de reacción tras la presentación inicial.
 
-**Aspectos que deberíamos empezar a hacer a partir del siguiente sprint:**
+## ⭐ More Of — Hacer más
+- Más validaciones previas antes de redactar documentación extensa.  
+- Más reuniones de alineación cortas.  
+- Mayor claridad en las necesidades de cada personaje.
 
-- **Conectar explícitamente cada Sprint con el Product Backlog** en las reuniones finales:
-  - Revisar historias completadas, no completadas y las causas.
-  - Ajustar el backlog en función de lo aprendido.
-- **Definir desde el inicio una capacidad de equipo realista (horas/sprint)** y comprobar a mitad de sprint si seguimos dentro de lo planificado.
-- **Registrar de forma sistemática los impedimentos** (técnicos, de coordinación o de herramientas) en un lugar visible del equipo para analizarlos en la retrospectiva.
-- **Acordar criterios de rendimiento para el multijugador** (tiempos máximos de carga, estabilidad mínima, etc.) y tomarlos como referencia.
+## ⭐ Less Of — Hacer menos
+- Menos HU narrativas y excesivamente largas.  
+- Evitar la dispersión documental.
 
-### 2.2 Keep Doing (Seguir haciendo)
+## ⭐ Stop Doing — Dejar de hacer
+- Dejar de redactar HU sin criterios homogéneos.  
+- Dejar de trabajar sin una plantilla acordada.
 
-**Buenas prácticas que han funcionado y debemos mantener:**
+## 🎯 Acciones de Mejora
+1. Crear una plantilla estándar para HU.  
+2. Centralizar toda la documentación inicial.  
+3. Revisar criterios antes de redactar historias.
 
-- **Distribución clara de responsabilidades** por persona (como se hizo en Sprints I, II y III), con roles bien definidos para documentación, desarrollo, UI, pruebas, despliegue y gestión.
-- **Uso de GitHub como herramienta central**:
-  - Issues como historias de usuario.
-  - Ramas específicas para cada nueva funcionalidad.
-  - Wiki para guías y documentación técnica.
-- **Desarrollo incremental y modular**:
-  - Introducir primero versiones individuales de juegos.
-  - Extender después a multijugador y funcionalidades avanzadas.
-- **Elaboración de RTF y revisión cruzada con otros proyectos**, que ha reforzado la visión metodológica del equipo.
-- **Pruebas unitarias** en los módulos principales para evitar regresiones (ya iniciadas en Sprints II y III).
+# 📘 RETROSPECTIVA SPRINT I  
+### *(Método Estrella de Mar)*
 
-### 2.3 More Of (Hacer más de)
+## 👥 Hechos Observables y Trabajo del Equipo
+El Sprint I combinó avances técnicos y documentales relevantes. El reparto de trabajo fue muy claro:
 
-**Aspectos positivos que ya hacemos y que conviene potenciar:**
+- **Fernando:** Propuso nombres y logotipos, creando identidad visual.  
+- **Jesús:** Elaboró el documento de gestión de riesgos, clasificando riesgos y evaluando su probabilidad/impacto.  
+- **Clara:** Redactó políticas legales del proyecto (cookies, privacidad y copyright).  
+- **Sergio:** Redactó la guía técnica para ejecutar la plataforma y desarrolló el MVP del proyecto.  
+- **Román:** Programó el menú principal y las funcionalidades de registro e inicio de sesión. También preparó la configuración del servidor.  
+- **Joan:** Mejoró la parte visual del menú principal, aportando claridad estructural.  
+- **Pablo:** Redactó la documentación del sprint, incluyendo revisión y retrospectiva.
 
-- **Colaboración entre perfiles técnicos y de documentación**:  
-  la documentación (MVP, riesgos, políticas, guías) ha acompañado razonablemente al desarrollo, pero podría estar aún más integrada en el día a día del sprint.
-- **Refactorización y organización del código**:
-  - La separación en módulos y plantillas comunes en Sprint III ha mejorado mucho la mantenibilidad.
-  - Conviene seguir aplicando estos criterios en nuevas funcionalidades (Póker, Quiniela, migración a Render).
-- **Transparencia sobre lo que queda pendiente**:
-  - Se ha identificado claramente que Póker y Carreras multijugador se posponen a Sprint IV.
-  - Es útil seguir señalando explícitamente qué se retrasa y por qué.
-
-### 2.4 Less Of (Hacer menos de)
-
-**Aspectos que han dificultado el avance y debemos reducir:**
-
-- **Planificar sprints con demasiadas tareas grandes** sin descomponerlas adecuadamente (por ejemplo, Póker completo o Ruleta multijugador con todas sus variantes desde el principio).
-- **Depender en exceso de un único miembro del equipo** para tareas críticas (p.ej. despliegue o lógica del multijugador). Esto genera cuellos de botella y aumenta el riesgo si esa persona no está disponible.
-- **Dejar pruebas unitarias y ajustes de rendimiento para el final del sprint**, lo que ha provocado estrés y algunos errores en despliegue.
-
-### 2.5 Stop Doing (Dejar de hacer)
-
-**Prácticas que deberíamos evitar en futuros sprints:**
-
-- **Usar la retrospectiva como un informe de progreso** (listado de tareas realizadas) en lugar de un análisis de procesos y dinámicas de equipo.
-- **Posponer sistemáticamente tareas complejas sin revisar el enfoque**: si un juego o funcionalidad se retrasa varios sprints, conviene plantear un cambio de estrategia (dividir la historia, simplificar MVP, etc.) en lugar de simplemente desplazarla.
-- **Hacer grandes cambios de arquitectura justo al final del sprint**, especialmente en el entorno de despliegue, ya que incrementa el riesgo de incidencias.
+Se completaron el menú principal, el sistema de inicio de sesión/registro y documentación clave (MVP, gestión de riesgos, guías, identidad visual). Aunque el rendimiento fue positivo, algunas tareas estaban poco alineadas entre sí y faltó mayor homogeneidad en los criterios de aceptación.
 
 ---
 
-## 3. Reflexiones sobre personas, procesos y herramientas
+## ⭐ Start Doing — Empezar a hacer
+- Añadir criterios de aceptación antes de cada implementación.  
+- Introducir revisiones cruzadas entre desarrolladores.  
+- Planificar prototipos visuales antes de implementar.
 
-### 3.1 Personas y colaboración
+## ⭐ Keep Doing — Mantener
+- Comunicación fluida dentro del equipo.  
+- Especialización por áreas de trabajo.  
+- Reuniones efectivas para distribuir tareas.
 
-- La distribución de tareas por persona ha sido clara, y cada integrante ha asumido un rol concreto.  
-- La colaboración ha sido buena, pero se ha observado cierta **centralización de responsabilidades críticas** (multijugador, despliegue) en pocas personas.
-- Las revisiones cruzadas (RTF de otros proyectos) han demostrado capacidad para trabajar de forma rigurosa y crítica.
+## ⭐ More Of — Hacer más
+- Mayor estandarización visual y de interfaz.  
+- Más validación temprana de ideas y prototipos.  
+- Más unificación entre documentación técnica y desarrollo.
 
-**Aprendizaje:**  
-Es recomendable favorecer la **rotación parcial de responsabilidades técnicas** y que al menos dos personas conozcan cada módulo crítico (multijugador, despliegue, BD, etc.).
+## ⭐ Less Of — Hacer menos
+- Menos documentación extensa antes de validarla.  
+- Menos variabilidad en estilos visuales.
 
-### 3.2 Procesos y metodología
+## ⭐ Stop Doing — Dejar de hacer
+- Dejar de implementar sin criterios claros.  
+- Abandonar diseños visuales no unificados.
 
-- Se han utilizado Sprints con objetivos claros, aunque la conexión formal entre backlog, review y retrospectiva podía mejorar (ya corregido en este documento).
-- Las pruebas unitarias han aparecido a partir de Sprint II, aportando valor inmediato.
-- La gestión de riesgos se inició pronto (Sprint I) pero no siempre se ha revisado sistemáticamente en cada sprint.
+## 🎯 Acciones de Mejora
+1. Establecer criterios visuales compartidos.  
+2. Revisión semanal de HU y su aceptación.  
+3. Distribuir tareas de forma más equilibrada.
 
-**Aprendizaje:**  
-Integrar de manera explícita la revisión de riesgos y la planificación de pruebas dentro de las ceremonias de Scrum mejora la previsibilidad del equipo.
+# 📘 RETROSPECTIVA SPRINT II  
+### *(Método Estrella de Mar)*
 
-### 3.3 Herramientas
+## 👥 Hechos Observables y Trabajo del Equipo
+Este fue uno de los sprints con mayor carga técnica: se implementaron cinco juegos completos e interconectados, se añadieron pruebas unitarias y se reorganizó el backend. El reparto fue:
 
-- GitHub (issues, ramas, wiki) se ha consolidado como herramienta central de coordinación.
-- PythonAnywhere ha permitido un despliegue accesible, pero ha mostrado **limitaciones de rendimiento** para el multijugador, motivando la futura migración a Render.
-- Las librerías de tiempo real (para salas y chat) han sido un reto, pero han proporcionado una base sólida para el multijugador.
+- **Fernando:** Pruebas unitarias de Ruleta y Coinflip.  
+- **Jesús:** Reestructuración del backend modular, desarrollo completo de Coinflip y mejoras visuales.  
+- **Clara:** Desarrollo de Carreras de Caballos y pruebas unitarias de Tragaperras. Ajustó probabilidades y mecánicas.  
+- **Sergio:** Desarrollo completo de Ruleta Europea y ajuste visual del menú.  
+- **Román:** Implementación de Tragaperras, conexión de juegos con base de datos, refactor de rutas, subida a servidor.  
+- **Joan:** Desarrollo completo de Blackjack con lógica correcta del crupier y actualización en tiempo real.  
+- **Pablo:** Pruebas unitarias de Blackjack y documentación técnica/legal del sprint.
 
-**Aprendizaje:**  
-Las decisiones de infraestructura (como el hosting) deben revisarse a medida que el proyecto crece en complejidad, y no sólo cuando aparecen problemas de rendimiento.
-
----
-
-## 4. Acciones de mejora concretas para próximos sprints
-
-1. **Descomponer historias grandes** (Póker, Carreras multijugador, migración a Render) en subtareas pequeñas con criterios de aceptación claros.
-2. **Definir una capacidad fija de 80h por sprint y no sobrepasarla**, dejando margen explícito para revisión y pruebas.
-3. **Revisar en cada Sprint Review**:
-   - Qué historias se completan.
-   - Cuáles no y por qué.
-   - Qué cambios se introducen en el backlog.
-4. **Asignar un “co-responsable” técnico** para cada módulo crítico (multijugador, despliegue, BD, frontend principal) para reducir dependencia de una sola persona.
-5. **Mantener y ampliar la batería de pruebas unitarias**, extendiéndola a:
-   - Póker y Quiniela.
-   - Multijugador de Carreras.
-   - Migración a Render.
-6. **Actualizar riesgos y documentación legal** en un momento concreto del sprint (por ejemplo, día 8–9) para que no se queden relegados al final.
+Fue un sprint de enorme progreso, pero también aparecieron dificultades derivadas de trabajar en paralelo sin suficiente sincronización intermedia.
 
 ---
 
-## 5. Conclusión
+## ⭐ Start Doing — Empezar a hacer
+- Analizar dependencias entre juegos antes de desarrollarlos.  
+- Integrar pruebas unitarias durante la implementación.  
+- Realizar revisiones técnicas conjuntas entre desarrolladores.
 
-A lo largo de los Sprints 0, I, II y III, el equipo de LogBait ha mostrado una clara evolución:
+## ⭐ Keep Doing — Mantener
+- Ritmo de desarrollo muy alto.  
+- Modularización del backend correctamente aplicada.  
+- Buen uso de pruebas unitarias para validar funcionalidad.
 
-- De una fase inicial centrada en historias de usuario y documentación,  
-- A una plataforma con casi todos los juegos individuales implementados,  
-- Y finalmente a un sistema con multijugador funcional y despliegue en servidor externo.
+## ⭐ More Of — Hacer más
+- Más comunicación entre responsables de juegos.  
+- Más documentación compartida para evitar errores.  
+- Mayor alineación entre mecánicas que comparten lógica.
 
-La retrospectiva evidencia una **mejora progresiva en organización, modularidad y coordinación**, pero también señala la necesidad de:
+## ⭐ Less Of — Hacer menos
+- Menos implementaciones simultáneas sin revisión previa.  
+- Menos dependencias backend-frontend sin validar antes.
 
-- Planificar mejor la capacidad,  
-- Descomponer funcionalidades complejas,  
-- Compartir conocimiento entre miembros,  
-- Y conectar de forma explícita backlog, review y retrospectives.
+## ⭐ Stop Doing — Dejar de hacer
+- Dejar errores críticos para el final del sprint.  
+- Dejar de acumular deuda técnica.
 
-Las acciones propuestas servirán como guía para los siguientes sprints, especialmente para el cierre del proyecto con Póker, Quiniela, Carreras multijugador y migración definitiva a Render.
+## 🎯 Acciones de Mejora
+1. Integración continua entre módulos/juegos.  
+2. Revisiones cruzadas obligatorias en cambios grandes.  
+3. Alineación de lógicas comunes entre juegos.
+
+# 📘 RETROSPECTIVA SPRINT III  
+### *(Método Estrella de Mar)*
+
+## 👥 Hechos Observables y Trabajo del Equipo
+Este sprint se centró en la creación del sistema multijugador, sincronización en tiempo real, chats, salas, panel de administrador y refactorización visual. El reparto fue:
+
+- **Román:** Creación de salas, chat, Coinflip multijugador, rutas, sincronización en tiempo real y panel de administrador. Gestión del despliegue en PythonAnywhere.  
+- **Jesús:** Rediseño visual del login/registro, reorganización del Dashboard, integración visual con salas, actualización de textos legales, reorganización de templates/endpoints y estilos uniformes.  
+- **Clara:** Adaptación del juego Carreras de Caballos al sistema multijugador, dejando una base funcional sólida para el siguiente sprint.  
+- **Sergio:** Desarrollo de Ruleta multijugador: sincronización de apuestas, animaciones, chat y resultados. Pruebas unitarias y RTF del grupo Scrabble.  
+- **Joan:** Desarrollo de Blackjack multijugador: turnos sincronizados, comportamiento del crupier, integración del chat y pruebas de interfaz. RTF del proyecto Veneris.  
+- **Pablo:** Realizó la RTF de la gestión de riesgos de Feudalia y pruebas unitarias.  
+- **Fernando:** Elaboró la revisión y retrospectiva del sprint, añadiendo un análisis completo del rendimiento del equipo.
+
+Finalmente, el equipo consiguió una versión multijugador funcional online. Sin embargo, el hosting gratuito provocó cargas lentas y comportamientos inconsistentes.
+
+---
+
+## ⭐ Start Doing — Empezar a hacer
+- Documentar detalladamente decisiones de arquitectura del multijugador.  
+- Realizar pruebas de estrés antes del despliegue.  
+- Analizar riesgos técnicos antes de iniciar funcionalidades críticas.
+
+## ⭐ Keep Doing — Mantener
+- Excelente colaboración entre desarrolladores.  
+- Buena modularidad del código y organización visual.  
+- Gran capacidad de adaptación a problemas complejos.
+
+## ⭐ More Of — Hacer más
+- Más pruebas sobre WebSockets, sincronización y latencia.  
+- Más comunicación en equipo entre juegos multijugador.  
+- Más planificación técnica previa.
+
+## ⭐ Less Of — Hacer menos
+- Evitar subir grandes cambios directamente a producción.  
+- Basarse menos en comportamiento local para prever producción.
+
+## ⭐ Stop Doing — Dejar de hacer
+- Dejar de depender de hosting gratuito inestable.  
+- Dejar de desplegar sin entorno de pruebas previa.
+
+## 🎯 Acciones de Mejora
+1. Migrar el proyecto a Render para mayor estabilidad.  
+2. Crear documento técnico del sistema multijugador.  
+3. Mejorar mecanismos de reconexión y sincronización.  
+4. Alinear procesos entre desarrolladores de juegos multijugador.
+
