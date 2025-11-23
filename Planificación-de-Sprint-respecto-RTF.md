@@ -434,5 +434,155 @@ Una funcionalidad está *Done* cuando:
 - Priorizar multijugador por impacto y dificultad.  
 - Trabajar la optimización desde el principio del sprint.  
 
+# Sprint Planning IV
+
+**Duración:** 2 semanas  
+**Capacidad total del equipo:** **80 horas**
+
+---
+
+## 1. Sprint Goal
+
+Corregir los errores detectados en el sprint anterior, completar las funcionalidades pendientes de los juegos multijugador, implementar Póker en ambos modos de juego, desarrollar Quiniela, optimizar el rendimiento del sistema en servidores externos y mejorar la documentación y coherencia general del proyecto, asegurando que la plataforma esté lista para su despliegue estable en Render.
+
+---
+
+## 2. Relación con la Estrategia y el Product Backlog
+
+Este sprint consolida los dos pilares principales del proyecto:
+
+1. **Finalizar el modo multijugador** (especialmente en juegos no completados).  
+2. **Añadir nuevos juegos complejos** (Póker y Quiniela).  
+3. **Optimizar rendimiento y despliegue externo**.
+
+Además, se revisan los documentos fundamentales del proyecto para garantizar su calidad.
+
+### Historias de Usuario del Sprint IV (todas según el backlog)
+
+#### 🔹 Funcionalidades clave de Póker
+- **HU-4 – Póker sin límites de apuesta (#15)**  
+- **HU-6 – Mover el dealer y las ciegas (#18)**  
+- **HU-7 – Reglas de torneos profesionales (#24)**  
+- **HU-12 – Ganador coherente a las cartas (#179)**  
+- **HU-13 – Mostrar en todo momento el total del bote (#180)**  
+
+#### 🔹 Mejoras y restricciones económicas
+- **HU-1 – Aviso cuando se hayan depositado demasiado (#2)**  
+- **HU-2 – Limitador de depósito configurable (#3)**  
+- **HU-8 – Cuotas adecuadas a su dificultad (#21)**  
+- **HU-5 – Promociones por correo (#16)**  
+- **HU-3 – Ofertas ocasionales (#14)**  
+
+#### 🔹 Multijugador pendiente / correcciones
+- **HU-15 – Turno del crupier (#130)**  
+- **HU-16 – Final de la partida (#131)**  
+
+#### 🔹 Nuevos juegos
+- **HU-14 – Implementación de Quiniela (#206)**  
+
+#### 🔹 Estilo, UX y rendimiento
+- **HU-10 – Animación de la ruleta (revisión final) (#48)**  
+- **HU-11 – Mejora de botones (#156)**  
+
+#### 🔹 Automatismos y calidad
+- **HU-17 – Plantado automático al finalizar turno (#175)**  
+
+---
+
+## 3. Estimaciones del Sprint (80 h disponibles)
+
+| Tarea / Bloque | HU | Estimación |
+|----------------|----|------------|
+| Implementación completa de Póker (ambos modos) | #15, #18, #24, #179, #180 | 18 h |
+| Implementación multijugador de Carreras de Caballos | — | 10 h |
+| Desarrollo de Quiniela | #206 | 10 h |
+| Correcciones multijugador (turno crupier, fin partida, sincronización) | #130, #131 | 6 h |
+| Corrección de errores del sprint anterior | — | 6 h |
+| Pruebas unitarias faltantes y revisiones al cambiar código | #175 | 6 h |
+| Revisión y corrección de Historias de Usuario | — | 4 h |
+| Implementación de mensajes motivacionales | — | 4 h |
+| Consolidación del diseño general del proyecto | #156 | 4 h |
+| Migración a Render + BD externa + adaptación de funcionalidades | — | 8 h |
+| Revisión de documentos del proyecto | — | 2 h |
+| Margen para incidencias | — | 2 h |
+
+**Total estimado: 80 horas**
+
+---
+
+## 4. Metodología de Trabajo
+
+El equipo trabajará en **paralelo**, distribuyendo el esfuerzo en cinco grandes módulos:
+
+### ✔ Módulo 1 — Nuevos juegos
+Incluye:
+- Póker completo (ambos modos)  
+- Quiniela  
+- Ajustes de reglas avanzadas  
+
+### ✔ Módulo 2 — Multijugador pendiente
+Incluye:
+- Carreras multijugador  
+- Turnos del crupier  
+- Finalización correcta de partidas  
+- Sincronización de estados y balances  
+
+### ✔ Módulo 3 — Optimización y migración
+Incluye:
+- Migración a Render (hosting moderno)  
+- Adaptación de base de datos  
+- Mejora de rendimiento en partidas reales  
+- Ajuste de latencia  
+
+### ✔ Módulo 4 — Calidad y coherencia
+Incluye:
+- Revisión de historias de usuario  
+- Pruebas unitarias completas  
+- Corrección de errores  
+- Mensajes motivacionales  
+- Mejora de botones y diseño  
+
+### ✔ Módulo 5 — Documentación
+Incluye:
+- Revisión de documentos legales  
+- Revisión de gestión de riesgos  
+- Adecuación de planificación, retrospectiva y review  
+
+---
+
+## 5. Riesgos e Impedimentos Previsibles
+
+| Riesgo | Impacto | Prob. | Mitigación |
+|--------|---------|--------|------------|
+| Póker es extremadamente complejo de implementar | Alto | Medio | Priorizar funcionamiento básico antes de reglas avanzadas |
+| Migración a Render puede romper funcionalidades | Alto | Alto | Pruebas continuas al migrar cada módulo |
+| Latencia en multijugador en servidor externo | Alto | Alto | Optimizar comunicación WebSocket y payloads |
+| Quiniela requiere modelado nuevo en BD | Medio | Medio | Prototipo inicial antes de integración general |
+| Alta carga de correcciones del sprint anterior | Medio | Medio | Reparto paralelo de incidencias |
+
+---
+
+## 6. Definition of Done (DoD)
+
+Una funcionalidad está terminada cuando:
+
+- Cumple criterios de aceptación definidos  
+- Está migrada correctamente a Render  
+- Funciona en entorno local **y externo**  
+- Ha pasado pruebas unitarias asociadas  
+- Ha sido sincronizada con BD externa  
+- La documentación correspondiente está actualizada  
+- Se revisó el código por otro miembro del equipo  
+
+---
+
+## 7. Ajustes derivados de la retrospectiva del Sprint III
+
+- Priorizar rendimiento sobre estética.  
+- Evitar saturar el hosting gratuito (migración necesaria).  
+- Definir con claridad qué funcionalidades quedan pendientes por cada juego.  
+- Documentar inmediatamente después de implementar para evitar olvidos.  
+
+
  
 
