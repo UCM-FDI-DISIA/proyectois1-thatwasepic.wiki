@@ -276,5 +276,163 @@ Una tarea está terminada cuando:
 - Documentación debe hacerse a la par del desarrollo.  
 - Introducción de pruebas unitarias de forma temprana.  
 - División clara por módulos dada la carga de trabajo.  
-- Mayor priorización en funcionalidades esenciales por juego.  
+- Mayor priorización en funcionalidades esenciales por juego. 
+# Sprint Planning III
+
+**Duración:** 2 semanas  
+**Capacidad total del equipo:** **80 horas**
+
+---
+
+## 1. Sprint Goal
+
+Implementar el sistema multijugador completo de LogBait, permitiendo que varios usuarios jueguen en tiempo real a Blackjack, Ruleta, Carreras de Caballos y CoinFlip dentro de salas compartidas, con chat integrado, sincronización total del estado del juego y visualización de resultados globales.  
+Además, desarrollar la cuenta de administrador, optimizar la estructura del sistema y mejorar la interfaz, finalizando con la subida del proyecto a la web para pruebas reales.
+
+---
+
+## 2. Relación con la Estrategia y el Product Backlog
+
+Este sprint introduce el **modo multijugador**, que representa uno de los pilares más importantes del proyecto. Todas las historias de usuario relacionadas deben implementarse de forma coordinada para permitir una experiencia real de juego online.
+
+### Historias de usuario del Sprint III (todas según el backlog)
+
+#### 🔹 Multijugador por juego
+- **HU-31 – Multijugador CoinFlip (#33)**  
+- **HU-32 – Multijugador Blackjack (#36)**  
+- **HU-33 – Multijugador Ruleta (#37)**  
+- **HU-34 – Multijugador Carreras de Caballos (#38)**  
+
+#### 🔹 Funciones sociales y visualización global
+- **HU-35 – Ver el dinero de otros jugadores (#39)**  
+- **HU-36 – Ver estadísticas de jugadores (#40)**  
+- **HU-37 – Ver el resultado de todos los jugadores (#41)**  
+- **HU-38 – Chat multijugador (#42)**  
+
+#### 🔹 Salas y gestión de partidas
+- **HU-39 – Crear salas (#43)**  
+- **HU-40 – Unirse a salas (#44)**  
+- **HU-41 – El creador inicia partida (#45)**  
+
+#### 🔹 Administración del sistema
+- **HU-42 – Crear rol de administrador (#51)**  
+- **HU-43 – Panel de administración (#52)**  
+
+#### 🔹 Optimización y rendimiento
+- **HU-44 – Mejorar carga de interfaz (#53)**  
+- **HU-45 – Optimización de gráficos y animaciones (#54)**  
+
+#### 🔹 Despliegue y hosting
+- **HU-46 – Subir el proyecto a la web (#55)**  
+- **HU-47 – Probar multijugador en la web (#56)**  
+
+#### 🔹 Pruebas
+- **HU-48 – Tests unitarios multijugador (#57)**  
+
+#### 🔹 Estadísticas avanzadas
+- **HU-49 – Estadísticas multijugador en tiempo real (#58)**  
+
+---
+
+## 3. Estimaciones del Sprint (80 h disponibles)
+
+| Tarea / Bloque | HU | Estimación |
+|----------------|----|------------|
+| Sistema de salas (crear, unirse, iniciar) | HU-39, HU-40, HU-41 | 10 h |
+| Multijugador Blackjack | HU-32 | 10 h |
+| Multijugador Ruleta | HU-33 | 10 h |
+| Multijugador Carreras de Caballos | HU-34 | 10 h |
+| Multijugador CoinFlip | HU-31 | 8 h |
+| Chat multijugador + mensajes automáticos | HU-38 | 4 h |
+| Ver dinero, estadísticas y resultados globales | HU-35, HU-36, HU-37 | 6 h |
+| Estadísticas multijugador en tiempo real | HU-49 | 4 h |
+| Rol administrador + panel administrativo | HU-42, HU-43 | 6 h |
+| Optimización del código e interfaz | HU-44, HU-45 | 6 h |
+| Subida del proyecto a la web + pruebas en hosting | HU-46, HU-47 | 4 h |
+| Tests unitarios del multijugador | HU-48 | 4 h |
+| Margen para incidencias | — | 2 h |
+
+**Total estimado: 80 horas**
+
+---
+
+## 4. Metodología de Trabajo
+
+Todo el desarrollo se realiza en **paralelo**, repartido en cuatro bloques:
+
+### ✔ Bloque 1 — Multijugador por juego  
+Se desarrollan simultáneamente:
+- Blackjack  
+- Ruleta  
+- Carreras de Caballos  
+- CoinFlip  
+
+Incluye: sincronización en tiempo real, estados compartidos, balance, apuestas, animaciones sincronizadas y transmisión de eventos.
+
+---
+
+### ✔ Bloque 2 — Sistema de salas y comunicación  
+Incluye:
+- Crear salas  
+- Unirse  
+- Rol del creador  
+- Inicio de partida  
+- Chat en tiempo real  
+- Mensajes automáticos del sistema  
+
+---
+
+### ✔ Bloque 3 — Administración y optimización  
+Incluye:
+- Panel de administrador  
+- Rol de administrador  
+- Estadísticas en tiempo real  
+- Optimización de interfaz  
+- Optimización de animaciones y carga  
+
+---
+
+### ✔ Bloque 4 — Despliegue y calidad  
+Incluye:
+- Subida a hosting  
+- Pruebas de multijugador en la web real  
+- Tests unitarios  
+- Correcciones del sistema  
+
+---
+
+## 5. Riesgos e Impedimentos Previsibles
+
+| Riesgo | Impacto | Prob. | Mitigación |
+|--------|---------|--------|------------|
+| El hosting gratuito puede ser demasiado lento para multijugador | Alto | Alta | Implementar optimizaciones agresivas y considerar Render |
+| Sincronización en tiempo real difícil de depurar | Alto | Media | Registrar todos los eventos y usar logs WebSocket |
+| Ruleta multijugador muy pesada | Alto | Media | Priorizar funciones esenciales |
+| Posibles caídas en partidas simultáneas | Medio | Media | Añadir reconexión automática |
+| Complejidad del panel admin | Medio | Baja | Entregar versión mínima funcional |
+
+---
+
+## 6. Definition of Done (DoD)
+
+Una funcionalidad está *Done* cuando:
+
+- Cumple los criterios de aceptación de su HU  
+- Está integrada y sincronizada correctamente entre jugadores  
+- Ha sido probada en sesión multijugador real  
+- Ha sido testeada en el hosting  
+- No tiene errores críticos  
+- Está documentada en la Wiki  
+- Ha sido revisada por el equipo  
+
+---
+
+## 7. Ajustes derivados de la retrospectiva del Sprint II
+
+- Aumentar el esfuerzo en pruebas reales antes de entregar.  
+- Dividir el trabajo en módulos mejor definidos.  
+- Priorizar multijugador por impacto y dificultad.  
+- Trabajar la optimización desde el principio del sprint.  
+
+ 
 
