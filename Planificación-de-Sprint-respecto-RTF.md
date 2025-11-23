@@ -151,137 +151,130 @@ Los cambios derivados de retrospectivas se incorporarán a partir del Sprint II.
 
 ## 1. Sprint Goal
 
-Implementar los primeros juegos individuales de LogBait (BlackJack, Tragaperras, Ruleta, Carreras de Caballos y CoinFlip), garantizar su funcionamiento completo para el usuario y comenzar la integración de estadísticas y pruebas unitarias del sistema.
+Implementar la primera versión funcional de todos los juegos individuales de LogBait (BlackJack, Tragaperras/Slots, Ruleta, Carreras de Caballos y CoinFlip), incluyendo sus reglas, animaciones, sistemas de apuestas y conexión con el backend, y avanzar en las funcionalidades del usuario como estadísticas, perfil, historial de depósitos, gestión del saldo y pruebas unitarias.
 
 ---
 
 ## 2. Relación con la Estrategia y el Product Backlog
 
-El Sprint II se centra en la entrega de **juegos funcionales individuales**, que representan el núcleo del valor de la plataforma. Todas estas historias han sido etiquetadas en el backlog como parte de Sprint II.
+Este sprint representa el **primer gran incremento funcional** del proyecto: los usuarios podrán jugar a todos los juegos básicos en modo individual.
 
-Historias de usuario relacionadas (según la tabla):
+Además, se añaden funcionalidades críticas para la experiencia del usuario y la gestión interna del sistema.
 
-- **HU-12 – Pedir y plantarse en blackjack**  
-- **HU-26 – Mostrar historial de depósitos y pérdidas**  
-- **HU-37 – Jugadas predeterminadas en la ruleta**  
-- **HU-46 – Modo sin animación en la ruleta**  
-- **HU-47 – Ver los últimos números que han tocado en la ruleta**  
-- **HU-48 – Introducir cantidad a apostar**  
-- **HU-49 – Doblar y dividir en blackjack**  
+### Historias de Usuario del Sprint II (todas según el backlog):
 
-Además, se completa el desarrollo de juegos inicialmente planificados:
+- **HU-10 – Pedir y plantarse en Blackjack (#12)**  
+- **HU-30 – Doblar y dividir en Blackjack (#82)**  
+- **HU-24 – Jugadas predeterminadas en la ruleta (#46)**  
+- **HU-25 – Arrastrar fichas hasta el número correcto (#47)**  
+- **HU-26 – Animación de la ruleta (#48)**  
+- **HU-27 – Ver últimos números que han tocado (#49)**  
+- **HU-28 – Modo sin animación en la ruleta (#50)**  
+- **HU-29 – Introducir cantidad a apostar (#63)**  
+- **HU-21 – Elegir si quiero notificaciones (#22)**  
+- **HU-22 – Siempre tener acceso al saldo (#23)**  
+- **HU-23 – Mostrar historial de depósitos y pérdidas (#26)**  
+- **HU-16 – Tener un perfil de usuario y cambiar datos personales (#10)**  
+- **HU-17 – Visualizar estadísticas de partidas apostadas/jugadas (#13)**  
 
-- BlackJack (juego completo)  
-- Tragaperras / Slots  
-- Ruleta individual  
-- Carreras de Caballos individual  
-- CoinFlip  
+### Tareas épicas incluidas en el Sprint:
 
-Y se incluyen tareas documentales:
-
-- Inicio del sistema de **estadísticas por usuario**  
-- Página de **perfil del usuario**  
-- **Pruebas unitarias**  
-- Redacción de **FAQ, tutorial de uso, términos de aceptación y bibliografía**  
-- Revisión del Sprint I  
+- **Desarrollo completo de Blackjack individual**  
+- **Desarrollo completo de Ruleta individual**  
+- **Desarrollo completo de Tragaperras (Slots)**  
+- **Desarrollo completo de Carreras de Caballos individual**  
+- **Desarrollo completo de CoinFlip**  
+- **Implementación inicial de la página de estadísticas del usuario**  
+- **Página de perfil del usuario (datos, saldo, historial)**  
+- **Documento y estructura inicial de pruebas unitarias**  
+- **Documentación complementaria (FAQ, tutorial, términos, bibliografía)**  
+- **Revisión del Sprint I**
 
 ---
 
 ## 3. Estimaciones del Sprint (80 h disponibles)
 
-| Tarea | Relación con HU | Estimación |
-|-------|-----------------|------------|
-| Desarrollo completo de BlackJack | HU-12, HU-49 | 14 h |
-| Implementación completa de Tragaperras (Slots) | — | 8 h |
-| Desarrollo de Ruleta individual | HU-37, HU-46, HU-47, HU-48 | 14 h |
-| Desarrollo de Carreras de Caballos (individual) | — | 10 h |
+| Tarea | Historias asociadas | Estimación |
+|-------|----------------------|------------|
+| Desarrollo completo de Blackjack | HU-10, HU-30 | 14 h |
+| Desarrollo completo de Ruleta (todas sus funciones) | HU-24, HU-25, HU-26, HU-27, HU-28, HU-29 | 14 h |
+| Desarrollo completo de Tragaperras (Slots) | — | 8 h |
+| Desarrollo de Carreras de Caballos individual | — | 10 h |
 | Desarrollo de CoinFlip | — | 6 h |
-| Inicio de la página de estadísticas del usuario | — | 6 h |
-| Desarrollo página de perfil del usuario (datos + saldo) | HU-26 | 6 h |
-| Redacción de documentación complementaria | — | 6 h |
+| Página de estadísticas del usuario | HU-17 | 6 h |
+| Página de perfil (datos, saldo, historial) | HU-16, HU-22, HU-23 | 6 h |
+| Sistema de notificaciones del usuario | HU-21 | 2 h |
 | Implementación inicial de pruebas unitarias | — | 6 h |
+| Documentación complementaria | — | 6 h |
 | Revisión del Sprint I | — | 2 h |
-| Margen para incidencias | — | 2 h |
+| Margen de incidencias | — | 2 h |
 
 **Total estimado: 80 horas**
 
 ---
 
-## 4. Capacidad del equipo
+## 4. Metodología de Trabajo
 
-- **Capacidad total:** 80 horas  
-- Se reserva un margen razonable para incidencias y microajustes.
+**El desarrollo de todos los juegos se realizará en paralelo**, distribuyendo al equipo por módulos:
 
----
+### ✔ Módulo Juegos (paralelo)
+Incluye:
+- Blackjack  
+- Ruleta  
+- Slots  
+- Carreras de Caballos  
+- CoinFlip  
 
-## 5. Plan Tentativo de Trabajo (2 semanas)
+Cada juego se desarrolla de manera simultánea, manteniendo su propia lógica interna, flujo de apuestas, animaciones y conexión al backend.
 
-### Semana 1
+### ✔ Módulo Usuario
+En paralelo:
+- Perfil del usuario  
+- Acceso persistente al saldo  
+- Historial de depósitos y pérdidas  
+- Sistema de notificaciones  
 
-**Día 1–2**
-- Desarrollo de BlackJack completo  
-- Inicio de Ruleta (tablero + zonas de apuesta)
+### ✔ Módulo Datos y Estadísticas
+En paralelo:
+- Página de estadísticas  
+- Relaciones de base de datos  
 
-**Día 3–4**
-- Tragaperras (Slots)  
-- Avance significativo en Ruleta (fichas, validaciones, historial)
-
-**Día 5**
-- Carreras de Caballos (lógica + animación)
-- Revisión interna de progreso  
-
----
-
-### Semana 2
-
-**Día 6–7**
-- Desarrollo de CoinFlip  
-- Página de estadísticas (estructura + consultas BD)
-
-**Día 8–9**
-- Página de perfil (datos personales + recarga de saldo)  
-- Pruebas unitarias iniciales  
-- Documentación complementaria (FAQ, tutorial, términos, bibliografía)
-
-**Día 10**
-- Revisión final del Sprint II  
-- Validación del Sprint Goal  
-- Preparación del Sprint Planning III  
+### ✔ Módulo Calidad
+- Pruebas unitarias  
+- Documentación  
+- Revisión del Sprint I  
 
 ---
 
-## 6. Riesgos e Impedimentos Previsibles
+## 5. Riesgos e Impedimentos Previsibles
 
 | Riesgo | Impacto | Prob. | Mitigación |
 |--------|---------|--------|------------|
-| Dificultad en la lógica de apuestas de Ruleta | Alto | Media | Desarrollar incrementalmente por tipos de apuestas |
-| Complejidad de animaciones (caballos, ruleta, moneda) | Medio | Media | Simplificar animaciones en primera versión |
-| Integración de estadísticas con BD puede retrasarse | Medio | Media | Establecer una estructura mínima y ampliarla en Sprint III |
-| Falta de tiempo por gran volumen de juegos | Alto | Baja | Priorizar funcionalidades esenciales de cada juego |
+| Ruleta extremadamente compleja por cantidad de apuestas | Alto | Media | Implementar primero las apuestas esenciales |
+| Animaciones pesadas pueden ralentizar el desarrollo | Medio | Media | Mantener primera versión simple |
+| Integración de estadísticas con varias tablas | Medio | Media | Crear modelo mínimo funcional |
+| Alto volumen de tareas simultáneas | Alto | Baja | División clara por módulos y reuniones frecuentes |
 
 ---
 
-## 7. Definition of Done (DoD)
+## 6. Definition of Done (DoD)
 
-Una tarea se considera finalizada cuando:
+Una tarea está terminada cuando:
 
-- Cumple todos los criterios de aceptación de su HU  
-- Está integrada en la rama principal sin conflictos  
-- Funciona correctamente en entorno local  
-- No produce errores conocidos  
-- Tiene documentación asociada actualizada  
+- Cumple los criterios de aceptación de su HU  
+- Está integrada en main sin errores  
+- Ha sido probada localmente  
+- Está documentada en la Wiki o README  
+- Cuenta con mínimo una prueba (unitaria o básica funcional)  
 - Ha sido revisada por otro miembro del equipo  
-- El equipo confirma que está *Done* en la revisión del Sprint  
+- Validada en la reunión final del Sprint  
 
 ---
 
-## 8. Ajustes derivados de la retrospectiva del Sprint I
+## 7. Ajustes derivados de la retrospectiva del Sprint I
 
-En base a la retrospectiva previa:
-
-- Se mejora la **planificación técnica** de juegos complejos.  
-- Se decide **empezar antes la documentación** para evitar acumulación.  
-- Se introduce un **margen de incidencias mejor definido** (2 h).  
-- Se acuerda reforzar la **estructura de pruebas unitarias** desde este sprint.
-
+- Documentación debe hacerse a la par del desarrollo.  
+- Introducción de pruebas unitarias de forma temprana.  
+- División clara por módulos dada la carga de trabajo.  
+- Mayor priorización en funcionalidades esenciales por juego.  
 
