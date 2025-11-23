@@ -8,7 +8,7 @@
 
 ### 🚀 Desarrollo Ágil(SCRUM)
 - [Historias de Usuario](Historias-de-Usuario)
-- [Planificación de Sprints (Corregido)](Planificación-de-Sprints)
+- [Planificación de Sprints](Planificación-de-Sprints-(Corregido))
 - [Revisión de Sprints](Revisión-de-Sprints)
 - [Retrospectiva de Sprints](Retrospectiva-de-Sprints)
 - [Producto mínimo viable (MVP)](Producto-mínimo-viable-MVP)
