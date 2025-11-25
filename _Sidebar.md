@@ -20,7 +20,7 @@
 
 ### ⚖️ Legal
 - [Cookies, política de privacidad y copy...](Cookies-política-de-privacidad-y-copy)
-- [Bibliografía](Bibliografía)
+- [Bibliografía](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Bibliografia)
 
 ### 📋 Revisiones Técnicas Formales
 - [RTF's](RTF's)
