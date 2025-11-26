@@ -26,8 +26,9 @@ LogBait es una plataforma de demostración sin dinero real. Su finalidad es excl
 **Al registrarte o usar la plataforma, aceptas esta política de privacidad y el tratamiento de tus datos conforme a los fines aquí descritos.**
 
 # 🍪 Política de Cookies
-En LogBait utilizamos cookies propias para garantizar el correcto funcionamiento del sitio y ofrecer una experiencia de usuario óptima.
-**¿Aceptas las cookies de esta plataforma?     SI       NO**
+En LogBait utilizamos cookies propias para garantizar el correcto funcionamiento del sitio.
+
+**¿Aceptas las cookies de esta plataforma? [SI] [NO]**
 
 ## Leer más:
 Tipos de cookies utilizadas:
@@ -121,6 +122,6 @@ Todos los derechos reservados.
 Plataforma desarrollada con fines exclusivamente educativos
 
 ## Leer más:
-   Todos los elementos de la plataforma —textos, código, interfaz y materiales asociados— se publican con fines educativos.
+   Todos los elementos de la plataforma _textos, código, interfaz y materiales asociados_ se publican con fines educativos.
    El uso de LogBait está limitado a fines formativos y de demostración.
    No está permitido su uso comercial, reproducción o distribución sin autorización expresa ni la omisión del reconocimiento de la fuente original.
