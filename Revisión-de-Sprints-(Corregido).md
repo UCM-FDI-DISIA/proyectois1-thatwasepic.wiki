@@ -338,20 +338,19 @@ En este sprint se han abordado historias de usuario relacionadas con:
 - Migración a Render.
 
 ### **Pendientes o parciales**
-> (Tras eliminar las que ya se encuentran en el Punto 1)
 
-- **#174** – Actualizar Términos de Uso y Política de Privacidad  
-- **#163** – Estadísticas bien aplicadas por jugador en Ruleta  
-- **#138** – Suprimir estilos redundantes en Caballos  
-- **#134** – Diseño consistente global de LogBait  
-- **#77** – Coinflip sin animación (accesibilidad)  
-- **#22** – Elegir si quiero notificaciones  
-- **#21** – Cuotas adecuadas por dificultad  
-- **#16** – Promociones por correo  
-- **#14** – Ofertas ocasionales  
-- **#10** – Descubrimiento de salas por recomendación  
-- **#7** – Limitador de depósito configurable  
-- **#3** – Avisos de depósitos cercanos al límite  
+- Actualizar Términos de Uso y Política de Privacidad  
+- Estadísticas bien aplicadas por jugador en Ruleta  
+- Suprimir estilos redundantes en Caballos  
+- Diseño consistente global de LogBait  
+- Coinflip sin animación (accesibilidad)  
+- Elegir si quiero notificaciones  
+- Cuotas adecuadas por dificultad  
+- Promociones por correo  
+- Ofertas ocasionales  
+- Descubrimiento de salas por recomendación  
+- Limitador de depósito configurable  
+- Avisos de depósitos cercanos al límite  
 
 ---
 
