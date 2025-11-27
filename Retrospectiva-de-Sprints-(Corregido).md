@@ -175,3 +175,77 @@ Finalmente, el equipo consiguió una versión multijugador funcional online. Sin
 3. Mejorar mecanismos de reconexión y sincronización.  
 4. Alinear procesos entre desarrolladores de juegos multijugador.
 
+# 📘 **RETROSPECTIVA SPRINT IV**  
+### *(Método Estrella de Mar)*
+
+## 👥 **Hechos Observables y Trabajo del Equipo**
+En este sprint el equipo se centró en consolidar las funcionalidades multijugador, mejorar la arquitectura modular de los juegos, refinar el panel de administración, realizar pruebas unitarias y completar tareas de documentación, revisión técnica y migración del hosting.  
+El reparto del trabajo fue el siguiente:
+
+- **Jesús:**  
+  Mejoras generales en el panel de administración, unificando las estadísticas de usuario entre el perfil y el panel admin. Amplió y refinó las opciones de gestión (cambiar datos, contraseña y eliminación del usuario) y las integró en la página de detalles. Mejoró el historial de depósitos junto con Román. Diseñó parte de la arquitectura modular de juegos: plantilla base, módulo de chat compartido e integración inicial en póker y otros juegos. Añadió la Quiniela a la página de inicio y actualizó los Términos de Uso y la Política de Privacidad.
+
+- **Clara:**  
+  Implementó Caballos Multijugador, arregló la actualización del saldo en la versión individual y mejoró la interfaz de la carrera, dejando una versión más pulida del juego.
+
+- **Joan:**  
+  Realizó pruebas unitarias de los módulos multijugador de Blackjack, Póker y Ruleta. Finalizó por completo el Blackjack Multijugador, haciendo que herede correctamente el estilo base, así como su versión individual. Corrigió la planificación, retrospectiva y revisión de los Sprints 1, 2 y 3, y la planificación del Sprint 4, incorporando las correcciones derivadas de la RTF de Feudalia.
+
+- **Román:**  
+  Implementó la Quiniela y colaboró en la planificación del sprint junto con Joan. Junto a Jesús, corrigió la estética de Carreras de Caballos. Desarrolló el sistema de mensajes motivacionales, redactó la FAQ y el Tutorial de uso, revisó documentos y realizó toda la migración del hosting a Render, mejorando así la estabilidad del proyecto.
+
+- **Sergio:**  
+  Implementó el Póker multijugador y mejoró ambas ruletas. Solucionó el bug que hacía que el número final de la ruleta no se     mostrara correctamente. Corrigió historias de usuario tras la revisión técnica formal del grupo Scrabble.
+
+- **Pablo:**  
+  Realizó la revisión del sprint y ayudó en la corrección de errores tras la revisión técnica formal (RTF) del grupo de   Veneris.
+
+- **Fernando:**  
+  Elaboró esta retrospectiva y participó también en la corrección de errores tras la revisión técnica formal (RTF) del grupo   de Veneris.
+
+El equipo avanzó de manera sólida hacia una arquitectura más modular y un entorno más estable gracias a la migración a Render, además de mejorar significativamente la calidad mediante pruebas, revisiones y documentación.
+
+---
+
+# ⭐ **Start Doing — Empezar a hacer**
+- Extender la arquitectura modular a todos los juegos para facilitar mantenimiento y escalabilidad.  
+- Incrementar la automatización de pruebas, especialmente para juegos complejos.  
+- Crear un proceso estándar para la actualización de documentos del proyecto.  
+
+---
+
+# ⭐ **Keep Doing — Mantener**
+- La excelente colaboración y apoyo entre desarrolladores.  
+- La modularidad creciente de la arquitectura.  
+- El esfuerzo constante en revisiones técnicas y pruebas unitarias.  
+- La mejora continua de la experiencia visual y funcional del panel admin y los juegos.  
+
+---
+
+# ⭐ **More Of — Hacer más**
+- Más pruebas sobre sincronización multijugador, reconexiones y manejo de estados.  
+- Mayor uso de plantillas y módulos comunes para reducir duplicación de código.  
+- Más comunicación entre responsables de cada juego para mantener coherencia funcional y visual.  
+
+---
+
+# ⭐ **Less Of — Hacer menos**
+- Evitar dependencias aisladas entre juegos que dificulten la modularidad.  
+- Reducir intervenciones tardías en la estética o estructura que podrían planificarse desde el principio.  
+- Menos correcciones urgentes en producción gracias a Render, aprovechando mejor entornos de prueba.  
+
+---
+
+# ⭐ **Stop Doing — Dejar de hacer**
+- Dejar de realizar cambios de arquitectura sin registrarlos adecuadamente.  
+- Evitar dejar partes del sistema sin pruebas unitarias cuando afectan a la sincronización multijugador.  
+
+---
+
+# 🎯 **Acciones de Mejora**
+1. Completar la modularización de todos los juegos hacia la plantilla base y el módulo de chat común.  
+2. Ampliar las pruebas unitarias y de carga, especialmente para juegos multijugador.  
+3. Documentar los flujos principales del sistema tras la migración a Render.  
+4. Crear una guía de buenas prácticas para el desarrollo de minijuegos multijugador.  
+5. Refinar procesos de revisión técnica y mantenerlos en cada sprint.  
+
