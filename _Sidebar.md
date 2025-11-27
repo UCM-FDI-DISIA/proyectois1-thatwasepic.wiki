@@ -19,9 +19,9 @@
 - [Terminado](Terminado)
 
 ### ⚖️ Legal
-- [Cookies, política de privacidad y copy...](Cookies-política-de-privacidad-y-copy)
+- [Términos y Condiciones de Uso](Términos-y-Condiciones-de-Uso)
+- [Política de Privacidad y de Cookies](Cookies-política-de-privacidad-y-copy)
 - [Bibliografía](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Bibliografia)
 
 ### 📋 Revisiones Técnicas Formales
 - [RTF's](RTF's)
-
