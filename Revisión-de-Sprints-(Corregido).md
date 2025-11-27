@@ -265,3 +265,111 @@ En este sprint se han abordado las historias de usuario relacionadas con:
 - Desarrollar Póker (individual y multijugador).
 - Optimizar rendimiento, especialmente de multijugador, en servidor externo (migración a Render).
 - Consolidar diseño, corregir errores y revisar toda la documentación del proyecto.
+
+---
+
+# Sprint IV – Revisión
+
+## 1. Resumen del incremento
+
+Durante este sprint se han consolidado y ampliado funcionalidades clave del proyecto, centrándose en:
+
+### **Multijugador y juegos**
+- Implementación completa del **Póker multijugador**, totalmente integrado con salas, chat y sincronización en tiempo real.
+- Mejora general de **Ruleta** (individual y multijugador), incluyendo la corrección del bug que impedía mostrar el número real generado en el giro.
+- Adaptación final de **Carreras de Caballos multijugador**, con mejoras visuales, sincronización entre jugadores y actualización correcta del saldo.
+- Ajustes de estilo y finalización del **Blackjack multijugador**, integrándolo con la plantilla base y unificando apariencia con el modo individual.
+- Implementación de **Quiniela** como nuevo juego de apuestas deportivas.
+
+### **Arquitectura y estructura de la plataforma**
+- Creación de una **plantilla HTML base para juegos**, aplicada ya a Tragaperras, Quiniela y Póker, y parcialmente extendida al resto.
+- Implementación de un **módulo de chat reutilizable**, utilizado por todos los juegos multijugador.
+- Separación de elementos comunes (estadísticas, chat, cabecera de sala, contenedor del juego…) en **plantillas parciales** para mayor modularidad y mantenibilidad.
+- Mejoras en el **panel de administrador**, destacando:
+  - Estadísticas unificadas entre perfil del usuario y panel admin.
+  - Mejoras en edición de datos, cambio de contraseña y eliminación del usuario.
+  - Historial de depósitos corregido y reorganizado.
+
+### **Contenido, documentación y accesibilidad**
+- Redacción completa del **FAQ** y del **Tutorial de Uso**.
+- Implementación del sistema de **mensajes motivacionales** en los juegos.
+- Corrección de historias de usuario a raíz de la **RTF del grupo Scrabble**.
+- Corrección de planificación, retrospectivas y revisiones de los sprints 1, 2, 3 y 4 según la **RTF de Feudalia**.
+
+### **Pruebas y calidad**
+- Pruebas unitarias realizadas para:
+  - Póker multijugador  
+  - Ruleta multijugador  
+  - Blackjack multijugador  
+- Verificación de estilos unificados y correcto funcionamiento entre modos individual y multijugador.
+
+### **Despliegue y rendimiento**
+- **Migración completa del hosting** desde PythonAnywhere a **Render**, incluidas dependencias, configuración del servidor y pruebas de rendimiento.
+
+---
+
+## 2. Relación con el Product Backlog
+
+En este sprint se han abordado historias de usuario relacionadas con:
+
+- Multijugador avanzado (Póker, Ruleta, Caballos y Blackjack).
+- Integración de Quiniela.
+- Sistema modular para juegos y chat.
+- Mejoras del panel de administrador y estadísticas.
+- Documentación accesible (FAQ, Tutorial).
+- Correcciones solicitadas en las RTF de Scrabble y Feudalia.
+- Migración del entorno de despliegue.
+
+---
+
+## 3. Historias completadas / no completadas
+
+### **Completadas**
+- Implementación del **Póker multijugador**.
+- Mejoras y correcciones de **Ruleta**.
+- Adaptación de **Carreras de Caballos multijugador**.
+- Integración definitiva de **Blackjack multijugador** con la plantilla base.
+- Implementación de **Quiniela**.
+- Plantilla base modular para juegos + Módulo de chat.
+- Mejoras del panel de administrador.
+- Redacción del **FAQ** y del **Tutorial de Uso**.
+- Correcciones de historias y documentación según RTF.
+- Pruebas unitarias de Póker, Ruleta y Blackjack multijugador.
+- Migración a Render.
+
+### **Pendientes o parciales**
+> (Tras eliminar las que ya se encuentran en el Punto 1)
+
+- **#174** – Actualizar Términos de Uso y Política de Privacidad  
+- **#163** – Estadísticas bien aplicadas por jugador en Ruleta  
+- **#138** – Suprimir estilos redundantes en Caballos  
+- **#134** – Diseño consistente global de LogBait  
+- **#77** – Coinflip sin animación (accesibilidad)  
+- **#22** – Elegir si quiero notificaciones  
+- **#21** – Cuotas adecuadas por dificultad  
+- **#16** – Promociones por correo  
+- **#14** – Ofertas ocasionales  
+- **#10** – Descubrimiento de salas por recomendación  
+- **#7** – Limitador de depósito configurable  
+- **#3** – Avisos de depósitos cercanos al límite  
+
+---
+
+## 4. Dificultades y decisiones
+
+- Complejidad técnica al integrar Póker multijugador con salas, chat y sincronización.
+- Necesidad de refactorizar estructura visual y modular para mantener escalabilidad.
+- Problemas durante la migración a Render relacionados con dependencias y configuración del servidor.
+- Ajustes y correcciones derivados de revisiones técnicas formales.
+
+---
+
+## 5. Expectativas y plan para el siguiente sprint
+
+- Ajustes finales de **Carreras de Caballos multijugador** para su cierre definitivo.
+- Unificación completa del diseño global de la plataforma.
+- Mejora de accesibilidad (Coinflip sin animación, opciones de notificaciones).
+- Corrección y ampliación de estadísticas en Ruleta.
+- Continuar con historias relacionadas con límites de depósito, promociones y recomendaciones de salas.
+- Cerrar las historias pendientes tras la migración a Render.
+- Revisión completa de documentación técnica y funcional de cara a la entrega final.
