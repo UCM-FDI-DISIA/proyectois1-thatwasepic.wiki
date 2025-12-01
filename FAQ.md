@@ -25,21 +25,18 @@
 
 # Uso de la Plataforma
 ## 7. ¿Qué normas debo seguir al usar la plataforma?
--Te comprometes a usar LogBait de forma ética y legal. Está prohibido:
 
-* Crear múltiples cuentas.
+Al utilizar LogBait debes respetar las normas básicas establecidas en los **Términos y Condiciones de Uso**. Esto incluye:
 
-* Intentar manipular o alterar el sistema.
+- Emplear la plataforma **exclusivamente con fines educativos**.
+- Mantener un comportamiento adecuado dentro del entorno.
+- Evitar cualquier intento de manipular el funcionamiento del sistema.
 
-* Utilizar bots o software automatizado.
-
-* Compartir contenido ofensivo o ilegal.
-
--El incumplimiento puede resultar en la suspensión o eliminación de tu cuenta.
+También se prohíbe el uso de la plataforma para actividades ilícitas, contenido inapropiado o cualquier acción que comprometa la **seguridad o integridad** del servicio.
 
 ## 8. ¿Qué son las "Cookies" y por qué las usáis?
 
-- Redactar cookies...
+Las cookies son pequeños archivos que el navegador almacena temporalmente para facilitar el funcionamiento del sitio web. En LogBait se emplean exclusivamente **cookies esenciales y de personalización**, necesarias para iniciar sesión, mantener la sesión activa, recordar preferencias básicas y garantizar el uso correcto de las funciones principales. Todas las cookies utilizadas tienen fines estrictamente técnicos y pueden desactivarse desde el navegador, aunque algunas funcionalidades podrían dejar de operar correctamente.
 
 ***
 
@@ -51,7 +48,8 @@
 
 ## 10. ¿Puedo usar el código o el contenido de LogBait para mi propio proyecto?
 
-- Todos los elementos de LogBait (código, textos, interfaz, etc.) están protegidos por **derechos de autor y son propiedad del proyecto académico**. Su uso está limitado a fines educativos y de demostración dentro de la plataforma._No está permitida su reproducción, distribución o uso comercial sin una autorización expresa_.
+Sí, el **código fuente** de LogBait puede reutilizarse siempre que se respeten los términos de su **licencia de código abierto** y se mantenga el reconocimiento correspondiente.
+No obstante, el **uso de la plataforma en producción o con fines comerciales** no está permitido, ya que LogBait se ofrece como herramienta **educativa y de demostración**. Además, los **contenidos propios de la plataforma** (interfaz específica, materiales didácticos, textos o elementos no cubiertos por la licencia abierta) no pueden reproducirse, distribuirse ni adaptarse sin autorización expresa.
 
 ## 11. ¿Dónde puedo leer los términos completos?
 
