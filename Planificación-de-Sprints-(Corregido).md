@@ -584,5 +584,123 @@ Una funcionalidad está terminada cuando:
 - Documentar inmediatamente después de implementar para evitar olvidos.  
 
 
- 
+# 🟣 Sprint Planning V
 
+**Duración:** 2 semanas  
+**Capacidad total del equipo:** 40 horas  
+
+---
+
+## 1. Sprint Goal
+
+Unificar las plantillas base de todos los juegos, resolver errores estructurales de individual/multijugador, mejorar la interfaz y la comunicación interna, reforzar la estabilidad mediante pruebas unitarias y preparar la documentación final del sistema.
+
+---
+
+## 2. Historias de Usuario incluidas (según el backlog)
+
+### 🔹 Unificación y Plantillas Base
+- **#217 — Unificar distintos modos de juego en Ruleta**
+- **#212 — Unificar versiones de un jugador y multijugador en los juegos**
+- **#213 — Usar plantilla base especial en los juegos (tarea central del sprint)**
+- **#219 — Usar plantilla base de juegos en Blackjack (individual)**
+- **#247 — Usar plantilla base de juegos en Blackjack (multijugador)**
+- **#224 — Usar plantilla base de juegos en Ruleta (individual)**
+- **#248 — Usar plantilla base de juegos en Ruleta (multijugador)**
+- **#246 — Usar plantilla base de juegos en Carrera de Caballos (multijugador)**
+
+### 🔹 Correcciones y mejoras
+- **#249 — Mejorar interfaz y usabilidad de las páginas de salas multijugador**
+- **#202 — Mostrar aviso cuando se hayan depositado cantidades cercanas al límite**
+- **#251 — Mostrar notificaciones si el chat está oculto**
+- **#243 — Revisar toda la Wiki (documentación general)**
+
+### 🔹 Pruebas Unitarias
+- **#197 — Implementar pruebas unitarias de los juegos multijugador**
+- **#200 — Pruebas unitarias carrera de caballos**
+- **#201 — Pruebas unitarias CoinFlip**
+
+### 🔹 Otros
+- **#214 — Unificar distintos modos de juego en CoinFlip**
+- **#252 — Easter Egg (baja prioridad, pero incluido en la imagen)**
+
+---
+
+## 3. Sprint Breakdown (tareas → HUs → horas)
+
+### ✔ Bloque 1 — Unificación y Plantillas Base (20 h)
+
+| Tarea | HU asociada | Estimación |
+|-------|-------------|------------|
+| Aplicar plantilla base especial a TODOS los juegos | #213 | 4 h |
+| Unificar individual/multijugador en todos los juegos | #212 | 4 h |
+| Integrar plantilla base en Blackjack (individual) | #219 | 2 h |
+| Integrar plantilla base en Blackjack (multijugador) | #247 | 2 h |
+| Integrar plantilla base en Ruleta (individual) | #224 | 2 h |
+| Integrar plantilla base en Ruleta (multijugador) | #248 | 2 h |
+| Integrar plantilla base en Carreras de Caballos | #246 | 2 h |
+| Unificar modos de juego en Ruleta | #217 | 1 h |
+| Unificar modos de juego en CoinFlip | #214 | 1 h |
+
+---
+
+### ✔ Bloque 2 — Corrección de interfaz y usabilidad (10 h)
+
+| Tarea | HU asociada | Estimación |
+|-------|-------------|------------|
+| Mejorar interfaz y usabilidad de salas multijugador | #249 | 6 h |
+| Mostrar notificaciones si el chat está oculto | #251 | 2 h |
+| Mostrar aviso cuando se haya depositado demasiado | #202 | 2 h |
+
+---
+
+### ✔ Bloque 3 — Pruebas Unitarias (2 h)
+
+| Tarea | HU asociada | Estimación |
+|-------|-------------|------------|
+| Pruebas unitarias multijugador globales | #197 | 0,5 h |
+| Pruebas unitarias Carrera de Caballos | #200 | 0,5 h |
+| Pruebas unitarias CoinFlip | #201 | 0,5 h |
+| Ajustes de pruebas de integración tras aplicar plantillas | #213 | 0,5 h |
+
+---
+
+### ✔ Bloque 4 — Documentación y elementos menores (4 h)
+
+| Tarea | HU asociada | Estimación |
+|-------|-------------|------------|
+| Revisar y actualizar toda la Wiki | #243 | 2 h |
+| Easter Egg (baja prioridad) | #252 | 2 h |
+
+---
+
+### ✔ Bloque 5 — Margen de incidencias (4 h)
+
+| Tarea | HU asociada | Estimación |
+|-------|-------------|------------|
+| Hotfixes, integración, refactor adicional derivado de plantillas | (afecta a todas) | 4 h |
+
+---
+
+## 4. Definition of Done (DoD)
+
+Una tarea se considera finalizada cuando:
+
+- Utiliza la **plantilla base unificada (#213)**.  
+- Funciona en **modo individual** y **modo multijugador** (#212).  
+- Ha pasado las **pruebas unitarias asociadas** (#197–#201–#200).  
+- La interfaz cumple con los requisitos de usabilidad (#249).  
+- La documentación está actualizada (#243).  
+- No rompe ningún flujo existente.  
+- Otro miembro del equipo ha revisado la integración.  
+
+---
+
+## 5. Riesgos del Sprint
+
+| Riesgo | Impacto | Prob. | Mitigación |
+|--------|---------|--------|------------|
+| Refactor grande por plantilla base rompe juegos | Alto | Alto | Integrar por fases, activar tests progresivamente |
+| Incompatibilidad individual/multijugador | Alto | Medio | Unificación (#212) con pruebas tempranas |
+| Mucho trabajo de pruebas | Medio | Alto | Priorización por uso real: Ruleta → Blackjack → CoinFlip → Carreras |
+| Dependencias entre juegos | Medio | Medio | Mantener arquitectura modular del #213 |
