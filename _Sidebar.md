@@ -17,7 +17,7 @@
 ### 📋 Gestión de Proyectos
 - [Propuestas de proyecto](Propuestas-de-proyecto)
 - [Gestión de riesgos](Gestión-de-riesgos)
-- [Terminado](Terminado)
+- [Funcionalidad implementada](Funcionalidad-implementada)
 
 ### ⚖️ Legal
 - [Términos y Condiciones de Uso](Términos-y-Condiciones-de-Uso)
