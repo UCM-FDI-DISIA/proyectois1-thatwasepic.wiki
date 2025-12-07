@@ -1,6 +1,4 @@
-# Sprint Review – Proyecto LogBait
-
-Este documento resume la revisión de los Sprints 0, I, II y III del proyecto LogBait, relacionando el trabajo realizado con el Product Backlog, las historias de usuario completadas, las que quedan pendientes y los planes derivados para los siguientes sprints.
+Este documento resume la revisión de los Sprints 0, I, II, III y IV del proyecto LogBait, relacionando el trabajo realizado con el Product Backlog, las historias de usuario completadas, las que quedan pendientes y los planes derivados para los siguientes sprints.
 
 ---
 
@@ -268,9 +266,9 @@ En este sprint se han abordado las historias de usuario relacionadas con:
 
 ---
 
-# Sprint IV – Revisión
+## Sprint IV – Revisión
 
-## 1. Resumen del incremento
+### 1. Resumen del incremento
 
 Durante este sprint se han consolidado y ampliado funcionalidades clave del proyecto, centrándose en:
 
@@ -281,7 +279,7 @@ Durante este sprint se han consolidado y ampliado funcionalidades clave del proy
 - Ajustes de estilo y finalización del **Blackjack multijugador**, integrándolo con la plantilla base y unificando apariencia con el modo individual.
 - Implementación de **Quiniela** como nuevo juego de apuestas deportivas.
 
-### **Arquitectura y estructura de la plataforma**
+#### **Arquitectura y estructura de la plataforma**
 - Creación de una **plantilla HTML base para juegos**, aplicada ya a Tragaperras, Quiniela y Póker, y parcialmente extendida al resto.
 - Implementación de un **módulo de chat reutilizable**, utilizado por todos los juegos multijugador.
 - Separación de elementos comunes (estadísticas, chat, cabecera de sala, contenedor del juego…) en **plantillas parciales** para mayor modularidad y mantenibilidad.
@@ -296,19 +294,17 @@ Durante este sprint se han consolidado y ampliado funcionalidades clave del proy
 - Corrección de historias de usuario a raíz de la **RTF del grupo Scrabble**.
 - Corrección de planificación, retrospectivas y revisiones de los sprints 1, 2, 3 y 4 según la **RTF de Feudalia**.
 
-### **Pruebas y calidad**
+#### **Pruebas y calidad**
 - Pruebas unitarias realizadas para:
   - Póker multijugador  
   - Ruleta multijugador  
   - Blackjack multijugador  
 - Verificación de estilos unificados y correcto funcionamiento entre modos individual y multijugador.
 
-### **Despliegue y rendimiento**
+#### **Despliegue y rendimiento**
 - **Migración completa del hosting** desde PythonAnywhere a **Render**, incluidas dependencias, configuración del servidor y pruebas de rendimiento.
 
----
-
-## 2. Relación con el Product Backlog
+### 2. Relación con el Product Backlog
 
 En este sprint se han abordado historias de usuario relacionadas con:
 
@@ -320,11 +316,9 @@ En este sprint se han abordado historias de usuario relacionadas con:
 - Correcciones solicitadas en las RTF de Scrabble y Feudalia.
 - Migración del entorno de despliegue.
 
----
+### 3. Historias completadas / no completadas
 
-## 3. Historias completadas / no completadas
-
-### **Completadas**
+#### **Completadas**
 - Implementación del **Póker multijugador**.
 - Mejoras y correcciones de **Ruleta**.
 - Adaptación de **Carreras de Caballos multijugador**.
@@ -337,7 +331,7 @@ En este sprint se han abordado historias de usuario relacionadas con:
 - Pruebas unitarias de Póker, Ruleta y Blackjack multijugador.
 - Migración a Render.
 
-### **Pendientes o parciales**
+#### **Pendientes o parciales**
 
 - Actualizar Términos de Uso y Política de Privacidad  
 - Estadísticas bien aplicadas por jugador en Ruleta  
@@ -352,18 +346,14 @@ En este sprint se han abordado historias de usuario relacionadas con:
 - Limitador de depósito configurable  
 - Avisos de depósitos cercanos al límite  
 
----
-
-## 4. Dificultades y decisiones
+### 4. Dificultades y decisiones
 
 - Complejidad técnica al integrar Póker multijugador con salas, chat y sincronización.
 - Necesidad de refactorizar estructura visual y modular para mantener escalabilidad.
 - Problemas durante la migración a Render relacionados con dependencias y configuración del servidor.
 - Ajustes y correcciones derivados de revisiones técnicas formales.
 
----
-
-## 5. Expectativas y plan para el siguiente sprint
+### 5. Expectativas y plan para el siguiente sprint
 
 - Ajustes finales de **Carreras de Caballos multijugador** para su cierre definitivo.
 - Unificación completa del diseño global de la plataforma.
