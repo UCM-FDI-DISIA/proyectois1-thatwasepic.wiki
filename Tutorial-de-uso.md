@@ -1,5 +1,3 @@
-# Tutorial de Uso - LogBait
-
 ## Registro y Acceso
 
 ### Crear Cuenta
