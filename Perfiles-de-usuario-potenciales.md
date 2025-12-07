@@ -1,29 +1,33 @@
-# Historias de Usuario
-### Paco Gómez
+En el presente documento se exponen algunos de los perfiles de usuario potenciales que se han identificado para nuestro proyecto acorde a la naturaleza y características del mismo, y la principal historia de usuario asociada a ellos. A cada perfil de usuario se le ha asignado un nombre ficticio para identificarlo de forma sencilla dentro del equipo de desarrollo.
+
+A partir de los distintos perfiles de usuario expuestos, se construyen distintas historias de usuario, las cuales están organizadas en el [correspondiente proyecto](https://github.com/orgs/UCM-FDI-DISIA/projects/153) de GitHub.
+
+> [!IMPORTANT]
+> La información incluida con cada perfil de usuario **no constituye una historia de usuario** como tal. En su lugar, se usa como una "meta-historia de usuario", para posteriormente crear múltiples historias de usuario válidas en base a tal información.
+
+## Paco Gómez
+
 Paco Gómez, de 51 años, es soltero y trabaja como funcionario público con un sueldo modesto. Su vida es bastante monótona y sus relaciones sociales son escasas, más allá de su familia. Su gran afición es el baloncesto, deporte que practica como entrenador del equipo juvenil de su pueblo, donde juega su sobrino. En su tiempo libre suele ver deportes o jugar en apps de cartas y apuestas, pero siente que le falta interacción social.
 
-`Historia de Usuario`
+`Información para historias de Usuario`
 
-**Descripción:** _Como Paco quiero una aplicación interactiva con un chat en vivo que me permita conversar con personas con las mismas aficiones (como el blackjack o apuestas deportivas) para hacer amigos, resolver dudas rápidas y compartir experiencias sin salir de la casa de apuestas._
-
-**Estimación de tamaño:** Como es solamente un módulo de chat en línea, que además no es imprescindible para que funcione la aplicación, estimo un tamaño M.
-
-**Prioridad:** Tiene una prioridad media e incluso baja, pues un chat no es imprescindible en una casa de apuestas.
-
-**Condiciones de aceptación:** 
-* Creación y edición de intereses, así el usuario podría chatear con otros usuarios con las mismas aficiones
-* Descubrir salas por recomendación de otros usuarios.
-* Posible instrucción de bloqueo en chat si otro usuario es molesto.
-* Pasar links a través de chats para unirte a la misma sala que otro usuario.
+- **Descripción:** _Como usuario, quiero una aplicación interactiva con un chat en vivo que me permita conversar con personas con las mismas aficiones (como el Blackjack o apuestas deportivas) para hacer amigos, resolver dudas rápidas y compartir experiencias sin salir de la casa de apuestas._
+- **Estimación de tamaño:** Como es solamente un módulo de chat en línea, que además no es imprescindible para que funcione la aplicación, estimo un tamaño M.
+- **Prioridad:** Tiene una prioridad media e incluso baja, pues un chat no es imprescindible en una casa de apuestas.
+- **Condiciones de aceptación:** 
+   * Creación y edición de intereses, así el usuario podría chatear con otros usuarios con las mismas aficiones
+   * Descubrir salas por recomendación de otros usuarios.
+   * Posible instrucción de bloqueo en chat si otro usuario es molesto.
+   * Pasar links a través de chats para unirte a la misma sala que otro usuario.
 
 
-### Rocío Mendoza
+## Rocío Mendoza
 
 Rocío tiene 24 años, es graduada en Ingenería de Telecomunicaciones y fue la mejor de su promoción. Recientemente comenzó a trabajar como ingeniera júnior en una empresa de telecomunicaciones situada en una ciudad grande, motivo por el cual ha tenido que mudarse a un piso compartido para vivir más cerca de su lugar de trabajo. Rocío aún está aprendiendo a adaptarse a la rutina laboral, por lo que, en sus ratos libres, busca actividades que le permitan desconectar. Desde hace un par de años, es muy aficionada a la ruleta, un juego de casino que le resulta especialmente emocionante, ya que combina azar con cierta estrategia de toma de decisiones. Esto le motiva a acudir un mínimo de dos veces por semana, principalmente como forma de socializar con amigos y experimentar adrenalida. No obstante, debido a su pago del alquiler y al poco tiempo que lleva recibiendo sus nuevos ingresos, así como el carácter metódico que ha heredado de su época de estudiante, Rocío es consciente de que debe ser cuidadosa con sus gastos y le gusta tener siempre control sobre ellos.
 
-``Historia de usuario``
+`Información para historias de usuario`
 
--   **Descripción.** *"Como Rocío, quiero tener acceso al saldo en todo momento y poder establecer un máximo semanal de gasto, para llevar un control sobre mis apuestas."*
+-   **Descripción.** *"Como usuario, quiero tener acceso al saldo en todo momento y poder establecer un máximo semanal de gasto, para llevar un control sobre mis apuestas."*
 -   **Estimación de tamaño.** El perfil joven, aficionado a las apuestas de forma no asidua pero constante, y con preocupaciones laborales y financieras que motiven una gestión responsable de los gastos es bastante común. Además, el juego mencionado (la ruleta) es muy popular, y las funcionalidades solicitadas (acceso permanente al saldo y límites de depósito) son fundamentales debido a las políticas de juego responsable y regulaciones legales existentes. Por ello, considero que esta historia de usuario tiene tamaño XL.
 -   **Prioridad.** La prioridad de esta historia de usuario es *alta*, pues la funcionalidad que describe es fundamental para la puesta en marcha del servicio desde un punto de vista legal (véase el punto anterior).
 -   **Condiciones de aceptación.**
@@ -33,12 +37,13 @@ Rocío tiene 24 años, es graduada en Ingenería de Telecomunicaciones y fue la 
         -   Esa cantidad depositada será acumulativa: no se permitirá depositar más de lo indicado sin importar si se ha intentado realizar en un solo movimiento monetario o en varios.
         -   Se puede contemplar la posibilidad de mostrar una notificación cuando la cantidad depositada sea cercana (pero no haya excedido) el límite.
 
-### Tasio Roza Domínguez:
+## Tasio Roza Domínguez:
 
 Tasio Roza Domínguez es un joven de 19 años estudiante de Business Analytics en ICADE. Tiene padres adinerados y de estatus respetable y reconocible. De niño, iba a ver distintos eventos con su abuelo desde festivales locales de su ciudad hasta eventos más destacables. Gracias a este entorno de crecimiento casi nunca se le negó ningún capricho suyo. Su abuelo tuvo una clara influencia en él pues tomó casi todos los valores que le había enseñado entre los que destacan la prudencia y el interés de tener razón. Siente gran satisfacción en la victoria y es apasionado del azar. Su lema favorito es : “La suerte también es habilidad del jugador”. Es un gran consumidor de póker online y de carreras de caballos. Su afán por el poker lo descubrió con un grupo de amigos que empezó todo siendo una broma que prometía ser breve pero resultó de lo más contrario. El segundo, en cambio, lo hace en honor a su abuelo que falleció hace medio año.
 
-`Historia de usuario`
--	**Descripción.** *“Como Tasio quiero participar activamente en ligas internas de póker online para poder mejorar mi nivel y llegar a jugar contra mis ídolos. ”*
+`Información para historias de usuario`
+
+-	**Descripción.** *“Como usuario, quiero participar activamente en ligas internas de póker online para poder mejorar mi nivel y llegar a jugar contra mis ídolos. ”*
 -	**Estimación de tamaño.** Depende bastante de la cantidad de personas interesadas en la participación de personas en torneos. Si hay mucha demanda se podría incluir la creación de torneos “locales” por los mismos usuarios en vez de los dueños del casino. Se estima una camiseta de tamaño L o hasta algo más.
 -	**Prioridad.** Tiene una prioridad *alta respecto determinados aspectos* como creación de usuarios , visualización de estadísticas pero media respecto a los torneos pues no siempre están incluidos en funcionalidad básica de casinos o casas de apuestas.
 -	**Condiciones de aceptación.**
@@ -48,13 +53,13 @@ Tasio Roza Domínguez es un joven de 19 años estudiante de Business Analytics e
     4.  Visualizar los torneos en los que participan determinados usuarios(ídolos).
 
 
-### Manuel Antonio Pérez
+## Manuel Antonio Pérez
 
 Graduado en Psicología. Desde pequeño le han apasionado los deportes, sobre todo el fútbol, el cual practicaba casi a diario, y,  además, siempre ha encontrado una gran fuente de entretenimiento en ver a la gente competir. Actualmente, está divorciado debido principalmente a su problema con el alcohol. Por ello, a sus 35 años volvió a casa de sus padres. Manuel perdió su trabajo en el ámbito de Recursos Humanos de una empresa por ir en repetidas ocasiones ebrio a la oficina. Mientras su madre manda currículums para intentar que alguien le contrate, él lo único que hace es ir al bar a ver el fútbol y cuidar de sus dos gatos. En resumen, es una persona sedentaria que ha generado problemas de sobrepeso con el tiempo y pasa horas sentado en el sofá con el portátil, el cual tiene abierto siempre el calendario de la Liga para ver a qué hora es el siguiente partido, y, por si fuera poco, un canal de Telegram en el que se comentan cuáles son las mejores cuotas para apostar en los partidos del día.
 
-`Historia de usuario`
+`Información para historias de usuario`
 
-* **Descripción:** “Como Manuel quiero estar completamente informado de cualquier novedad sobre eventos deportivos para poder hacer apuestas en base a eso.”
+* **Descripción:** “Como usuario, quiero estar completamente informado de cualquier novedad sobre eventos deportivos para poder hacer apuestas en base a eso.”
 
 *  **Estimación de tamaño:** 
 Para poder llevar esto a cabo es necesario ir actualizando en tiempo real todos los eventos deportivos que se van a jugar y aplicarle una cuota fija previa al inicio del partido, y además, estar adecuada a la dificultad de que eso se produzca. Debido a que sería necesario que los partidos en los que se puede apostar se vayan cambiando constantemente y enviar una notificación a aquellos usuarios que lo deseen, considero un tamaño XL.
@@ -68,13 +73,13 @@ Tiene una prioridad media-alta, pues las notificaciones a los usuarios no es nad
    * Diseñar una casilla al crear una cuenta en la que informas si quieres recibir notificaciones de las nuevas apuestas a realizar. 
    * Saber en todo momento cual es el dinero que tienes dentro del saldo en el momento, sabiendo que el que esté siendo apostado, no es tuyo hasta que no se cumpla la apuesta. Es decir, restar el dinero del saldo en cuanto se confirme y devolverlo multiplicado por la cuota en cuanto el partido finalice, en caso de cumplirse, evidentemente.
 
-### Duponcio García
+## Duponcio García
 
 Es un hombre de 72 años cuya vida gira en torno a su familia y sus pasatiempos. Aunque sus amigos se han mudado a residencias y la soledad ha tocado su puerta, disfruta de las frecuentes visitas de sus nietos, con quienes comparte historias de su juventud, especialmente su amor por el blackjack, que practicaba con sus amigos en los casinos locales. A pesar de la distancia, se siente cercano a su familia, especialmente después de aprender a usar la tablet que su hija le regaló por Navidad. Al principio, la tecnología le resultó ajena, pero pronto descubrió cómo jugar al blackjack en línea, lo que le permitió mantener viva su pasión y comunicarse más fácilmente con sus seres queridos.
 
-`Historia de usuario`
+`Información para historias de usuario`
 
-* **Descripción:** "Como Duponcio, quiero una interfaz gráfica muy intuitiva con la que jugar cómodamente y que sea clara."
+* **Descripción:** "Como usuario, quiero una interfaz gráfica muy intuitiva con la que jugar cómodamente y que sea clara."
 
 * **Estimación de tamaño:** Dado que la interfaz constituye el componente fundamental de toda la aplicación, y no únicamente del juego preferido por Duponcio, considero imprescindible otorgarle una atención prioritaria. Una interfaz gráfica bien diseñada, que garantice una experiencia de usuario fluida, accesible e intuitiva, es esencial para asegurar el éxito de esta plataforma de apuestas. En este sentido, veo apropiado optar por un tamaño  L.
 
