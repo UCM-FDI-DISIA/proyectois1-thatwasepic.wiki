@@ -5,7 +5,7 @@ Para llevar a cabo nuestro proyecto, hemos decidido trabajar con Scrum. Elegimos
 ## Organización del equipo y roles
 Desde el principio acordamos repartirnos los roles de Scrum, ya que cada uno cumple una función clara y necesaria en el desarrollo del proyecto.
 
-En primer lugar, decidimos que Román Hudyak sería nuestro Scrum Master, porque es la persona que mejor se encarga de coordinar al equipo y facilitar la comunicación. Su papel es ayudarnos a seguir la metodología correctamente, resolver dudas sobre el proceso y asegurarse de que no haya impedimentos que frenen nuestro trabajo.
+En primer lugar, decidimos que Roman Hudyak sería nuestro Scrum Master, porque es la persona que mejor se encarga de coordinar al equipo y facilitar la comunicación. Su papel es ayudarnos a seguir la metodología correctamente, resolver dudas sobre el proceso y asegurarse de que no haya impedimentos que frenen nuestro trabajo.
 
 Por otro lado, elegimos a Jesús Muñoz como Product Owner. Tomamos esta decisión porque es quien mejor entiende las necesidades del proyecto y puede representar la visión del “cliente” o del usuario final. Es la persona responsable de decidir qué tareas son más importantes y de mantener el Product Backlog actualizado y priorizado.
 
