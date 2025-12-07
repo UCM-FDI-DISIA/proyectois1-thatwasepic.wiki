@@ -6,7 +6,7 @@
 - [Tutorial de uso](Tutorial-de-uso)
 - [FAQ](FAQ)
 
-### 🚀 Desarrollo Ágil(SCRUM)
+### 🚀 Desarrollo Ágil (SCRUM)
 - [Estructura y funcionamiento del equipo Scrum](Estructura-y-funcionamiento-del-equipo-Scrum)
 - [Historias de Usuario](Historias-de-Usuario)
 - [Planificación de Sprints (Corregido)](Planificación-de-Sprints-(Corregido))
