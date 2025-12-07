@@ -1,3 +1,5 @@
+Este documento resume las características principales que hay implementadas en LogBait hasta la fecha actual.
+
 ## **1. Criterios Generales**
 
 ### 1.1 Funcionalidad
@@ -86,9 +88,9 @@
 - **[Revisión de Sprints](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Revisi%C3%B3n-de-Sprints)**
 ---
 ## 8. Legal y Cumplimiento
-- **[Política de privacidad](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Cookies,-pol%C3%ADtica-de-privacidad%C2%A0y%C2%A0copyright#-pol%C3%ADtica-de-privacidad--logbait)** 
-- **[Cookies](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Cookies,-pol%C3%ADtica-de-privacidad%C2%A0y%C2%A0copyright#-pol%C3%ADtica-de-cookies)**
-- **[Copyright](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Cookies,-pol%C3%ADtica-de-privacidad%C2%A0y%C2%A0copyright#%EF%B8%8F-aviso-legal-y-copyright)**
+- **[Términos y Condiciones de Uso](Términos-y-Condiciones-de-Uso)**
+- **[Política de Privacidad y de Cookies](Política-de-Privacidad-y-de-Cookies)**
+- **[Bibliografía](Bibliografia)**
 - **Verificación de edad**
 - **Juego responsable**
 ---
