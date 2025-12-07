@@ -1,4 +1,3 @@
-# Estructura y funcionamiento del equipo Scrum
 ## Introduccción
 Para llevar a cabo nuestro proyecto, hemos decidido trabajar con Scrum. Elegimos Scrum porque nos permite organizarnos mejor, dividir el trabajo en pequeñas partes manejables y revisar de forma continua si vamos por el camino correcto. Además, nos facilita adaptarnos a cambios sin tener que rehacer todo lo que ya está hecho.
 
