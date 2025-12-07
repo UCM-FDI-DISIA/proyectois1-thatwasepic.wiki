@@ -97,7 +97,7 @@ Es un hombre de 72 años cuya vida gira en torno a su familia y sus pasatiempos.
 
 Alisha Lehmann, de 29 años, jugadora de póker profesional, se gana la vida viajando y compitiendo en los torneos más importantes del mundo. Está soltera, disfruta de la fiesta y tiene muchos pretendientes, pero su verdadera pasión es el póker. Para ella, el juego no es solo un entretenimiento, sino una profesión y un estilo de vida. Busca siempre partidas con reglas competitivas, sin limitaciones artificiales, que le permitan enfrentarse a jugadores de su nivel y mantener la emoción de los torneos internacionales. 
 
-`Historia de usuario`                                                                
+`Información para historias de Usuario`                                                               
 
 * **Descripción:** “Como Alisha, quiero un modo de juego de póker sin limitaciones de apuestas, en el que las ciegas aumenten progresivamente y las posiciones de juego roten en torno al dealer en cada ronda, para experimentar una partida realista, competitiva y similar a la de los torneos profesionales.”                                  
 
@@ -112,11 +112,11 @@ Alisha Lehmann, de 29 años, jugadora de póker profesional, se gana la vida via
   * El cambio de posiciones debe visualizarse claramente en la interfaz para que todos los jugadores sepan su rol en cada ronda   (dealer, ciega pequeña, ciega grande, etc.).                                               
   * Las reglas deben replicar las condiciones estándar de los torneos profesionales, garantizando competitividad y realismo.
 
-### ISABEL PINO GUTIÉRREZ 
+### Isabel Pino Gutiérrez
 
 Isabel tiene 45 años y es profesora de pilates en el polideportivo municipal de su barrio. Está felizmente casada y tiene 3 hijos adolescentes. La familia está muy unida y comparte rutinas como ir a misa todos los domingos. Antes de que comenzara a formar una familia, Isabel de joven fumaba mucho. Lo dejó como hábito diario, pero sigue tomándose algún piti de manera ocasional cuando sale con sus compañeras de pilates. Además, es una gran apasionada de las películas de Tarantino y el cine de culto.
 
-`Historia de usuario`
+`Información para historias de Usuario`
 
 * **Descripción:** “Como Isabel quiero recibir ofertas de uso ocasional(una promoción de viernes en la ruleta o la hora de oro en el blackjack el primer día del mes), que no exijan haber acumulado muchos puntos para poder disfrutar de la experiencia del casino sin necesidad de emplear muchas horas en ello.”
 
