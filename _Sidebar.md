@@ -9,7 +9,7 @@
 
 ### 🚀 Desarrollo Ágil (SCRUM)
 - [Estructura y funcionamiento del equipo Scrum](Estructura-y-funcionamiento-del-equipo-Scrum)
-- [Historias de Usuario](Historias-de-Usuario)
+- [Perfiles de usuario potenciales](Perfiles-de-usuario-potenciales)
 - [Planificación de Sprints (Corregido)](Planificación-de-Sprints-(Corregido))
 - [Revisión de Sprints (Corregido)](Revisión-de-Sprints-(Corregido))
 - [Retrospectiva de Sprints (Corregido)](Retrospectiva-de-Sprints-(Corregido))
