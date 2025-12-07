@@ -1,3 +1,9 @@
+En este documento se exponen las propuestas iniciales de proyecto que fueron planteadas por nuestro grupo para el desarrollo de un proyecto de software académico, de las cuales la propuesta ganadora fue la **Propuesta 1: Casa de Apuestas**, dando lugar a LogBait.
+
+Se conservan todas las propuestas previas a tal decisión, las cuales son descritas abajo, por motivos históricos.
+
+---
+
 # Propuestas de proyecto
 
 ### PROPUESTA 1: CASA DE APUESTAS
