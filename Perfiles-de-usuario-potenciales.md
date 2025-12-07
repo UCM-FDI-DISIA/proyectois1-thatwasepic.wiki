@@ -1,6 +1,6 @@
 En el presente documento se exponen algunos de los perfiles de usuario potenciales que se han identificado para nuestro proyecto acorde a la naturaleza y características del mismo, y la principal historia de usuario asociada a ellos. A cada perfil de usuario se le ha asignado un nombre ficticio para identificarlo de forma sencilla dentro del equipo de desarrollo.
 
-A partir de los distintos perfiles de usuario expuestos, se construyen distintas historias de usuario, las cuales están organizadas en el [correspondiente proyecto](https://github.com/orgs/UCM-FDI-DISIA/projects/153) de GitHub.
+A partir de los distintos perfiles de usuario expuestos, se construyen distintas historias de usuario, las cuales están organizadas como *[issues](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/issues?q=label%3A%22Historia%20de%20usuario%22%20-label%3ADuplicado%20-label%3AInv%C3%A1lido)* de GitHub.
 
 > [!IMPORTANT]
 > La información incluida con cada perfil de usuario **no constituye una historia de usuario** como tal. En su lugar, se usa como una "meta-historia de usuario", para posteriormente crear múltiples historias de usuario válidas en base a tal información.
