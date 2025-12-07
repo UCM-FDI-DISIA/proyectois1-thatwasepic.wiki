@@ -2,7 +2,7 @@
 - [Home](Home)
 
 ### 📚 Documentación
-- [Guías](Guías)
+- [Ejecución del servidor local](Ejecución-del-servidor-local)
 - [Tutorial de uso](Tutorial-de-uso)
 - [FAQ](FAQ)
 
