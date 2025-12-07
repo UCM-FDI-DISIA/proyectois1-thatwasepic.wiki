@@ -21,8 +21,8 @@
 
 ### ⚖️ Legal
 - [Términos y Condiciones de Uso](Términos-y-Condiciones-de-Uso)
-- [Política de Privacidad y de Cookies](Cookies-política-de-privacidad-y-copy)
-- [Bibliografía](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Bibliografia)
+- [Política de Privacidad y de Cookies](Política-de-Privacidad-y-de-Cookies)
+- [Bibliografía](Bibliografia)
 
 ### 📋 Revisiones Técnicas Formales
 - [RTF's](RTF's)
