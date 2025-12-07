@@ -52,7 +52,8 @@ $$
 
 ## Riesgos priorizados
 
-> ⚠ Solo se detallan los riesgos más críticos y graves según la regla de Pareto. Los demás se monitorizan periódicamente y se documentan en la Wiki.
+> [!Warning]
+> Solo se detallan los riesgos más críticos y graves según la regla de Pareto. Los demás se monitorizan periódicamente y se documentan en la Wiki.
 
 | Prioridad | Gravedad | Tipo | Riesgo | Descripción | Probabilidad |
 |--|--:|:---:|:---|:---|--:|
