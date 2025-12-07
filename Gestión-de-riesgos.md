@@ -1,5 +1,3 @@
-# Gestión de riesgos
-
 En este apartado se tratan los distintos riesgos que pueden surgir durante el desarrollo del proyecto, abordando estrategias de prevención, mitigación y contingencia, así como mecanismos de supervisión y revisión periódica de los mismos.
 
 Se priorizan los riesgos más críticos y probables siguiendo la **regla de Pareto**, de manera que los esfuerzos se centran en los riesgos que realmente pueden comprometer el proyecto. Los riesgos de menor prioridad se monitorizan de forma continua.
