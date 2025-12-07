@@ -16,7 +16,7 @@
 - [Producto mínimo viable (MVP)](Producto-mínimo-viable-(MVP))
 
 ### 📋 Gestión de Proyectos
-- [Propuestas de proyecto](Propuestas-de-proyecto)
+- [Propuestas iniciales de proyecto](Propuestas-iniciales-de-proyecto)
 - [Gestión de riesgos](Gestión-de-riesgos)
 - [Funcionalidad implementada](Funcionalidad-implementada)
 
