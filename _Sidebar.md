@@ -1,5 +1,5 @@
 ### 🏠 Inicio
-- [Inicio](Inicio)
+- [Inicio](Home)
 
 ### 📚 Documentación
 - [Ejecución del servidor local](Ejecución-del-servidor-local)
