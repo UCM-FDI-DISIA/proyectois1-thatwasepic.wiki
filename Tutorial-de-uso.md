@@ -3,35 +3,36 @@
 ## Registro y Acceso
 
 ### Crear Cuenta
-1. Haz clic en "Registrarte" en la página principal
+1. Haz clic en "Registrarse" en la página principal.
 2. Completa el formulario con:
    - Nombre de usuario
    - Correo electrónico
    - Contraseña
-3. Léete la política de privacidad y términos de uso.
-4. Haz clic en "Crear Cuenta"
+3. Lee la Política de Privacidad y los Términos y Condiciones de Uso.
+4. Haz clic en "Registrarse".
 
 ### Iniciar Sesión
-- Ingresa tu email y contraseña en la página de acceso
+- Accede a la página de inicio de sesión.
+   - Si te acabas de registrar, se te redirigirá a esta página automáticamente.
+   - Si ya estabas registrado antes, puedes acceder a la misma haciendo clic en "Iniciar sesión" en la página principal.
+- Ingresa tu correo electrónico y contraseña en la página de acceso.
 - Tu sesión se mantendrá activa mientras no la cierres.
 
 ## Navegación Principal
 
 ### Dashboard
-Al acceder a tu cuenta verás el panel de control(dashboard) que incluye:
+Al acceder a tu cuenta verás el panel de control (*Dashboard*) que incluye:
 - Saldo virtual inicial
-- Acceso rápido a todos los juegos
-- Menú de navegación principal
-- Estado actual de tu cuenta
-- Salas para jugar con otras personas.
+- Acceso rápido a todos los juegos de un solo jugador.
+- Visualización y posibilidad de unirse a las salas multijugador que permanecen abiertas en ese momento.
+- Enlaces a la página de estadísticas y de configuración del perfil para tu usuario.
 
 ## Cómo Jugar
 
 ### Acceso a Juegos
-Desde el dashboard puedes:
+Desde el *Dashboard* puedes:
 - Seleccionar juegos individuales
-- Unirte a partidas multijugador
-- Ver juegos disponibles
+- Unirte a salas multijugador
 
 ### Proceso de Juego
 1. Navega a la sección "Juegos" desde el dashboard
@@ -47,6 +48,7 @@ En "Perfil" puedes:
 - Modificar nombre de usuario
 - Actualizar email
 - Cambiar contraseña
+- Agregar saldo
 
 ### Estadísticas
 En la sección "Estadísticas" encontrarás:
@@ -59,10 +61,9 @@ En la sección "Estadísticas" encontrarás:
 ## Características Sociales
 
 ### Juego Multijugador
-- Crea salas de juego privadas
+- Crea salas de juego públicas
 - Únete a partidas públicas
-- Sistema de puntuaciones competitivas
-- Interacción con otros jugadores(chat)
+- Interacción con otros jugadores (chat)
 
 ## Recomendaciones
 
@@ -74,6 +75,6 @@ En la sección "Estadísticas" encontrarás:
 ## Soporte
 
 Para asistencia:
-- Consulta la sección de [Preguntas Frecuentes](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/FAQ)
-- Revisa los [Términos y Condiciones](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/wiki/Cookies-pol%C3%ADtica-de-privacidad-y-copy)
-- Contacta al soporte técnico si necesitas ayuda
+- Consulta la sección de [Preguntas Frecuentes](FAQ)
+- Revisa los [Términos y Condiciones de Uso](Términos-y-Condiciones-de-Uso)
+- Contacta al equipo de desarrollo para soporte técnico si necesitas ayuda
