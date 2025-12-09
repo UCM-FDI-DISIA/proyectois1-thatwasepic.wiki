@@ -1,6 +1,7 @@
 # MVP (Producto mínimo viable)
 
 Los puntos que conforman el alcance funcional mínimo de nuestro proyecto son:
+
 ## 1. Autenticación básica
 - Registro de usuario con datos mínimos (nombre, correo, contraseña).
 - Inicio/cierre de sesión.

@@ -1,3 +1,5 @@
+# Ejecución del servidor local
+
 El uso del código fuente de LogBait tiene como base la creación de un servidor local Flask dentro de un entorno virtual de Python. Este proceso se realiza fundamentalmente mediante el uso de la terminal. En este documento se explican los pasos necesarios para ejecutar una instancia local de LogBait correctamente. 
 
 ## 1. Prerrequisitos

@@ -1,9 +1,13 @@
-En el presente documento se exponen algunos de los perfiles de usuario potenciales que se han identificado para nuestro proyecto acorde a la naturaleza y características del mismo, y la principal historia de usuario asociada a ellos. A cada perfil de usuario se le ha asignado un nombre ficticio para identificarlo de forma sencilla dentro del equipo de desarrollo.
+# Perfiles de usuarios potenciales
+
+En este apartado se exponen algunos de los perfiles de usuario potenciales que se han identificado para nuestro proyecto acorde a la naturaleza y características del mismo, y la principal historia de usuario asociada a ellos. A cada perfil de usuario se le ha asignado un nombre ficticio para identificarlo de forma sencilla dentro del equipo de desarrollo.
 
 A partir de los distintos perfiles de usuario expuestos, se construyen distintas historias de usuario, las cuales están organizadas como *[issues](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic/issues?q=label%3A%22Historia%20de%20usuario%22%20-label%3ADuplicado%20-label%3AInv%C3%A1lido)* de GitHub.
 
 > [!IMPORTANT]
 > La información incluida con cada perfil de usuario **no constituye una historia de usuario** como tal. En su lugar, se usa como una "meta-historia de usuario", para posteriormente crear múltiples historias de usuario válidas en base a tal información.
+
+---
 
 ## Paco Gómez
 
@@ -20,6 +24,7 @@ Paco Gómez, de 51 años, es soltero y trabaja como funcionario público con un 
    * Posible instrucción de bloqueo en chat si otro usuario es molesto.
    * Pasar links a través de chats para unirte a la misma sala que otro usuario.
 
+---
 
 ## Rocío Mendoza
 
@@ -37,7 +42,9 @@ Rocío tiene 24 años, es graduada en Ingenería de Telecomunicaciones y fue la 
         -   Esa cantidad depositada será acumulativa: no se permitirá depositar más de lo indicado sin importar si se ha intentado realizar en un solo movimiento monetario o en varios.
         -   Se puede contemplar la posibilidad de mostrar una notificación cuando la cantidad depositada sea cercana (pero no haya excedido) el límite.
 
-## Tasio Roza Domínguez:
+---
+
+## Tasio Roza Domínguez
 
 Tasio Roza Domínguez es un joven de 19 años estudiante de Business Analytics en ICADE. Tiene padres adinerados y de estatus respetable y reconocible. De niño, iba a ver distintos eventos con su abuelo desde festivales locales de su ciudad hasta eventos más destacables. Gracias a este entorno de crecimiento casi nunca se le negó ningún capricho suyo. Su abuelo tuvo una clara influencia en él pues tomó casi todos los valores que le había enseñado entre los que destacan la prudencia y el interés de tener razón. Siente gran satisfacción en la victoria y es apasionado del azar. Su lema favorito es : “La suerte también es habilidad del jugador”. Es un gran consumidor de póker online y de carreras de caballos. Su afán por el poker lo descubrió con un grupo de amigos que empezó todo siendo una broma que prometía ser breve pero resultó de lo más contrario. El segundo, en cambio, lo hace en honor a su abuelo que falleció hace medio año.
 
@@ -52,6 +59,7 @@ Tasio Roza Domínguez es un joven de 19 años estudiante de Business Analytics e
     3.  Poder conectarse a los distintos torneos que se realizan.
     4.  Visualizar los torneos en los que participan determinados usuarios(ídolos).
 
+---
 
 ## Manuel Antonio Pérez
 
@@ -73,6 +81,8 @@ Tiene una prioridad media-alta, pues las notificaciones a los usuarios no es nad
    * Diseñar una casilla al crear una cuenta en la que informas si quieres recibir notificaciones de las nuevas apuestas a realizar. 
    * Saber en todo momento cual es el dinero que tienes dentro del saldo en el momento, sabiendo que el que esté siendo apostado, no es tuyo hasta que no se cumpla la apuesta. Es decir, restar el dinero del saldo en cuanto se confirme y devolverlo multiplicado por la cuota en cuanto el partido finalice, en caso de cumplirse, evidentemente.
 
+---
+
 ## Duponcio García
 
 Es un hombre de 72 años cuya vida gira en torno a su familia y sus pasatiempos. Aunque sus amigos se han mudado a residencias y la soledad ha tocado su puerta, disfruta de las frecuentes visitas de sus nietos, con quienes comparte historias de su juventud, especialmente su amor por el blackjack, que practicaba con sus amigos en los casinos locales. A pesar de la distancia, se siente cercano a su familia, especialmente después de aprender a usar la tablet que su hija le regaló por Navidad. Al principio, la tecnología le resultó ajena, pero pronto descubrió cómo jugar al blackjack en línea, lo que le permitió mantener viva su pasión y comunicarse más fácilmente con sus seres queridos.
@@ -93,6 +103,8 @@ Es un hombre de 72 años cuya vida gira en torno a su familia y sus pasatiempos.
   * Dentro del blackjack, una mesa con un número limitado de personas y un dealer que vaya repartiendo las cartas.
   * Que tenga las opciones básicas del blackjack, es decir poder doblar, dividir, pedir carta o plantarse.
 
+---
+
 ### Alisha Lehmann
 
 Alisha Lehmann, de 29 años, jugadora de póker profesional, se gana la vida viajando y compitiendo en los torneos más importantes del mundo. Está soltera, disfruta de la fiesta y tiene muchos pretendientes, pero su verdadera pasión es el póker. Para ella, el juego no es solo un entretenimiento, sino una profesión y un estilo de vida. Busca siempre partidas con reglas competitivas, sin limitaciones artificiales, que le permitan enfrentarse a jugadores de su nivel y mantener la emoción de los torneos internacionales. 
@@ -111,6 +123,8 @@ Alisha Lehmann, de 29 años, jugadora de póker profesional, se gana la vida via
   * Las posiciones de los jugadores deben rotar en cada ronda, moviéndose en relación al dealer de manera automática.                     
   * El cambio de posiciones debe visualizarse claramente en la interfaz para que todos los jugadores sepan su rol en cada ronda   (dealer, ciega pequeña, ciega grande, etc.).                                               
   * Las reglas deben replicar las condiciones estándar de los torneos profesionales, garantizando competitividad y realismo.
+
+---
 
 ### Isabel Pino Gutiérrez
 

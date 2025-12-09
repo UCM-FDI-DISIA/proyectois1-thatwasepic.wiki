@@ -1,23 +1,25 @@
-### Asistentes de IA
+# Bibliografía
+
+## Asistentes de IA
 - [ChatGPT](https://chat.openai.com/)
 - [DeepSeek](https://chat.deepseek.com/)
 
-### Comunidades
+## Comunidades
 - [Stack Overflow](https://stackoverflow.com/)
 - [Reddit r/Python](https://www.reddit.com/r/Python/)
 
-### Documentación
+## Documentación
 - [Python Official Docs](https://docs.python.org/3/)
 - [Python.org](https://www.python.org/)
 - [Wikipedia Python](https://en.wikipedia.org/wiki/Python_(programming_language))
 
-### Tutoriales
+## Tutoriales
 - [YouTube Python Tutorials](https://www.youtube.com/results?search_query=python+tutorial)
 - [YouTube GitHub Tutorials](https://www.youtube.com/results?search_query=github+tutorial)
 
-### Hosting
+## Hosting
 - [PythonAnywhere](https://www.pythonanywhere.com/)
 - [Render.com](https://render.com/)
 
-### Fuentes fiables
+## Fuentes fiables
 - Gonzalo

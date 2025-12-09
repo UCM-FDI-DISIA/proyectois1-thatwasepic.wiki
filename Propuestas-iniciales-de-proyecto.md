@@ -1,12 +1,12 @@
-En este documento se exponen las propuestas iniciales de proyecto que fueron planteadas por nuestro grupo para el desarrollo de un proyecto de software académico, de las cuales la propuesta ganadora fue la **Propuesta 1: Casa de Apuestas**, dando lugar a LogBait.
+# Propuestas iniciales de proyecto
+
+En este apartado se exponen las propuestas iniciales de proyecto que fueron planteadas por nuestro grupo para el desarrollo de un proyecto de software académico, de las cuales la propuesta ganadora fue la **Propuesta 1: Casa de Apuestas**, dando lugar a LogBait.
 
 Se conservan todas las propuestas previas a tal decisión, las cuales son descritas abajo, por motivos históricos.
 
 ---
 
-# Propuestas de proyecto
-
-### PROPUESTA 1: CASA DE APUESTAS
+## Propuesta 1: Casa de apuestas
 
 La base de esta propuesta sería realizar distintos juegos comunes dentro del ámbito de las apuestas, como podría ser el Póker o el Blackjack. Además, podríamos desarrollar una parte para realizar apuestas deportivas. 
 
@@ -29,7 +29,9 @@ Aspectos a desarrollar:
   * Necesidad de apostar para que se muevan.  
   * Animación al haber premio.
 
-### PROPUESTA 2: CINE
+---
+
+## Propuesta 2: Cine
 
 Esta propuesta consiste en una cartelera de cine online, en la cual se mostrarán las películas disponibles en el establecimiento físico a medida que se añadan o se reemplacen las mismas.
 
@@ -54,7 +56,9 @@ Aspectos a desarrollar:
   * Atención al cliente.  
   * Opiniones de otros usuarios.
 
-### PROPUESTA 3: APLICACIÓN COMIDA A DOMICILIO
+---
+
+## Propuesta 3: Aplicación de comida a domicilio
 
 Como grupo queremos desarrollar una interfaz software para una aplicación móvil que gestione el reparto de comida a domicilio. En la aplicación podrá gestionarse un pedido en la que se podrán añadir menús, bebidas, complementos… Además se premiará crearse una cuenta (será la primera funcionalidad de la aplicación) ya que con los pedidos realizados se irán ganando puntos que más adelante se podrá canjear por ofertas.
 

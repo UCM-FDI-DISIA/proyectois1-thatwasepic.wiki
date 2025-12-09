@@ -1,4 +1,6 @@
-Este documento resume las características principales que hay implementadas en LogBait hasta la fecha actual.
+# Funcionalidad implementada
+
+Este apartado resume las características principales que hay implementadas en LogBait hasta la fecha actual.
 
 ## **1. Criterios Generales**
 

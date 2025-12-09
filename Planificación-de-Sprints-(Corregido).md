@@ -1,17 +1,19 @@
-# Sprint Planning I
+# Planificación de Sprints
+
+En este apartado se detalla la planificación que se ha realizado para cada uno de los Sprints.
+
+---
+
+## Sprint Planning I
 
 **Duración:** 2 semanas  
 **Capacidad total del equipo:** **80 horas**
 
----
-
-## 1. Sprint Goal
+### 1. Sprint Goal
 
 Establecer la estructura funcional inicial de LogBait, incluyendo la interfaz principal, el sistema de inicio de sesión, la definición del MVP y la base documental necesaria, para preparar el proyecto para la implementación de juegos y funcionalidades en sprints posteriores.
 
----
-
-## 2. Relación con la Estrategia y el Product Backlog
+### 2. Relación con la Estrategia y el Product Backlog
 
 Este sprint se centra en las historias de usuario de **prioridad muy alta** asignadas a **Sprint I**, necesarias para que la plataforma sea mínimamente utilizable por un usuario registrado.
 
@@ -31,9 +33,7 @@ Además, se incluyen tareas técnicas y documentales que soportan la base del pr
 - Gestión de riesgos  
 - Evaluación de tecnologías (Flask, Node.js)
 
----
-
-## 3. Estimaciones del Sprint (80 h disponibles)
+### 3. Estimaciones del Sprint (80 h disponibles)
 
 | Tarea | Relación con HU | Estimación |
 |-------|-----------------|------------|
@@ -54,9 +54,7 @@ Además, se incluyen tareas técnicas y documentales que soportan la base del pr
 
 **Total estimado: 80 horas**
 
----
-
-### 3.1 Tecnologías evaluadas (Flask y Node.js)
+#### 3.1 Tecnologías evaluadas (Flask y Node.js)
 
 **Flask**  
 Micro-framework ligero de Python ideal para aplicaciones web rápidas. Fácil de configurar, flexible y compatible con proveedores como *PythonAnywhere*. Es la base del backend durante las primeras versiones.
@@ -64,18 +62,14 @@ Micro-framework ligero de Python ideal para aplicaciones web rápidas. Fácil de
 **Node.js**  
 Entorno JavaScript orientado a alto rendimiento y conexiones concurrentes. Permite usar el mismo lenguaje en frontend y backend. Se considera para futuras versiones y despliegues en *Render*, donde la escalabilidad es más favorable.
 
----
-
-## 4. Capacidad del equipo
+### 4. Capacidad del equipo
 
 - **Capacidad total:** 80 horas  
 - Margen incluido para incidencias y ajustes.
 
----
+### 5. Plan Tentativo de Trabajo (2 semanas)
 
-## 5. Plan Tentativo de Trabajo (2 semanas)
-
-### Semana 1
+#### Semana 1
 
 **Día 1–2**
 - Menú de inicio (HU-8)  
@@ -91,9 +85,7 @@ Entorno JavaScript orientado a alto rendimiento y conexiones concurrentes. Permi
 - Gestión de riesgos  
 - Reunión interna
 
----
-
-### Semana 2
+#### Semana 2
 
 **Día 6–7**
 - Finalizar ingreso/retiro (HU-9)  
@@ -110,9 +102,7 @@ Entorno JavaScript orientado a alto rendimiento y conexiones concurrentes. Permi
 - Validación del Sprint Goal  
 - Preparación del Sprint II
 
----
-
-## 6. Riesgos e Impedimentos Previsibles
+### 6. Riesgos e Impedimentos Previsibles
 
 | Riesgo | Impacto | Prob. | Mitigación |
 |-------|---------|--------|------------|
@@ -121,9 +111,7 @@ Entorno JavaScript orientado a alto rendimiento y conexiones concurrentes. Permi
 | Falta de experiencia común | Medio | Media | Revisiones de código y pautas claras |
 | Cambios en requisitos iniciales del saldo | Bajo | Baja | Validar reglas con PO |
 
----
-
-## 7. Definition of Done (DoD)
+### 7. Definition of Done (DoD)
 
 Una tarea se considera **terminada** cuando:
 
@@ -135,27 +123,23 @@ Una tarea se considera **terminada** cuando:
 - Ha sido revisada por otro miembro del equipo  
 - El equipo valida su estado como *Done*
 
----
-
-## 8. Ajustes derivados de retrospectivas previas
+### 8. Ajustes derivados de retrospectivas previas
 
 Este es el primer sprint, por lo que no se aplican ajustes.  
 Los cambios derivados de retrospectivas se incorporarán a partir del Sprint II.
 
-# Sprint Planning II
+---
+
+## Sprint Planning II
 
 **Duración:** 2 semanas  
 **Capacidad total del equipo:** **80 horas**
 
----
-
-## 1. Sprint Goal
+### 1. Sprint Goal
 
 Implementar la primera versión funcional de todos los juegos individuales de LogBait (BlackJack, Tragaperras/Slots, Ruleta, Carreras de Caballos y CoinFlip), incluyendo sus reglas, animaciones, sistemas de apuestas y conexión con el backend, y avanzar en las funcionalidades del usuario como estadísticas, perfil, historial de depósitos, gestión del saldo y pruebas unitarias.
 
----
-
-## 2. Relación con la Estrategia y el Product Backlog
+### 2. Relación con la Estrategia y el Product Backlog
 
 Este sprint representa el **primer gran incremento funcional** del proyecto: los usuarios podrán jugar a todos los juegos básicos en modo individual.
 
@@ -177,7 +161,7 @@ Además, se añaden funcionalidades críticas para la experiencia del usuario y 
 - **HU-16 – Tener un perfil de usuario y cambiar datos personales (#10)**  
 - **HU-17 – Visualizar estadísticas de partidas apostadas/jugadas (#13)**  
 
-### Tareas épicas incluidas en el Sprint:
+#### Tareas épicas incluidas en el Sprint:
 
 - **Desarrollo completo de Blackjack individual**  
 - **Desarrollo completo de Ruleta individual**  
@@ -190,9 +174,7 @@ Además, se añaden funcionalidades críticas para la experiencia del usuario y 
 - **Documentación complementaria (FAQ, tutorial, términos, bibliografía)**  
 - **Revisión del Sprint I**
 
----
-
-## 3. Estimaciones del Sprint (80 h disponibles)
+### 3. Estimaciones del Sprint (80 h disponibles)
 
 | Tarea | Historias asociadas | Estimación |
 |-------|----------------------|------------|
@@ -211,13 +193,11 @@ Además, se añaden funcionalidades críticas para la experiencia del usuario y 
 
 **Total estimado: 80 horas**
 
----
-
-## 4. Metodología de Trabajo
+### 4. Metodología de Trabajo
 
 **El desarrollo de todos los juegos se realizará en paralelo**, distribuyendo al equipo por módulos:
 
-### ✔ Módulo Juegos (paralelo)
+#### ✔ Módulo Juegos (paralelo)
 Incluye:
 - Blackjack  
 - Ruleta  
@@ -227,26 +207,24 @@ Incluye:
 
 Cada juego se desarrolla de manera simultánea, manteniendo su propia lógica interna, flujo de apuestas, animaciones y conexión al backend.
 
-### ✔ Módulo Usuario
+#### ✔ Módulo Usuario
 En paralelo:
 - Perfil del usuario  
 - Acceso persistente al saldo  
 - Historial de depósitos y pérdidas  
 - Sistema de notificaciones  
 
-### ✔ Módulo Datos y Estadísticas
+#### ✔ Módulo Datos y Estadísticas
 En paralelo:
 - Página de estadísticas  
 - Relaciones de base de datos  
 
-### ✔ Módulo Calidad
+#### ✔ Módulo Calidad
 - Pruebas unitarias  
 - Documentación  
 - Revisión del Sprint I  
 
----
-
-## 5. Riesgos e Impedimentos Previsibles
+### 5. Riesgos e Impedimentos Previsibles
 
 | Riesgo | Impacto | Prob. | Mitigación |
 |--------|---------|--------|------------|
@@ -255,9 +233,7 @@ En paralelo:
 | Integración de estadísticas con varias tablas | Medio | Media | Crear modelo mínimo funcional |
 | Alto volumen de tareas simultáneas | Alto | Baja | División clara por módulos y reuniones frecuentes |
 
----
-
-## 6. Definition of Done (DoD)
+### 6. Definition of Done (DoD)
 
 Una tarea está terminada cuando:
 
@@ -269,72 +245,67 @@ Una tarea está terminada cuando:
 - Ha sido revisada por otro miembro del equipo  
 - Validada en la reunión final del Sprint  
 
----
-
-## 7. Ajustes derivados de la retrospectiva del Sprint I
+### 7. Ajustes derivados de la retrospectiva del Sprint I
 
 - Documentación debe hacerse a la par del desarrollo.  
 - Introducción de pruebas unitarias de forma temprana.  
 - División clara por módulos dada la carga de trabajo.  
-- Mayor priorización en funcionalidades esenciales por juego. 
-# Sprint Planning III
+- Mayor priorización en funcionalidades esenciales por juego.
+
+---
+
+## Sprint Planning III
 
 **Duración:** 2 semanas  
 **Capacidad total del equipo:** **80 horas**
 
----
-
-## 1. Sprint Goal
+### 1. Sprint Goal
 
 Implementar el sistema multijugador completo de LogBait, permitiendo que varios usuarios jueguen en tiempo real a Blackjack, Ruleta, Carreras de Caballos y CoinFlip dentro de salas compartidas, con chat integrado, sincronización total del estado del juego y visualización de resultados globales.  
 Además, desarrollar la cuenta de administrador, optimizar la estructura del sistema y mejorar la interfaz, finalizando con la subida del proyecto a la web para pruebas reales.
 
----
-
-## 2. Relación con la Estrategia y el Product Backlog
+### 2. Relación con la Estrategia y el Product Backlog
 
 Este sprint introduce el **modo multijugador**, que representa uno de los pilares más importantes del proyecto. Todas las historias de usuario relacionadas deben implementarse de forma coordinada para permitir una experiencia real de juego online.
 
-### Historias de usuario del Sprint III (todas según el backlog)
+#### Historias de usuario del Sprint III (todas según el backlog)
 
-#### 🔹 Multijugador por juego
+##### 🔹 Multijugador por juego
 - **HU-31 – Multijugador CoinFlip (#33)**  
 - **HU-32 – Multijugador Blackjack (#36)**  
 - **HU-33 – Multijugador Ruleta (#37)**  
 - **HU-34 – Multijugador Carreras de Caballos (#38)**  
 
-#### 🔹 Funciones sociales y visualización global
+##### 🔹 Funciones sociales y visualización global
 - **HU-35 – Ver el dinero de otros jugadores (#39)**  
 - **HU-36 – Ver estadísticas de jugadores (#40)**  
 - **HU-37 – Ver el resultado de todos los jugadores (#41)**  
 - **HU-38 – Chat multijugador (#42)**  
 
-#### 🔹 Salas y gestión de partidas
+##### 🔹 Salas y gestión de partidas
 - **HU-39 – Crear salas (#43)**  
 - **HU-40 – Unirse a salas (#44)**  
 - **HU-41 – El creador inicia partida (#45)**  
 
-#### 🔹 Administración del sistema
+##### 🔹 Administración del sistema
 - **HU-42 – Crear rol de administrador (#51)**  
 - **HU-43 – Panel de administración (#52)**  
 
-#### 🔹 Optimización y rendimiento
+##### 🔹 Optimización y rendimiento
 - **HU-44 – Mejorar carga de interfaz (#53)**  
 - **HU-45 – Optimización de gráficos y animaciones (#54)**  
 
-#### 🔹 Despliegue y hosting
+##### 🔹 Despliegue y hosting
 - **HU-46 – Subir el proyecto a la web (#55)**  
 - **HU-47 – Probar multijugador en la web (#56)**  
 
-#### 🔹 Pruebas
+##### 🔹 Pruebas
 - **HU-48 – Tests unitarios multijugador (#57)**  
 
-#### 🔹 Estadísticas avanzadas
+##### 🔹 Estadísticas avanzadas
 - **HU-49 – Estadísticas multijugador en tiempo real (#58)**  
 
----
-
-## 3. Estimaciones del Sprint (80 h disponibles)
+### 3. Estimaciones del Sprint (80 h disponibles)
 
 | Tarea / Bloque | HU | Estimación |
 |----------------|----|------------|
@@ -354,13 +325,11 @@ Este sprint introduce el **modo multijugador**, que representa uno de los pilare
 
 **Total estimado: 80 horas**
 
----
-
-## 4. Metodología de Trabajo
+### 4. Metodología de Trabajo
 
 Todo el desarrollo se realiza en **paralelo**, repartido en cuatro bloques:
 
-### ✔ Bloque 1 — Multijugador por juego  
+#### ✔ Bloque 1 — Multijugador por juego  
 Se desarrollan simultáneamente:
 - Blackjack  
 - Ruleta  
@@ -369,9 +338,7 @@ Se desarrollan simultáneamente:
 
 Incluye: sincronización en tiempo real, estados compartidos, balance, apuestas, animaciones sincronizadas y transmisión de eventos.
 
----
-
-### ✔ Bloque 2 — Sistema de salas y comunicación  
+#### ✔ Bloque 2 — Sistema de salas y comunicación  
 Incluye:
 - Crear salas  
 - Unirse  
@@ -380,9 +347,7 @@ Incluye:
 - Chat en tiempo real  
 - Mensajes automáticos del sistema  
 
----
-
-### ✔ Bloque 3 — Administración y optimización  
+#### ✔ Bloque 3 — Administración y optimización  
 Incluye:
 - Panel de administrador  
 - Rol de administrador  
@@ -390,18 +355,14 @@ Incluye:
 - Optimización de interfaz  
 - Optimización de animaciones y carga  
 
----
-
-### ✔ Bloque 4 — Despliegue y calidad  
+#### ✔ Bloque 4 — Despliegue y calidad  
 Incluye:
 - Subida a hosting  
 - Pruebas de multijugador en la web real  
 - Tests unitarios  
 - Correcciones del sistema  
 
----
-
-## 5. Riesgos e Impedimentos Previsibles
+### 5. Riesgos e Impedimentos Previsibles
 
 | Riesgo | Impacto | Prob. | Mitigación |
 |--------|---------|--------|------------|
@@ -411,9 +372,7 @@ Incluye:
 | Posibles caídas en partidas simultáneas | Medio | Media | Añadir reconexión automática |
 | Complejidad del panel admin | Medio | Baja | Entregar versión mínima funcional |
 
----
-
-## 6. Definition of Done (DoD)
+### 6. Definition of Done (DoD)
 
 Una funcionalidad está *Done* cuando:
 
@@ -425,29 +384,25 @@ Una funcionalidad está *Done* cuando:
 - Está documentada en la Wiki  
 - Ha sido revisada por el equipo  
 
----
-
-## 7. Ajustes derivados de la retrospectiva del Sprint II
+### 7. Ajustes derivados de la retrospectiva del Sprint II
 
 - Aumentar el esfuerzo en pruebas reales antes de entregar.  
 - Dividir el trabajo en módulos mejor definidos.  
 - Priorizar multijugador por impacto y dificultad.  
-- Trabajar la optimización desde el principio del sprint.  
+- Trabajar la optimización desde el principio del sprint.
 
-# Sprint Planning IV
+---
+
+## Sprint Planning IV
 
 **Duración:** 2 semanas  
 **Capacidad total del equipo:** **80 horas**
 
----
-
-## 1. Sprint Goal
+### 1. Sprint Goal
 
 Corregir los errores detectados en el sprint anterior, completar las funcionalidades pendientes de los juegos multijugador, implementar Póker en ambos modos de juego, desarrollar Quiniela, optimizar el rendimiento del sistema en servidores externos y mejorar la documentación y coherencia general del proyecto, asegurando que la plataforma esté lista para su despliegue estable en Render.
 
----
-
-## 2. Relación con la Estrategia y el Product Backlog
+### 2. Relación con la Estrategia y el Product Backlog
 
 Este sprint consolida los dos pilares principales del proyecto:
 
@@ -457,39 +412,37 @@ Este sprint consolida los dos pilares principales del proyecto:
 
 Además, se revisan los documentos fundamentales del proyecto para garantizar su calidad.
 
-### Historias de Usuario del Sprint IV (todas según el backlog)
+#### Historias de Usuario del Sprint IV (todas según el backlog)
 
-#### 🔹 Funcionalidades clave de Póker
+##### 🔹 Funcionalidades clave de Póker
 - **HU-4 – Póker sin límites de apuesta (#15)**  
 - **HU-6 – Mover el dealer y las ciegas (#18)**  
 - **HU-7 – Reglas de torneos profesionales (#24)**  
 - **HU-12 – Ganador coherente a las cartas (#179)**  
 - **HU-13 – Mostrar en todo momento el total del bote (#180)**  
 
-#### 🔹 Mejoras y restricciones económicas
+##### 🔹 Mejoras y restricciones económicas
 - **HU-1 – Aviso cuando se hayan depositado demasiado (#2)**  
 - **HU-2 – Limitador de depósito configurable (#3)**  
 - **HU-8 – Cuotas adecuadas a su dificultad (#21)**  
 - **HU-5 – Promociones por correo (#16)**  
 - **HU-3 – Ofertas ocasionales (#14)**  
 
-#### 🔹 Multijugador pendiente / correcciones
+##### 🔹 Multijugador pendiente / correcciones
 - **HU-15 – Turno del crupier (#130)**  
 - **HU-16 – Final de la partida (#131)**  
 
-#### 🔹 Nuevos juegos
+##### 🔹 Nuevos juegos
 - **HU-14 – Implementación de Quiniela (#206)**  
 
-#### 🔹 Estilo, UX y rendimiento
+##### 🔹 Estilo, UX y rendimiento
 - **HU-10 – Animación de la ruleta (revisión final) (#48)**  
 - **HU-11 – Mejora de botones (#156)**  
 
-#### 🔹 Automatismos y calidad
+##### 🔹 Automatismos y calidad
 - **HU-17 – Plantado automático al finalizar turno (#175)**  
 
----
-
-## 3. Estimaciones del Sprint (80 h disponibles)
+### 3. Estimaciones del Sprint (80 h disponibles)
 
 | Tarea / Bloque | HU | Estimación |
 |----------------|----|------------|
@@ -508,33 +461,31 @@ Además, se revisan los documentos fundamentales del proyecto para garantizar su
 
 **Total estimado: 80 horas**
 
----
-
-## 4. Metodología de Trabajo
+### 4. Metodología de Trabajo
 
 El equipo trabajará en **paralelo**, distribuyendo el esfuerzo en cinco grandes módulos:
 
-### ✔ Módulo 1 — Nuevos juegos
+#### ✔ Módulo 1 — Nuevos juegos
 Incluye:
 - Póker completo (ambos modos)  
 - Quiniela  
 - Ajustes de reglas avanzadas  
 
-### ✔ Módulo 2 — Multijugador pendiente
+#### ✔ Módulo 2 — Multijugador pendiente
 Incluye:
 - Carreras multijugador  
 - Turnos del crupier  
 - Finalización correcta de partidas  
 - Sincronización de estados y balances  
 
-### ✔ Módulo 3 — Optimización y migración
+#### ✔ Módulo 3 — Optimización y migración
 Incluye:
 - Migración a Render (hosting moderno)  
 - Adaptación de base de datos  
 - Mejora de rendimiento en partidas reales  
 - Ajuste de latencia  
 
-### ✔ Módulo 4 — Calidad y coherencia
+#### ✔ Módulo 4 — Calidad y coherencia
 Incluye:
 - Revisión de historias de usuario  
 - Pruebas unitarias completas  
@@ -542,15 +493,13 @@ Incluye:
 - Mensajes motivacionales  
 - Mejora de botones y diseño  
 
-### ✔ Módulo 5 — Documentación
+#### ✔ Módulo 5 — Documentación
 Incluye:
 - Revisión de documentos legales  
 - Revisión de gestión de riesgos  
 - Adecuación de planificación, retrospectiva y review  
 
----
-
-## 5. Riesgos e Impedimentos Previsibles
+### 5. Riesgos e Impedimentos Previsibles
 
 | Riesgo | Impacto | Prob. | Mitigación |
 |--------|---------|--------|------------|
@@ -560,9 +509,7 @@ Incluye:
 | Quiniela requiere modelado nuevo en BD | Medio | Medio | Prototipo inicial antes de integración general |
 | Alta carga de correcciones del sprint anterior | Medio | Medio | Reparto paralelo de incidencias |
 
----
-
-## 6. Definition of Done (DoD)
+### 6. Definition of Done (DoD)
 
 Una funcionalidad está terminada cuando:
 
@@ -574,32 +521,29 @@ Una funcionalidad está terminada cuando:
 - La documentación correspondiente está actualizada  
 - Se revisó el código por otro miembro del equipo  
 
----
-
-## 7. Ajustes derivados de la retrospectiva del Sprint III
+### 7. Ajustes derivados de la retrospectiva del Sprint III
 
 - Priorizar rendimiento sobre estética.  
 - Evitar saturar el hosting gratuito (migración necesaria).  
 - Definir con claridad qué funcionalidades quedan pendientes por cada juego.  
 - Documentar inmediatamente después de implementar para evitar olvidos.  
 
+---
 
-# 🟣 Sprint Planning V
+## Sprint Planning V
 
 **Duración:** 2 semanas  
 **Capacidad total del equipo:** 40 horas  
 
 ---
 
-## 1. Sprint Goal
+### 1. Sprint Goal
 
 Unificar las plantillas base de todos los juegos, resolver errores estructurales de individual/multijugador, mejorar la interfaz y la comunicación interna, reforzar la estabilidad mediante pruebas unitarias y preparar la documentación final del sistema.
 
----
+### 2. Historias de Usuario incluidas (según el backlog)
 
-## 2. Historias de Usuario incluidas (según el backlog)
-
-### 🔹 Unificación y Plantillas Base
+#### 🔹 Unificación y Plantillas Base
 - **#217 — Unificar distintos modos de juego en Ruleta**
 - **#212 — Unificar versiones de un jugador y multijugador en los juegos**
 - **#213 — Usar plantilla base especial en los juegos (tarea central del sprint)**
@@ -609,26 +553,24 @@ Unificar las plantillas base de todos los juegos, resolver errores estructurales
 - **#248 — Usar plantilla base de juegos en Ruleta (multijugador)**
 - **#246 — Usar plantilla base de juegos en Carrera de Caballos (multijugador)**
 
-### 🔹 Correcciones y mejoras
+#### 🔹 Correcciones y mejoras
 - **#249 — Mejorar interfaz y usabilidad de las páginas de salas multijugador**
 - **#202 — Mostrar aviso cuando se hayan depositado cantidades cercanas al límite**
 - **#251 — Mostrar notificaciones si el chat está oculto**
 - **#243 — Revisar toda la Wiki (documentación general)**
 
-### 🔹 Pruebas Unitarias
+#### 🔹 Pruebas Unitarias
 - **#197 — Implementar pruebas unitarias de los juegos multijugador**
 - **#200 — Pruebas unitarias carrera de caballos**
 - **#201 — Pruebas unitarias CoinFlip**
 
-### 🔹 Otros
+#### 🔹 Otros
 - **#214 — Unificar distintos modos de juego en CoinFlip**
 - **#252 — Easter Egg (baja prioridad, pero incluido en la imagen)**
 
----
+### 3. Sprint Breakdown (tareas → HUs → horas)
 
-## 3. Sprint Breakdown (tareas → HUs → horas)
-
-### ✔ Bloque 1 — Unificación y Plantillas Base (20 h)
+#### ✔ Bloque 1 — Unificación y Plantillas Base (20 h)
 
 | Tarea | HU asociada | Estimación |
 |-------|-------------|------------|
@@ -642,9 +584,7 @@ Unificar las plantillas base de todos los juegos, resolver errores estructurales
 | Unificar modos de juego en Ruleta | #217 | 1 h |
 | Unificar modos de juego en CoinFlip | #214 | 1 h |
 
----
-
-### ✔ Bloque 2 — Corrección de interfaz y usabilidad (10 h)
+#### ✔ Bloque 2 — Corrección de interfaz y usabilidad (10 h)
 
 | Tarea | HU asociada | Estimación |
 |-------|-------------|------------|
@@ -652,9 +592,7 @@ Unificar las plantillas base de todos los juegos, resolver errores estructurales
 | Mostrar notificaciones si el chat está oculto | #251 | 2 h |
 | Mostrar aviso cuando se haya depositado demasiado | #202 | 2 h |
 
----
-
-### ✔ Bloque 3 — Pruebas Unitarias (2 h)
+#### ✔ Bloque 3 — Pruebas Unitarias (2 h)
 
 | Tarea | HU asociada | Estimación |
 |-------|-------------|------------|
@@ -663,26 +601,20 @@ Unificar las plantillas base de todos los juegos, resolver errores estructurales
 | Pruebas unitarias CoinFlip | #201 | 0,5 h |
 | Ajustes de pruebas de integración tras aplicar plantillas | #213 | 0,5 h |
 
----
-
-### ✔ Bloque 4 — Documentación y elementos menores (4 h)
+#### ✔ Bloque 4 — Documentación y elementos menores (4 h)
 
 | Tarea | HU asociada | Estimación |
 |-------|-------------|------------|
 | Revisar y actualizar toda la Wiki | #243 | 2 h |
 | Easter Egg (baja prioridad) | #252 | 2 h |
 
----
-
-### ✔ Bloque 5 — Margen de incidencias (4 h)
+#### ✔ Bloque 5 — Margen de incidencias (4 h)
 
 | Tarea | HU asociada | Estimación |
 |-------|-------------|------------|
 | Hotfixes, integración, refactor adicional derivado de plantillas | (afecta a todas) | 4 h |
 
----
-
-## 4. Definition of Done (DoD)
+### 4. Definition of Done (DoD)
 
 Una tarea se considera finalizada cuando:
 
@@ -694,9 +626,7 @@ Una tarea se considera finalizada cuando:
 - No rompe ningún flujo existente.  
 - Otro miembro del equipo ha revisado la integración.  
 
----
-
-## 5. Riesgos del Sprint
+### 5. Riesgos del Sprint
 
 | Riesgo | Impacto | Prob. | Mitigación |
 |--------|---------|--------|------------|

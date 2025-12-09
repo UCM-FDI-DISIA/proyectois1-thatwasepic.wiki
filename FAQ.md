@@ -1,3 +1,4 @@
+# Preguntas frecuentes
 
 # Sobre LogBait
 ## 1. ¿Qué es LogBait?
