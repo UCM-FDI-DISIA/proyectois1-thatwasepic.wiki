@@ -1,6 +1,6 @@
 # Revisiones Técnicas Formales
 
-En este apartado se incluyen las **Revisiones Técnicas Fornmales (RTF)** realizadas por el equipo responsable de LogBait (equipo *ThatWasEpic*) al resto de proyectos realizados por los otros equipos del mismo grupo de la asignatura Ingeniería del Software I.
+En este apartado se incluyen las **Revisiones Técnicas Formales (RTF)** realizadas por el equipo responsable de LogBait (equipo *ThatWasEpic*) al resto de proyectos realizados por los otros equipos del mismo grupo de la asignatura Ingeniería del Software I.
 
 ---
 
