@@ -56,7 +56,7 @@ Para ejecutar el servidor manualmente sin hacer uso del script proporcionado, se
 2.  Instalar **dependencias** necesarias para su funcionamiento:
 
     ``` bash
-    pip install -r requirements.txt
+    pip3 install -r requirements.txt
     ```
 
 3.  Inicializar el servidor local:
