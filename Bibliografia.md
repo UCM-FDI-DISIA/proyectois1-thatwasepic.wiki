@@ -3,6 +3,9 @@
 ## Asistentes de IA
 - [ChatGPT](https://chat.openai.com/)
 - [DeepSeek](https://chat.deepseek.com/)
+- [Gemini](https://gemini.google.com/)
+- [GitHub Copilot](https://copilot.microsoft.com/) Integrado en Visual Studio Code y en navegador
+
 
 ## Comunidades
 - [Stack Overflow](https://stackoverflow.com/)
