@@ -1,4 +1,4 @@
-# Revisiín de Sprints
+# Revisión de Sprints
 
 Este documento resume la revisión de los Sprints 0, I, II, III y IV del proyecto LogBait, relacionando el trabajo realizado con el Product Backlog, las historias de usuario completadas, las que quedan pendientes y los planes derivados para los siguientes sprints.
 
