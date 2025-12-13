@@ -237,3 +237,67 @@ El equipo avanzó de manera sólida hacia una arquitectura más modular y un ent
 3. Documentar los flujos principales del sistema tras la migración a Render.  
 4. Crear una guía de buenas prácticas para el desarrollo de minijuegos multijugador.  
 5. Refinar procesos de revisión técnica y mantenerlos en cada sprint.
+
+
+## Retrospectiva del Sprint V (Sprint Final)
+
+### Hechos observables y trabajo del equipo
+
+El **Sprint V**, último del proyecto LogBait, estuvo orientado principalmente al **cierre definitivo del desarrollo**, la **mejora de la estabilidad**, la **reducción de deuda técnica** y la **preparación de la entrega final**, más que a la incorporación de nuevas funcionalidades.
+
+Durante este sprint:
+
+- Sergio se encargó de la **planificación del sprint**, realizó **ajustes finales en la Ruleta**, como la correcta importación del estilo general del proyecto y la sustitución del chat específico de la ruleta multijugador por el **chat común del sistema**, y redactó la **revisión y retrospectiva** de este último sprint.
+- Joan participó en la **consolidación técnica final**, desarrollando **pruebas unitarias específicas para Carreras de Caballos multijugador**, aplicando la **plantilla base de juegos** tanto en Blackjack individual como multijugador y extendiendo dicha plantilla a varios juegos para **reducir duplicación de código y mejorar la mantenibilidad**.
+- Román centró su trabajo en el **cierre de tareas pendientes y estabilización del proyecto**, intentando resolver problemas surgidos en Render con la Ruleta multijugador, corrigiendo la **duplicación de handlers** en Carreras de Caballos multijugador, implementando el **bloqueo de usuarios desde el chat**, mejorando las estadísticas mediante la diferenciación entre modos singleplayer y multiplayer, y actualizando finalmente el despliegue en Render.
+- Jesús realizó numerosas **mejoras de interfaz y experiencia de usuario**, mejoró la **página de inicio**, integró el **FAQ en la web**, desarrolló **pruebas unitarias de Coinflip**, finalizó la aplicación de la plantilla base en Coinflip multijugador, colaboró en funcionalidades adicionales como un Easter egg, revisó completamente la wiki y completó historias de usuario relacionadas con **notificaciones del chat** y **limitadores de depósito configurables**.
+- Clara, Fernando y Pablo se centraron en la **redacción de su parte de la memoria del proyecto** y en la **preparación de su parte de la presentación final**, contribuyendo al cierre documental y expositivo del trabajo. El resto de miembros también participaron en estas tareas.
+
+Este sprint permitió cerrar el proyecto con un producto estable, documentado y preparado para su evaluación final.
+
+---
+
+### ⭐ Start Doing — Empezar a hacer
+
+- Planificar explícitamente **sprints finales de cierre**, diferenciándolos de los sprints de desarrollo.
+- Priorizar desde etapas tempranas la **unificación de componentes comunes** (plantillas, chat, handlers).
+- Introducir antes métricas claras para diferenciar modos de juego en estadísticas.
+
+---
+
+### 🛑 Stop Doing — Dejar de hacer
+
+- Intentar resolver en el último sprint problemas complejos dependientes del entorno de despliegue cuando no existe una solución estable garantizada.
+- Mantener código duplicado entre versiones similares de juegos.
+- Posponer pruebas unitarias críticas hasta las fases finales del proyecto.
+
+---
+
+### 🔄 Continue Doing — Seguir haciendo
+
+- Uso de **plantillas base** para mejorar la mantenibilidad y escalabilidad.
+- Trabajo colaborativo en la resolución de bugs y revisión de código.
+- Revisión constante de la documentación (wiki y memoria).
+- Coordinación del equipo para cerrar tareas pendientes antes de la entrega.
+
+---
+
+### ➕ More Of — Hacer más
+
+- Automatización de pruebas para funcionalidades multijugador.
+- Revisión temprana del comportamiento del proyecto en el entorno de despliegue final.
+- Validaciones de usabilidad y accesibilidad con mayor antelación.
+
+---
+
+### ➖ Less Of — Hacer menos
+
+- Cambios de última hora que afecten a componentes críticos.
+- Dependencia excesiva del entorno local sin validación continua en producción.
+- Introducción de nuevas funcionalidades en sprints de cierre.
+
+---
+
+### Conclusión del Sprint Final
+
+El Sprint V ha servido para **cerrar definitivamente el proyecto LogBait**, consolidando funcionalidades, mejorando la calidad del código, completando la documentación y preparando la entrega final. El equipo ha priorizado la estabilidad y la calidad del producto frente a la ampliación de alcance, dando como resultado un sistema funcional, coherente y listo para su evaluación académica.
