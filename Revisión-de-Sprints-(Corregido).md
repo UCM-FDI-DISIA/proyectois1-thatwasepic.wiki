@@ -364,3 +364,97 @@ En este sprint se han abordado historias de usuario relacionadas con:
 - Continuar con historias relacionadas con límites de depósito, promociones y recomendaciones de salas.
 - Cerrar las historias pendientes tras la migración a Render.
 - Revisión completa de documentación técnica y funcional de cara a la entrega final.
+
+
+## Sprint V – Revisión (Sprint Final)
+
+### 1. Resumen del incremento
+
+El **Sprint V**, último del proyecto, se centró principalmente en el **cierre definitivo de LogBait**, priorizando la **estabilidad**, la **mantenibilidad del código**, la **calidad del producto entregable** y la **finalización de la documentación**, más que en la incorporación de nuevas funcionalidades.
+
+Aunque no se introdujeron grandes cambios estructurales, el trabajo realizado permitió:
+- Corregir errores detectados tras el despliegue.
+- Unificar plantillas y componentes comunes.
+- Mejorar pruebas, estadísticas y accesibilidad.
+- Completar historias de usuario pendientes relacionadas con control, seguridad y experiencia de usuario.
+- Preparar el proyecto para su **entrega final y evaluación**.
+
+---
+
+### 2. Relación con el Product Backlog
+
+Durante este sprint, el Product Backlog se orientó a:
+- **Cerrar historias abiertas** de sprints anteriores.
+- Refinar historias ya implementadas para cumplir completamente sus criterios de aceptación.
+- Implementar funcionalidades de **control del usuario** (limitadores, notificaciones, bloqueo).
+- Congelar el backlog, dejando explícitamente documentadas aquellas historias descartadas por alcance.
+
+El backlog quedó así **consolidado y estabilizado**, sin previsión de nuevos desarrollos.
+
+---
+
+### 3. Historias completadas / no completadas
+
+#### **Historias completadas**
+
+- Correcciones y mejoras finales en **Ruleta**, incluyendo:
+  - Importación correcta del estilo general del proyecto.
+  - Sustitución del chat propio de la ruleta multijugador por el **módulo de chat común**.
+- Aplicación de la **plantilla base de juegos** a:
+  - Blackjack individual y multijugador.
+  - Coinflip multijugador.
+- Pruebas unitarias adicionales:
+  - Coinflip.
+  - Carreras de Caballos multijugador.
+- Mejora de estadísticas:
+  - Diferenciación clara entre partidas **singleplayer** y **multiplayer** en base de datos.
+- Implementación del **bloqueo de usuarios desde el chat**, escalable a todas las salas.
+- Funcionalidades de control del usuario:
+  - Activación/desactivación de notificaciones del chat.
+  - **Limitador de depósito configurable**.
+  - Avisos al usuario sobre el importe restante permitido con el limitador activo.
+- Mejoras de interfaz y usabilidad:
+  - Página de inicio más informativa sobre qué es LogBait.
+  - Mejora de la experiencia de las salas multijugador.
+  - Integración del **FAQ** directamente en la web.
+- Actualización final del despliegue en **Render** con los cambios aplicados.
+- Finalización de la **memoria del proyecto** y preparación de la **presentación final**.
+
+#### **Historias no implementadas (descartadas por alcance)**
+
+- Promociones por correo y ofertas ocasionales.
+- Recomendación automática de salas.
+- Ajustes avanzados de cuotas por dificultad.
+- Notificaciones externas adicionales.
+
+Estas historias se documentan como **fuera de alcance del proyecto académico**, priorizando la estabilidad del sistema frente a nuevas funcionalidades.
+
+---
+
+### 4. Dificultades y decisiones
+
+- Se detectaron **problemas inconsistentes entre entorno local y Render**, especialmente en la Ruleta multijugador, lo que obligó a priorizar la estabilidad general del sistema frente a una solución parcial.
+- Se decidió **no seguir ampliando funcionalidades** y centrar el sprint en:
+  - Eliminación de duplicación de código.
+  - Unificación de handlers y plantillas.
+  - Mejora de pruebas y experiencia de usuario.
+- La decisión de **unificar versiones de juegos** permitió escalar fácilmente nuevas funcionalidades (bloqueo de usuarios, chat común) sin duplicar esfuerzo.
+- Se priorizó la **calidad del entregable final** sobre la cantidad de historias implementadas.
+
+---
+
+### 5. Cierre del proyecto
+
+Con la finalización del Sprint V:
+
+- LogBait se presenta como un **producto funcional, estable y documentado**.
+- El sistema cuenta con:
+  - Juegos individuales y multijugador operativos.
+  - Gestión de usuarios, estadísticas y control responsable del juego.
+  - Interfaz coherente y modular.
+  - Pruebas unitarias clave.
+  - Documentación completa (Wiki, FAQ, Tutorial, memoria).
+- El proyecto queda **listo para su evaluación académica**, sin backlog activo y con decisiones de alcance claramente justificadas.
+
+Este sprint marca el **cierre definitivo del desarrollo** del proyecto LogBait.
+
