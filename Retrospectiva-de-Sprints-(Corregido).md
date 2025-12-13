@@ -248,19 +248,19 @@ El **Sprint V**, último del proyecto LogBait, estuvo orientado principalmente a
 Durante este sprint:
 
 - **Sergio:**  
-  Sergio se encargó de la **planificación del sprint**, realizó **ajustes finales en la Ruleta**, como la correcta importación del estilo general del proyecto y la sustitución del chat específico de la ruleta multijugador por el **chat común del sistema**, y redactó la **revisión y retrospectiva** de este último sprint.
+  Se encargó de la **planificación del sprint**, realizó **ajustes finales en la Ruleta**, como la correcta importación del estilo general del proyecto y la sustitución del chat específico de la ruleta multijugador por el **chat común del sistema**, y redactó la **revisión y retrospectiva** de este último sprint.
 
 - **Joan:**  
-  Joan participó en la **consolidación técnica final**, desarrollando **pruebas unitarias específicas para Carreras de Caballos multijugador**, aplicando la **plantilla base de juegos** tanto en Blackjack individual como multijugador y extendiendo dicha plantilla a varios juegos para **reducir duplicación de código y mejorar la mantenibilidad**.
+  Participó en la **consolidación técnica final**, desarrollando **pruebas unitarias específicas para Carreras de Caballos multijugador**, aplicando la **plantilla base de juegos** tanto en Blackjack individual como multijugador y extendiendo dicha plantilla a varios juegos para **reducir duplicación de código y mejorar la mantenibilidad**.
 
 - **Roman:**  
-  Román centró su trabajo en el **cierre de tareas pendientes y estabilización del proyecto**, intentando resolver problemas surgidos en Render con la Ruleta multijugador, corrigiendo la **duplicación de handlers** en Carreras de Caballos multijugador, implementando el **bloqueo de usuarios desde el chat**, mejorando las estadísticas mediante la diferenciación entre modos singleplayer y multiplayer, y actualizando finalmente el despliegue en Render.
+  Centró su trabajo en el **cierre de tareas pendientes y estabilización del proyecto**, intentando resolver problemas surgidos en Render con la Ruleta multijugador, corrigiendo la **duplicación de handlers** en Carreras de Caballos multijugador, implementando el **bloqueo de usuarios desde el chat**, mejorando las estadísticas mediante la diferenciación entre modos singleplayer y multiplayer, y actualizando finalmente el despliegue en Render.
 
 - **Jesus:**  
-  Jesús realizó numerosas **mejoras de interfaz y experiencia de usuario**, mejoró la **página de inicio**, integró el **FAQ en la web**, desarrolló **pruebas unitarias de Coinflip**, finalizó la aplicación de la plantilla base en Coinflip multijugador, colaboró en funcionalidades adicionales como un Easter egg, revisó completamente la wiki y completó historias de usuario relacionadas con **notificaciones del chat** y **limitadores de depósito configurables**.
+  Realizó numerosas **mejoras de interfaz y experiencia de usuario**, mejoró la **página de inicio**, integró el **FAQ en la web**, desarrolló **pruebas unitarias de Coinflip**, finalizó la aplicación de la plantilla base en Coinflip multijugador, colaboró en funcionalidades adicionales como un Easter egg, revisó completamente la wiki y completó historias de usuario relacionadas con **notificaciones del chat** y **limitadores de depósito configurables**.
 
 - **Clara, Fernando y Pablo:**  
-  Clara, Fernando y Pablo se centraron en la **redacción de su parte de la memoria del proyecto** y en la **preparación de su parte de la presentación final**, contribuyendo al cierre documental y expositivo del trabajo. El resto de miembros también participaron en estas tareas.
+  Se centraron en la **redacción de su parte de la memoria del proyecto** y en la **preparación de su parte de la presentación final**, contribuyendo al cierre documental y expositivo del trabajo. El resto de miembros también participaron en estas tareas.
 
 Este sprint permitió cerrar el proyecto con un producto estable, documentado y preparado para su evaluación final.
 
